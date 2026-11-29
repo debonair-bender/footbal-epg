@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-11-29T03:45:47.939983Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-11-29T13:27:08.705952Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,34 +21,16 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 28/11 20:00 | 29/11 00:30 | IT - Sky Sport 251 | Inter - Genoa | live | serie-a |
-| 28/11 21:00 | 29/11 01:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
-| 28/11 21:00 | 29/11 01:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
-| 28/11 21:00 | 29/11 01:00 | IT - Sky Sport 254 | Signing Off | unknown |  |
-| 28/11 21:00 | 29/11 01:00 | IT - Sky Sport 255 | Signing Off | unknown |  |
-| 28/11 22:00 | 29/11 02:00 | IT - Sky Sport 256 | Signing Off | unknown |  |
-| 28/11 22:00 | 29/11 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 28/11 22:00 | 29/11 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 28/11 22:00 | 29/11 02:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 28/11 23:00 | 29/11 00:45 | IT - Sky Sport Max | Inter - Genoa Serie A | unknown | serie-a |
-| 28/11 23:23 | 29/11 00:30 | IT - ZONA DAZN | 10a g | unknown | serie-a |
-| 28/11 23:45 | 29/11 00:30 | IT - Sky Sport Legend | Ep.2 | unknown |  |
-| 28/11 23:55 | 29/11 01:45 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |
-| 29/11 00:00 | 29/11 00:35 | IT - Sky Sport Arena | Champions League Remix Ep.5 27/11/2026 | unknown | champions-league |
-| 29/11 00:00 | 29/11 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 29/11 00:30 | 29/11 04:30 | IT - Sky Sport 251 | Signing Off | unknown |  |
-| 29/11 00:30 | 29/11 01:15 | IT - Sky Sport Legend | Ep.3 | unknown |  |
-| 29/11 00:35 | 29/11 01:00 | IT - Sky Sport Arena | Europa E Conference League Remix Ep.5 27/11/2026 | unknown |  |
-| 29/11 00:45 | 29/11 01:05 | IT - Sky Sport Calcio | La Giovane Italia 2026 Ep.29 26/11/2026 | unknown |  |
-| 29/11 01:00 | 29/11 05:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
-| 29/11 01:00 | 29/11 05:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
-| 29/11 01:00 | 29/11 05:00 | IT - Sky Sport 254 | Signing Off | unknown |  |
-| 29/11 01:00 | 29/11 05:00 | IT - Sky Sport 255 | Signing Off | unknown |  |
 | 29/11 01:05 | 29/11 03:00 | IT - Sky Sport Calcio | Inter - Genoa | unknown |  |
 | 29/11 01:15 | 29/11 01:35 | IT - Sky Sport Legend | La dinastia di Sir Alex | unknown |  |
 | 29/11 01:30 | 29/11 02:00 | IT - Sky Sport Max | Europa E Conference League Remix Ep | unknown |  |
 | 29/11 01:45 | 29/11 02:25 | IT - Sky Sport 4K | Manchester City - Napoli | unknown | champions-league |
-| 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 256 | Signing Off | unknown |  |
+| 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 251 | Next Game: Casarano - Catania on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 252 | Next Game: Potenza - Audace Cerignola on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 253 | Next Game: Vis Pesaro - Sambenedettese on 2026-11-29 at 11:25AM EST | unknown |  |
+| 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 254 | Next Game: Crotone - Picerno on 2026-11-29 at 11:25AM EST | unknown |  |
+| 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 255 | Next Game: Perugia - Livorno on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 256 | Next Game: Juventus Next Gen - Dolomiti Bellunesi on 2026-11-29 at 08:00AM EST | unknown |  |
 | 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 257 | Next Game: Spezia - Pineto on 2026-11-29 at 06:00AM EST | unknown |  |
 | 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 258 | Next Game: Barletta - Inter U23 on 2026-11-29 at 06:00AM EST | unknown |  |
 | 29/11 02:00 | 29/11 06:00 | IT - Sky Sport 259 | Next Game: Arzignano V. - Trento (diretta) on 2026-11-29 at 06:00AM EST | live |  |
@@ -58,14 +40,14 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 29/11 03:55 | 29/11 04:10 | IT - Sky Sport Calcio | Olympiakos - Milan | unknown |  |
 | 29/11 04:10 | 29/11 06:00 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |
 | 29/11 04:10 | 29/11 06:00 | IT - Sky Sport Calcio | Amburgo SV - FC Bayern Monaco | unknown |  |
-| 29/11 04:30 | 29/11 08:30 | IT - Sky Sport 251 | Signing Off | unknown |  |
 | 29/11 04:30 | 29/11 05:30 | IT - Sky Sport Legend | Il Processo del 27 Febbraio 1995 | unknown |  |
-| 29/11 05:00 | 29/11 09:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
-| 29/11 05:00 | 29/11 09:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
-| 29/11 05:00 | 29/11 09:00 | IT - Sky Sport 254 | Signing Off | unknown |  |
-| 29/11 05:00 | 29/11 09:00 | IT - Sky Sport 255 | Signing Off | unknown |  |
 | 29/11 05:30 | 29/11 06:00 | IT - Sky Sport Legend | Lo sbarco del fenomeno: Ronnie e l'Inter | unknown |  |
-| 29/11 06:00 | 29/11 09:00 | IT - Sky Sport 256 | Signing Off | unknown |  |
+| 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 251 | Next Game: Casarano - Catania on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 252 | Next Game: Potenza - Audace Cerignola on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 253 | Next Game: Vis Pesaro - Sambenedettese on 2026-11-29 at 11:25AM EST | unknown |  |
+| 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 254 | Next Game: Crotone - Picerno on 2026-11-29 at 11:25AM EST | unknown |  |
+| 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 255 | Next Game: Perugia - Livorno on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 256 | Next Game: Juventus Next Gen - Dolomiti Bellunesi on 2026-11-29 at 08:00AM EST | unknown |  |
 | 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 257 | Next Game: Spezia - Pineto on 2026-11-29 at 06:00AM EST | unknown |  |
 | 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 258 | Next Game: Barletta - Inter U23 on 2026-11-29 at 06:00AM EST | unknown |  |
 | 29/11 06:00 | 29/11 10:00 | IT - Sky Sport 259 | Next Game: Arzignano V. - Trento (diretta) on 2026-11-29 at 06:00AM EST | live |  |
@@ -80,16 +62,15 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 29/11 08:00 | 29/11 09:43 | IT - ZONA DAZN | Juventus - Venezia | unknown | serie-a |
 | 29/11 08:05 | 29/11 08:25 | IT - Sky Sport Legend | Milito | unknown |  |
 | 29/11 08:15 | 29/11 10:00 | IT - Sky Sport Max | Amburgo SV - FC Bayern Monaco Bundesliga | unknown |  |
-| 29/11 08:30 | 29/11 09:00 | IT - Sky Sport 251 | Signing Off | unknown |  |
-| 29/11 09:00 | 29/11 13:00 | IT - Sky Sport 251 | Next Game: Casarano - Catania on 2026-11-29 at 08:00AM EST | unknown |  |
-| 29/11 09:00 | 29/11 13:00 | IT - Sky Sport 252 | Next Game: Potenza - Audace Cerignola on 2026-11-29 at 08:00AM EST | unknown |  |
-| 29/11 09:00 | 29/11 13:00 | IT - Sky Sport 253 | Next Game: Vis Pesaro - Sambenedettese on 2026-11-29 at 11:25AM EST | unknown |  |
-| 29/11 09:00 | 29/11 13:00 | IT - Sky Sport 254 | Next Game: Crotone - Picerno on 2026-11-29 at 11:25AM EST | unknown |  |
-| 29/11 09:00 | 29/11 13:00 | IT - Sky Sport 255 | Next Game: Perugia - Livorno on 2026-11-29 at 08:00AM EST | unknown |  |
-| 29/11 09:00 | 29/11 13:00 | IT - Sky Sport 256 | Next Game: Juventus Next Gen - Dolomiti Bellunesi on 2026-11-29 at 08:00AM EST | unknown |  |
 | 29/11 09:15 | 29/11 09:40 | IT - Sky Sport Legend | George Weah: quel gol del 1996 | unknown |  |
 | 29/11 09:25 | 29/11 11:05 | IT - Sky Sport 4K | Milan - Frosinone | unknown |  |
 | 29/11 09:45 | 29/11 11:30 | IT - Sky Sport Calcio | Inter - Genoa | unknown |  |
+| 29/11 10:00 | 29/11 14:00 | IT - Sky Sport 251 | Next Game: Casarano - Catania on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 10:00 | 29/11 14:00 | IT - Sky Sport 252 | Next Game: Potenza - Audace Cerignola on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 10:00 | 29/11 14:00 | IT - Sky Sport 253 | Next Game: Vis Pesaro - Sambenedettese on 2026-11-29 at 11:25AM EST | unknown |  |
+| 29/11 10:00 | 29/11 14:00 | IT - Sky Sport 254 | Next Game: Crotone - Picerno on 2026-11-29 at 11:25AM EST | unknown |  |
+| 29/11 10:00 | 29/11 14:00 | IT - Sky Sport 255 | Next Game: Perugia - Livorno on 2026-11-29 at 08:00AM EST | unknown |  |
+| 29/11 10:00 | 29/11 14:00 | IT - Sky Sport 256 | Next Game: Juventus Next Gen - Dolomiti Bellunesi on 2026-11-29 at 08:00AM EST | unknown |  |
 | 29/11 10:00 | 29/11 12:00 | IT - Sky Sport 257 | Next Game: Spezia - Pineto on 2026-11-29 at 06:00AM EST | unknown |  |
 | 29/11 10:00 | 29/11 12:00 | IT - Sky Sport 258 | Next Game: Barletta - Inter U23 on 2026-11-29 at 06:00AM EST | unknown |  |
 | 29/11 10:00 | 29/11 12:00 | IT - Sky Sport 259 | Next Game: Arzignano V. - Trento (diretta) on 2026-11-29 at 06:00AM EST | live |  |
@@ -107,18 +88,14 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 29/11 12:40 | 29/11 12:55 | IT - Sky Sport Arena | Programmazione non disponibile | unknown |  |
 | 29/11 12:55 | 29/11 15:00 | IT - Sky Sport 4K | Everton - Liverpool | live |  |
 | 29/11 12:55 | 29/11 15:00 | IT - Sky Sport Arena | Everton - Liverpool | live |  |
-| 29/11 13:00 | 29/11 14:00 | IT - Sky Sport 251 | Next Game: Casarano - Catania on 2026-11-29 at 08:00AM EST | unknown |  |
-| 29/11 13:00 | 29/11 14:00 | IT - Sky Sport 252 | Next Game: Potenza - Audace Cerignola on 2026-11-29 at 08:00AM EST | unknown |  |
-| 29/11 13:00 | 29/11 17:00 | IT - Sky Sport 253 | Next Game: Vis Pesaro - Sambenedettese on 2026-11-29 at 11:25AM EST | unknown |  |
-| 29/11 13:00 | 29/11 17:00 | IT - Sky Sport 254 | Next Game: Crotone - Picerno on 2026-11-29 at 11:25AM EST | unknown |  |
-| 29/11 13:00 | 29/11 14:00 | IT - Sky Sport 255 | Next Game: Perugia - Livorno on 2026-11-29 at 08:00AM EST | unknown |  |
-| 29/11 13:00 | 29/11 14:00 | IT - Sky Sport 256 | Next Game: Juventus Next Gen - Dolomiti Bellunesi on 2026-11-29 at 08:00AM EST | unknown |  |
 | 29/11 13:15 | 29/11 13:30 | IT - Sky Sport Legend | Gli invincibili | unknown |  |
 | 29/11 13:30 | 29/11 14:00 | IT - Sky Sport Legend | Batistuta | unknown |  |
 | 29/11 14:00 | 29/11 16:15 | IT - RAI Sport | Rugby: Serie A Elite maschile | unknown | serie-a |
 | 29/11 14:00 | 29/11 16:15 | IT - Rai Sport 1 | Rugby: Serie A Elite maschile | unknown | serie-a |
 | 29/11 14:00 | 29/11 17:00 | IT - Sky Sport 251 | Casarano - Catania | live |  |
 | 29/11 14:00 | 29/11 17:25 | IT - Sky Sport 252 | Potenza - Audace Cerignola | live |  |
+| 29/11 14:00 | 29/11 17:25 | IT - Sky Sport 253 | Next Game: Vis Pesaro - Sambenedettese on 2026-11-29 at 11:25AM EST | unknown |  |
+| 29/11 14:00 | 29/11 17:25 | IT - Sky Sport 254 | Next Game: Crotone - Picerno on 2026-11-29 at 11:25AM EST | unknown |  |
 | 29/11 14:00 | 29/11 17:25 | IT - Sky Sport 255 | Perugia - Livorno | live |  |
 | 29/11 14:00 | 29/11 17:25 | IT - Sky Sport 256 | Juventus Next Gen - Dolomiti Bellunesi | live |  |
 | 29/11 14:10 | 29/11 14:25 | IT - Sky Sport F1 | F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026 | unknown | serie-a |
@@ -135,8 +112,6 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 29/11 15:15 | 29/11 17:00 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |
 | 29/11 16:30 | 29/11 17:00 | IT - Sky Sport Calcio | Inter - Genoa | unknown |  |
 | 29/11 17:00 | 29/11 20:45 | IT - Sky Sport 251 | Roma - Monza | live | serie-a |
-| 29/11 17:00 | 29/11 17:25 | IT - Sky Sport 253 | Next Game: Vis Pesaro - Sambenedettese on 2026-11-29 at 11:25AM EST | unknown |  |
-| 29/11 17:00 | 29/11 17:25 | IT - Sky Sport 254 | Next Game: Crotone - Picerno on 2026-11-29 at 11:25AM EST | unknown |  |
 | 29/11 17:00 | 29/11 17:55 | IT - Sky Sport 4K | Sky Sunday Football Prepartita | live | serie-a |
 | 29/11 17:00 | 29/11 17:55 | IT - Sky Sport Calcio | Sky Sunday Football Prepartita | live | serie-a |
 | 29/11 17:25 | 29/11 21:00 | IT - Sky Sport | Hoffenheim - FC Augsburg | unknown |  |
@@ -145,7 +120,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 29/11 17:25 | 29/11 21:00 | IT - Sky Sport 254 | Crotone - Picerno | live |  |
 | 29/11 17:25 | 29/11 21:00 | IT - Sky Sport 255 | Atalanta U23 - Forlì | live |  |
 | 29/11 17:25 | 29/11 21:00 | IT - Sky Sport 256 | AlbinoLeffe - Treviso | live |  |
-| 29/11 17:25 | 29/11 21:00 | IT - Sky Sport 257 | Renate - Caratese | live |  |
+| 29/11 17:25 | 29/11 21:00 | IT - Sky Sport 257 | Renate - Folgore Caratese | live |  |
 | 29/11 17:25 | 29/11 21:00 | IT - Sky Sport 258 | Hoffenheim - FC Augsburg | live |  |
 | 29/11 17:25 | 29/11 19:25 | IT - Sky Sport Arena | Arsenal - Manchester City | live |  |
 | 29/11 17:25 | 29/11 18:10 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
@@ -302,12 +277,12 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 01/12 01:00 | 01/12 01:35 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
 | 01/12 01:00 | 01/12 01:25 | IT - Sky Sport Calcio | La Giovane Italia 2026 Ep.29 26/11/2026 | unknown |  |
 | 01/12 01:25 | 01/12 02:15 | IT - Sky Sport Calcio | Ep.11 | unknown |  |
-| 01/12 01:35 | 01/12 03:30 | IT - Sky Sport 4K | Inter - VfB Stoccarda | unknown |  |
+| 01/12 01:35 | 01/12 03:35 | IT - Sky Sport 4K | Inter - VfB Stoccarda | unknown |  |
 | 01/12 02:00 | 01/12 04:00 | IT - Sky Sport Max | Arsenal - Manchester City Premier League | unknown |  |
 | 01/12 02:15 | 01/12 04:15 | IT - Sky Sport Calcio | Inter - Genoa | unknown |  |
-| 01/12 03:30 | 01/12 04:00 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
+| 01/12 03:35 | 01/12 04:15 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
 | 01/12 04:00 | 01/12 08:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
-| 01/12 04:00 | 01/12 06:00 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
+| 01/12 04:15 | 01/12 06:00 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
 | 01/12 04:15 | 01/12 06:00 | IT - Sky Sport Calcio | Manchester City - Napoli | unknown | champions-league |
 | 01/12 04:15 | 01/12 06:00 | IT - Sky Sport Legend | Parma - Marsiglia 1999 | unknown |  |
 | 01/12 04:30 | 01/12 08:30 | IT - Sky Sport 251 | Signing Off | unknown |  |
@@ -331,6 +306,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 01/12 09:00 | 01/12 13:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 01/12 09:00 | 01/12 13:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 01/12 09:00 | 01/12 13:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
+| 01/12 09:30 | 01/12 11:15 | IT - Sky Sport Max | Roma - Monza Serie A | unknown | serie-a |
 | 01/12 10:00 | 01/12 11:45 | IT - Sky Sport 4K | Venezia - Bologna | unknown |  |
 | 01/12 10:16 | 01/12 12:03 | IT - ZONA DAZN | Frosinone - Parma | unknown | serie-a |
 | 01/12 10:30 | 01/12 12:15 | IT - Sky Sport Calcio | Sunderland - Tottenham | unknown |  |
@@ -338,6 +314,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 01/12 12:00 | 01/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 01/12 12:15 | 01/12 14:15 | IT - Sky Sport Calcio | Roma - Monza | unknown |  |
 | 01/12 12:39 | 01/12 14:25 | IT - ZONA DAZN | Sassuolo - Napoli | unknown | serie-a |
+| 01/12 13:00 | 01/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
 | 01/12 13:00 | 01/12 17:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 01/12 13:00 | 01/12 17:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
 | 01/12 13:00 | 01/12 17:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
@@ -346,14 +323,22 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 01/12 13:00 | 01/12 17:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 01/12 13:00 | 01/12 17:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
 | 01/12 13:00 | 01/12 13:30 | IT - Sky Sport Legend | Totti | unknown |  |
+| 01/12 13:00 | 01/12 13:30 | IT - Sky Sport Max | Uefa Champions League Magazine 2026/2027 Ep | unknown | champions-league |
+| 01/12 13:30 | 01/12 14:00 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
 | 01/12 13:30 | 01/12 15:30 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
+| 01/12 14:00 | 01/12 16:30 | IT - Sky Sport Max | Conegliano - Novara CEV Champions League Femminile | unknown | champions-league |
 | 01/12 14:15 | 01/12 16:15 | IT - Sky Sport Calcio | Inter - Genoa | unknown |  |
+| 01/12 14:20 | 01/12 15:20 | IT - RAI Sport | Serie B | unknown | serie-b |
+| 01/12 14:20 | 01/12 15:20 | IT - Rai Sport 1 | Serie B | unknown | serie-b |
 | 01/12 14:25 | 01/12 14:43 | IT - ZONA DAZN | La visione di Spalletti | unknown |  |
 | 01/12 14:30 | 01/12 16:15 | IT - Sky Sport Legend | Parma - Marsiglia 1999 | unknown |  |
 | 01/12 14:43 | 01/12 16:29 | IT - ZONA DAZN | Udinese - Fiorentina | unknown | serie-a |
+| 01/12 15:20 | 01/12 17:25 | IT - RAI Sport | Serie C | unknown |  |
+| 01/12 15:20 | 01/12 17:25 | IT - Rai Sport 1 | Serie C | unknown |  |
 | 01/12 15:30 | 01/12 17:15 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |
 | 01/12 16:15 | 01/12 18:00 | IT - Sky Sport Calcio | Amburgo SV - FC Bayern Monaco | unknown |  |
 | 01/12 16:29 | 01/12 18:15 | IT - ZONA DAZN | 9a g | unknown | serie-a |
+| 01/12 16:30 | 01/12 18:30 | IT - Sky Sport Max | Sunderland - Tottenham Premier League | unknown |  |
 | 01/12 17:00 | 01/12 21:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 01/12 17:00 | 01/12 21:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
 | 01/12 17:00 | 01/12 21:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
@@ -398,7 +383,10 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 02/12 01:00 | 02/12 05:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 02/12 01:00 | 02/12 05:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
 | 02/12 01:00 | 02/12 02:00 | IT - Sky Sport Calcio | Premier League Review | unknown |  |
+| 02/12 01:55 | 02/12 04:25 | IT - RAI Sport | Calcio | unknown |  |
+| 02/12 01:55 | 02/12 04:25 | IT - Rai Sport 1 | Calcio | unknown |  |
 | 02/12 02:00 | 02/12 03:45 | IT - Sky Sport Calcio | Coventry City - Ipswich Town | unknown |  |
+| 02/12 02:00 | 02/12 04:00 | IT - Sky Sport Max | Roma - Monza Serie A | unknown | serie-a |
 | 02/12 02:30 | 02/12 04:30 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
 | 02/12 02:30 | 02/12 02:45 | IT - Sky Sport Legend | Tutti I Gol Di Shevchenko In Champions League | unknown | champions-league |
 | 02/12 02:30 | 02/12 03:30 | IT - Sky Sport Tennis |  | unknown |  |
@@ -462,9 +450,11 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 02/12 17:00 | 02/12 21:00 | IT - Sky Sport 256 | Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST | unknown |  |
 | 02/12 17:00 | 02/12 21:00 | IT - Sky Sport 257 | Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST | unknown |  |
 | 02/12 17:00 | 02/12 18:45 | IT - Sky Sport 4K | Roma - Monza | unknown |  |
+| 02/12 17:20 | 02/12 18:20 | IT - Rai 2 | Calcio: Mondiali femminili | unknown |  |
 | 02/12 17:20 | 02/12 17:41 | IT - ZONA DAZN | Bordocam Napoli - Roma  2026/27 | unknown |  |
 | 02/12 18:00 | 02/12 18:45 | IT - Sky Sport Calcio | Forti come un leone | unknown |  |
 | 02/12 18:00 | 03/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 02/12 18:25 | 02/12 19:45 | IT - Rai 2 | Calcio: Mondiali femminili | unknown |  |
 | 02/12 18:45 | 02/12 20:30 | IT - Sky Sport 4K | Venezia - Bologna | unknown |  |
 | 02/12 18:45 | 02/12 19:30 | IT - Sky Sport Calcio | Ep.2 | unknown |  |
 | 02/12 18:45 | 02/12 20:15 | IT - ZONA DAZN | Real Sociedad - Real Madrid | live |  |
@@ -568,7 +558,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 04/12 07:45 | 04/12 08:15 | IT - Sky Sport Calcio | Premier League Stories - Ep. 27 - Premier League Stories 2026/2027 Ep.27 03/12/2026 | unknown |  |
 | 04/12 08:00 | 04/12 09:55 | IT - ZONA DAZN | Cagliari - Milan | unknown | serie-a |
 | 04/12 08:15 | 04/12 08:45 | IT - Sky Sport Calcio | Inter - Genoa | unknown |  |
-| 04/12 08:30 | 04/12 09:30 | IT - Sky Sport Tennis |  | unknown |  |
+| 04/12 08:30 | 04/12 09:30 | IT - Sky Sport Tennis | L'uomo della Domenica: Roger Federer | unknown |  |
 | 04/12 08:45 | 04/12 10:30 | IT - Sky Sport Calcio | Venezia - Bologna | unknown |  |
 | 04/12 10:30 | 04/12 12:15 | IT - Sky Sport Calcio | Brentford - Arsenal | unknown |  |
 | 04/12 10:30 | 04/12 12:20 | IT - ZONA DAZN | Lecce - Atalanta | unknown | serie-a |
@@ -616,3 +606,59 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 05/12 00:00 | 05/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 05/12 00:30 | 05/12 01:30 | IT - Sky Sport Calcio | Ep.11 | unknown |  |
 | 05/12 00:30 | 05/12 02:15 | IT - Sky Sport Legend | Man City - Roma 30/09/14 | unknown | champions-league |
+| 05/12 01:30 | 05/12 03:15 | IT - Sky Sport Calcio | FC Bayern Monaco - Paderborn | unknown |  |
+| 05/12 02:15 | 05/12 03:45 | IT - Sky Sport Legend | King Otto - L'Olimpo del calcio | unknown |  |
+| 05/12 03:30 | 05/12 04:00 | IT - Sky Sport Calcio | Premier League Preview | unknown |  |
+| 05/12 04:00 | 05/12 06:00 | IT - Sky Sport Calcio | Arsenal - Borussia Dortmund | unknown | champions-league |
+| 05/12 05:45 | 05/12 06:00 | IT - Sky Sport Legend | Tutti i gol di Del Piero in Champions | unknown | champions-league |
+| 05/12 06:00 | 05/12 07:45 | IT - Sky Sport 4K | Roma - Monza | unknown |  |
+| 05/12 06:00 | 05/12 07:30 | IT - Sky Sport Arena | Brescia - VK Radnicki Kragujevac | unknown | champions-league |
+| 05/12 06:00 | 05/12 07:45 | IT - Sky Sport Calcio | FC Bayern Monaco - Paderborn | unknown |  |
+| 05/12 06:00 | 05/12 07:45 | IT - Sky Sport Legend | Bayern M. - Inter 2010 | unknown | champions-league |
+| 05/12 06:00 | 05/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 05/12 07:45 | 05/12 09:45 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
+| 05/12 08:00 | 05/12 09:00 | IT - Sky Sport Calcio | Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026 | unknown |  |
+| 05/12 08:00 | 05/12 09:55 | IT - ZONA DAZN | Lecce - Atalanta | unknown | serie-a |
+| 05/12 09:00 | 05/12 11:00 | IT - Sky Sport Calcio | Inter - VfB Stoccarda | unknown |  |
+| 05/12 09:45 | 05/12 10:15 | IT - Sky Sport 4K | Manchester City - Napoli | unknown | champions-league |
+| 05/12 10:30 | 05/12 12:20 | IT - ZONA DAZN | Sassuolo - Napoli | unknown | serie-a |
+| 05/12 11:00 | 05/12 12:30 | IT - Sky Sport Arena | Vasas Óbuda Budapest - Milano | unknown | champions-league |
+| 05/12 11:00 | 05/12 13:00 | IT - Sky Sport Calcio | FC Bayern Monaco - Paderborn | unknown |  |
+| 05/12 12:00 | 05/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 05/12 12:55 | 05/12 13:30 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
+| 05/12 12:55 | 05/12 13:10 | IT - Sky Sport F1 | Lusail | unknown | serie-a |
+| 05/12 13:00 | 05/12 15:00 | IT - Sky Sport Arena | 1. FC Norimberga - Bochum | live |  |
+| 05/12 13:00 | 05/12 13:30 | IT - Sky Sport Calcio | Premier League Stories - Ep. 27 - Premier League Stories 2026/2027 Ep.27 03/12/2026 | unknown |  |
+| 05/12 13:10 | 05/12 15:00 | IT - ZONA DAZN | Torino - Lazio | unknown | serie-a |
+| 05/12 13:30 | 05/12 15:30 | IT - Sky Sport 4K | Chelsea - Liverpool | live |  |
+| 05/12 13:45 | 05/12 16:30 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
+| 05/12 14:30 | 05/12 16:30 | IT - Sky Sport Calcio | Inter U23 - Bari | live |  |
+| 05/12 15:00 | 05/12 17:25 | IT - ZONA DAZN | Monza - Como | live | serie-a |
+| 05/12 15:30 | 05/12 16:00 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
+| 05/12 15:30 | 05/12 17:30 | IT - Sky Sport Arena | Bayer Leverkusen - Borussia Moenchengladbach | live |  |
+| 05/12 16:00 | 05/12 16:15 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
+| 05/12 16:30 | 05/12 17:00 | IT - Sky Sport Legend | Lo sbarco del fenomeno: Ronnie e l'Inter | unknown |  |
+| 05/12 17:00 | 05/12 17:30 | IT - Sky Sport Calcio | Uefa Champions League Magazine 2026/2027 Ep.13 30/11/2026 | unknown | champions-league |
+| 05/12 17:25 | 05/12 18:00 | IT - ZONA DAZN | Tarik Muharemovic | unknown |  |
+| 05/12 17:30 | 05/12 19:30 | IT - Sky Sport Arena | Forlì - Spezia | live |  |
+| 05/12 17:30 | 05/12 19:30 | IT - Sky Sport Calcio | Casertana - Potenza | live |  |
+| 05/12 18:00 | 05/12 19:50 | IT - ZONA DAZN | Frosinone - Inter | live | serie-a |
+| 05/12 18:00 | 06/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 05/12 18:30 | 05/12 20:30 | IT - Sky Sport 4K | Nottingham Forest - Brighton | live |  |
+| 05/12 19:15 | 05/12 20:00 | IT - Sky Sport Legend | Parte 1 | unknown |  |
+| 05/12 19:50 | 05/12 20:35 | IT - ZONA DAZN | Here We Go: Storia di Fabrizio Romano | unknown |  |
+| 05/12 20:00 | 05/12 20:45 | IT - Sky Sport Calcio | Sky Saturday Night | live | serie-a |
+| 05/12 20:00 | 05/12 20:45 | IT - Sky Sport Legend | Tokyo | unknown |  |
+| 05/12 20:30 | 05/12 20:45 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
+| 05/12 20:35 | 05/12 21:00 | IT - ZONA DAZN |  | unknown | serie-a |
+| 05/12 20:45 | 05/12 22:45 | IT - Sky Sport 4K | Napoli - Lecce | live |  |
+| 05/12 20:45 | 05/12 22:45 | IT - Sky Sport Calcio | Napoli - Lecce | live |  |
+| 05/12 21:00 | 06/12 00:30 | IT - ZONA DAZN | Barcellona - Celta Vigo | live |  |
+| 05/12 22:15 | 05/12 22:30 | IT - Sky Sport Legend | Tutti I Gol Di Shevchenko In Champions League | unknown | champions-league |
+| 05/12 22:30 | 05/12 23:30 | IT - Sky Sport Legend | Parte 1 | unknown |  |
+| 05/12 22:45 | 06/12 00:00 | IT - Sky Sport 4K | Sky Saturday Night | live | serie-a |
+| 05/12 22:45 | 06/12 00:30 | IT - Sky Sport Arena | Napoli - Lecce | unknown |  |
+| 05/12 22:45 | 06/12 00:00 | IT - Sky Sport Calcio | Sky Saturday Night | live | serie-a |
+| 05/12 23:30 | 06/12 00:30 | IT - Sky Sport Legend | Parte 2 | unknown |  |
+| 06/12 00:00 | 06/12 01:45 | IT - Sky Sport 4K | Napoli - Lecce | unknown |  |
+| 06/12 00:00 | 06/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |

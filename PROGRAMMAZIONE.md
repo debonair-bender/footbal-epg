@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-11-28T22:49:05.748145Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-11-29T03:45:47.939983Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,124 +21,16 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 28/11 01:00 | 28/11 01:35 | IT - Sky Sport Calcio | Europa E Conference League Remix Ep.5 27/11/2026 | unknown |  |
-| 28/11 01:15 | 28/11 01:35 | IT - Sky Sport Max | Paris Saint-Germain - Roma UEFA Champions League | unknown | champions-league |
-| 28/11 01:35 | 28/11 02:25 | IT - Sky Sport Calcio | Bundesliga Matchplan Ep.10 27/11/2026 | unknown |  |
-| 28/11 01:35 | 28/11 02:00 | IT - Sky Sport Max | Manchester City - Napoli UEFA Champions League | unknown | champions-league |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 251 | Next Game: Pescara - Pianese on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 252 | Next Game: Guidonia Montecelio - Campobasso on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 253 | Next Game: Gubbio - Vado on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 254 | Next Game: Carpi - Lecco on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 255 | Next Game: Giugliano - Team Altamura on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 256 | Next Game: Novara - Alcione Milano on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 28/11 02:00 | 28/11 06:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 28/11 02:00 | 28/11 04:00 | IT - Sky Sport Max | Como - AEK Atene UEFA Champions League | unknown | champions-league |
-| 28/11 02:15 | 28/11 02:45 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
-| 28/11 02:25 | 28/11 02:45 | IT - Sky Sport Calcio | Paris Saint-Germain - Roma | unknown | champions-league |
-| 28/11 02:45 | 28/11 04:40 | IT - Sky Sport 4K | Inter - VfB Stoccarda | unknown |  |
-| 28/11 02:45 | 28/11 03:10 | IT - Sky Sport Calcio | Manchester City - Napoli | unknown | champions-league |
-| 28/11 02:50 | 28/11 04:45 | IT - Sky Sport Legend | Milan - Liverpool 2007 | unknown | champions-league |
-| 28/11 03:10 | 28/11 03:45 | IT - Sky Sport Calcio | Noir Marsigliese | unknown |  |
-| 28/11 03:45 | 28/11 04:10 | IT - Sky Sport Calcio | Premier League Preview | unknown |  |
-| 28/11 04:10 | 28/11 06:00 | IT - Sky Sport Calcio | Olympiakos - Milan | unknown |  |
-| 28/11 04:40 | 28/11 04:55 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 251 | Next Game: Pescara - Pianese on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 252 | Next Game: Guidonia Montecelio - Campobasso on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 253 | Next Game: Gubbio - Vado on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 254 | Next Game: Carpi - Lecco on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 255 | Next Game: Giugliano - Team Altamura on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 256 | Next Game: Novara - Alcione Milano on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 28/11 06:00 | 28/11 10:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 28/11 06:00 | 28/11 07:45 | IT - Sky Sport 4K | Monza - Fiorentina | unknown |  |
-| 28/11 06:00 | 28/11 07:45 | IT - Sky Sport Calcio | Venezia - Bologna | unknown |  |
-| 28/11 06:00 | 28/11 07:00 | IT - Sky Sport Legend | Il Processo del 27 Febbraio 1995 | unknown |  |
-| 28/11 06:00 | 28/11 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 28/11 07:00 | 28/11 09:00 | IT - Sky Sport Max | Olympiakos - Milan UEFA Europa League | unknown |  |
-| 28/11 07:45 | 28/11 09:40 | IT - Sky Sport 4K | Inter - VfB Stoccarda | unknown |  |
-| 28/11 07:45 | 28/11 08:15 | IT - Sky Sport Calcio | Champions League Remix Ep.5 27/11/2026 | unknown | champions-league |
-| 28/11 08:00 | 28/11 09:57 | IT - ZONA DAZN | Atalanta - Inter | unknown | serie-a |
-| 28/11 08:15 | 28/11 08:45 | IT - Sky Sport Calcio | Europa E Conference League Remix Ep.5 27/11/2026 | unknown |  |
-| 28/11 08:45 | 28/11 10:35 | IT - Sky Sport Calcio | Paris Saint-Germain - Roma | unknown | champions-league |
-| 28/11 09:00 | 28/11 10:00 | IT - Sky Sport Max | Bundesliga Matchplan Ep.10... | unknown |  |
-| 28/11 09:40 | 28/11 11:40 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
-| 28/11 09:57 | 28/11 10:34 | IT - ZONA DAZN | Pierluigi Collina | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 251 | Next Game: Pescara - Pianese on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 252 | Next Game: Guidonia Montecelio - Campobasso on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 253 | Next Game: Gubbio - Vado on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 254 | Next Game: Carpi - Lecco on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 255 | Next Game: Giugliano - Team Altamura on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 256 | Next Game: Novara - Alcione Milano on 2026-11-28 at 08:00AM EST | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 28/11 10:00 | 28/11 14:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 28/11 10:30 | 28/11 12:25 | IT - Sky Sport Max | Conegliano - Novara CEV Champions League Femminile | unknown | champions-league |
-| 28/11 10:34 | 28/11 12:15 | IT - ZONA DAZN | Bologna - Udinese | unknown | serie-a |
-| 28/11 10:35 | 28/11 11:05 | IT - Sky Sport Calcio | Frank Lampard | unknown | champions-league |
-| 28/11 11:05 | 28/11 12:50 | IT - Sky Sport Calcio | Venezia - Bologna | unknown |  |
-| 28/11 11:40 | 28/11 12:10 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
-| 28/11 12:00 | 28/11 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 28/11 12:10 | 28/11 14:10 | IT - Sky Sport 4K | Juventus - Omonia Nicosia | unknown |  |
-| 28/11 12:25 | 28/11 12:55 | IT - Sky Sport Max | Europa E Conference League Remix Ep | unknown |  |
-| 28/11 12:50 | 28/11 13:20 | IT - Sky Sport Calcio | Champions League Remix Ep.5 27/11/2026 | unknown | champions-league |
-| 28/11 13:05 | 28/11 14:45 | IT - ZONA DAZN | Parma - Roma | unknown | serie-a |
-| 28/11 13:20 | 28/11 13:50 | IT - Sky Sport Calcio | Europa E Conference League Remix Ep.5 27/11/2026 | unknown |  |
-| 28/11 14:00 | 28/11 17:25 | IT - Sky Sport 251 | Pescara - Pianese | live |  |
-| 28/11 14:00 | 28/11 17:25 | IT - Sky Sport 252 | Guidonia Montecelio - Campobasso | live |  |
-| 28/11 14:00 | 28/11 17:25 | IT - Sky Sport 253 | Gubbio - Vado | live |  |
-| 28/11 14:00 | 28/11 17:25 | IT - Sky Sport 254 | Carpi - Lecco | live |  |
-| 28/11 14:00 | 28/11 17:25 | IT - Sky Sport 255 | Giugliano - Team Altamura | live |  |
-| 28/11 14:00 | 28/11 18:00 | IT - Sky Sport 256 | Novara - Alcione Milano | live |  |
-| 28/11 14:00 | 28/11 18:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 28/11 14:00 | 28/11 18:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 28/11 14:00 | 28/11 18:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 28/11 14:10 | 28/11 15:55 | IT - Sky Sport 4K | Milan - Frosinone | unknown |  |
-| 28/11 14:20 | 28/11 16:20 | IT - Sky Sport Calcio | Pescara - Pianese | live |  |
-| 28/11 14:45 | 28/11 17:30 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
-| 28/11 14:45 | 28/11 17:00 | IT - ZONA DAZN | Frosinone - Parma | live | serie-a |
-| 28/11 15:15 | 28/11 15:45 | IT - Sky Sport NBA | Basket Room Serie A 2026/2027... | unknown | serie-a |
-| 28/11 15:55 | 28/11 18:00 | IT - Sky Sport 4K | Manchester United - Brentford | live |  |
-| 28/11 16:50 | 28/11 17:20 | IT - Sky Sport Calcio | Champions League Remix Ep.5 27/11/2026 | unknown | champions-league |
-| 28/11 17:00 | 28/11 20:52 | IT - ZONA DAZN | Torino - Lazio | live | serie-a |
-| 28/11 17:20 | 28/11 19:30 | IT - Sky Sport Calcio | Salernitana - Monopoli | live |  |
-| 28/11 17:25 | 28/11 20:00 | IT - Sky Sport 251 | Salernitana - Monopoli | live |  |
-| 28/11 17:25 | 28/11 21:00 | IT - Sky Sport 252 | Ospitaletto - Union Brescia | live |  |
-| 28/11 17:25 | 28/11 21:00 | IT - Sky Sport 253 | Sorrento - Cosenza | live |  |
-| 28/11 17:25 | 28/11 21:00 | IT - Sky Sport 254 | Pergolettese - Giana Erminio | live |  |
-| 28/11 17:25 | 28/11 21:00 | IT - Sky Sport 255 | Lumezzane - Desenzano | live |  |
-| 28/11 17:30 | 28/11 19:10 | IT - Rai Movie | Bar Sport | unknown |  |
-| 28/11 17:35 | 28/11 18:10 | IT - Sky Sport Max | Champions League Remix Ep.5... | unknown | champions-league |
-| 28/11 18:00 | 28/11 22:00 | IT - Sky Sport 256 | Signing Off | unknown |  |
-| 28/11 18:00 | 28/11 22:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 28/11 18:00 | 28/11 22:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 28/11 18:00 | 28/11 22:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 28/11 18:00 | 28/11 18:15 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
-| 28/11 18:00 | 29/11 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 28/11 18:10 | 28/11 18:25 | IT - Sky Sport Max | Olympiakos - Milan UEFA Europa League | unknown |  |
-| 28/11 18:30 | 28/11 20:15 | IT - Sky Sport Legend | Inter - Lazio 1998 | unknown |  |
 | 28/11 20:00 | 29/11 00:30 | IT - Sky Sport 251 | Inter - Genoa | live | serie-a |
-| 28/11 20:00 | 28/11 20:40 | IT - Sky Sport Calcio | Sky Saturday Night | live | serie-a |
-| 28/11 20:30 | 28/11 21:05 | IT - Sky Sport Legend | Batistuta | unknown |  |
-| 28/11 20:40 | 28/11 22:45 | IT - Sky Sport 4K | Inter - Genoa | live |  |
-| 28/11 20:40 | 28/11 22:45 | IT - Sky Sport Calcio | Inter - Genoa | live |  |
-| 28/11 20:52 | 28/11 23:01 | IT - ZONA DAZN | Real Madrid - Alaves | live |  |
 | 28/11 21:00 | 29/11 01:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 28/11 21:00 | 29/11 01:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
 | 28/11 21:00 | 29/11 01:00 | IT - Sky Sport 254 | Signing Off | unknown |  |
 | 28/11 21:00 | 29/11 01:00 | IT - Sky Sport 255 | Signing Off | unknown |  |
-| 28/11 21:05 | 28/11 22:00 | IT - Sky Sport Legend | La maledizione | unknown |  |
 | 28/11 22:00 | 29/11 02:00 | IT - Sky Sport 256 | Signing Off | unknown |  |
 | 28/11 22:00 | 29/11 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
 | 28/11 22:00 | 29/11 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
 | 28/11 22:00 | 29/11 02:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 28/11 22:45 | 28/11 23:55 | IT - Sky Sport 4K | Sky Saturday Night | live | serie-a |
-| 28/11 22:45 | 29/11 00:00 | IT - Sky Sport Calcio | Sky Saturday Night | live | serie-a |
-| 28/11 22:55 | 28/11 23:45 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
 | 28/11 23:00 | 29/11 00:45 | IT - Sky Sport Max | Inter - Genoa Serie A | unknown | serie-a |
-| 28/11 23:01 | 28/11 23:23 | IT - ZONA DAZN | Bordocam Roma - Inter 2026/27 | unknown |  |
 | 28/11 23:23 | 29/11 00:30 | IT - ZONA DAZN | 10a g | unknown | serie-a |
 | 28/11 23:45 | 29/11 00:30 | IT - Sky Sport Legend | Ep.2 | unknown |  |
 | 28/11 23:55 | 29/11 01:45 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |

@@ -1,189 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:28:28.523860Z",
+  "updatedAt": "2026-11-30T15:32:29.610074Z",
   "timezone": "Europe/Rome",
   "programmes": [
-    {
-      "id": "003f845ee1427170d5fb5f3b",
-      "channelId": "ZONADAZN.it",
-      "source": "it",
-      "startUtc": "2026-11-29T18:30:00Z",
-      "endUtc": "2026-11-29T23:30:00Z",
-      "title": "Como - Juventus",
-      "subtitle": "",
-      "description": "S2026 — Bologna - Lazio\nSerie A - 13a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "26e8d223c8c64527e3435cd6",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-11-29T19:45:00Z",
-      "endUtc": "2026-11-29T23:45:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b7f1fe0fe2e7e9fc4b4604aa",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-11-29T20:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "534b8e2349bdb3a94c08812e",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-11-29T20:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "91f32583d83eb7a63df1ebae",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-11-29T20:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "c3433081e9a5476b9490bdc4",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-11-29T20:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9ea5dc5c936be4eaf31c15ef",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-11-29T20:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3757d8ef131d9513f37019b4",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-11-29T20:00:00Z",
-      "endUtc": "2026-11-30T00:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "dda4a73cc008db5a04412d50",
-      "channelId": "SkySportMax.it",
-      "source": "it",
-      "startUtc": "2026-11-29T22:00:00Z",
-      "endUtc": "2026-11-29T23:45:00Z",
-      "title": "Roma - Monza Serie A",
-      "subtitle": "",
-      "description": "",
-      "categories": [
-        "Sport",
-        "Sports"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a554b446527424cba5e750eb",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-11-29T22:10:00Z",
-      "endUtc": "2026-11-29T23:55:00Z",
-      "title": "Roma - Monza",
-      "subtitle": "",
-      "description": "S2026 E39\nGiallorossi ancora imbattuti, 9 vittorie e 3 pari. Monza reduce dal 3-0 ai viola, dopo 4 ko. Sempre sconfitto nei 4 precedenti all'Olimpico (sponda Roma). TC: Gentile-Scarchilli.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
     {
       "id": "01be80d81c57dce28932577d",
       "channelId": "SkySport24.it",
@@ -199,202 +18,6 @@
       ],
       "competitions": [],
       "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "eb0831eabe2105e2ed14550a",
-      "channelId": "SkySportArena.it",
-      "source": "it",
-      "startUtc": "2026-11-29T23:00:00Z",
-      "endUtc": "2026-11-30T01:00:00Z",
-      "title": "Arsenal - Manchester City",
-      "subtitle": "",
-      "description": "E120\nDall'Emirates Stadium di Londra, Inghilterra.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "535f2f601ecf032c9f73da86",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2026-11-29T23:00:00Z",
-      "endUtc": "2026-11-29T23:30:00Z",
-      "title": "Sky Calcio Club Senza Giacca (Diretta)",
-      "subtitle": "",
-      "description": "Sky Calcio Club Senza Giacca (Diretta)\n... Giacca (Diretta). - Il fatto del giorno o della settimana affrontato con la consueta competenza insieme alle anticipazioni sulle coppe europee rendono imperdibili gli ultimi 30 minuti del Club, da vivere senza giacca.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "a460f07ab799195d7c778e6c",
-      "channelId": "ZONADAZN2.it",
-      "source": "it",
-      "startUtc": "2026-11-29T23:00:00Z",
-      "endUtc": "2026-11-30T05:00:00Z",
-      "title": "Nessun evento in onda",
-      "subtitle": "",
-      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
-      "categories": [
-        "Altri Programmi",
-        "Altri Canali"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "38f58489f51d82ae40514e89",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-11-29T23:45:00Z",
-      "endUtc": "2026-11-30T03:45:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "64923b5ec6a1cafda724ad9f",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-11-29T23:55:00Z",
-      "endUtc": "2026-11-30T00:25:00Z",
-      "title": "Olympiakos - Milan",
-      "subtitle": "",
-      "description": "S2026 E37\nGreci ancora imbattuti a quota 10. Il Milan resta con 3 punti dopo i ko con Bournemouth e Ferencvaros. In vantaggio 2 a 1 nei 4 precedenti, un pareggio. TC: Gentile-Marchegiani.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7d1ba15176259ac9e54858c7",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T04:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d962aa277426ac3ff30213f8",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T04:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "6837c8113cbc5e88567a5b92",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T04:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a30201285b21e70d8f1d36fe",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T04:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "33fd50731b07640c6401e0e5",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T04:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "e5043a407ec70aaeee628291",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-11-30T00:00:00Z",
-      "endUtc": "2026-11-30T04:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
       "matchEligible": true
     },
     {
@@ -426,6 +49,132 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c6255a439401435dad9479da",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-11-30T01:00:00Z",
+      "endUtc": "2026-11-30T05:00:00Z",
+      "title": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "subtitle": "",
+      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "de34c418c1fa3aabf774cf48",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-11-30T01:00:00Z",
+      "endUtc": "2026-11-30T05:00:00Z",
+      "title": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2c6e78cd42d3822c6ab0472b",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-11-30T01:00:00Z",
+      "endUtc": "2026-11-30T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f5a857c040aceb25f0274832",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-11-30T01:00:00Z",
+      "endUtc": "2026-11-30T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "58e60067baff4b7ac455f460",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-11-30T01:00:00Z",
+      "endUtc": "2026-11-30T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "38cbf17fa07e71dd95a6c2d0",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-11-30T01:00:00Z",
+      "endUtc": "2026-11-30T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "75a368db51b709171c028639",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-11-30T01:00:00Z",
+      "endUtc": "2026-11-30T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -517,132 +266,6 @@
       "matchEligible": true
     },
     {
-      "id": "742a131555d15e156d27ce90",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-11-30T03:45:00Z",
-      "endUtc": "2026-11-30T07:45:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "1f3296d91fe78fccaf2edef7",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-11-30T04:00:00Z",
-      "endUtc": "2026-11-30T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "ca740eb178d571de3d3db96b",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-11-30T04:00:00Z",
-      "endUtc": "2026-11-30T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "0d46a528bb4c468ca1129881",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-11-30T04:00:00Z",
-      "endUtc": "2026-11-30T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "25f319d20706224a8da31932",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-11-30T04:00:00Z",
-      "endUtc": "2026-11-30T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "41c81106c43d497d00a7998f",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-11-30T04:00:00Z",
-      "endUtc": "2026-11-30T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b7cd2bb8dc2ba1d6e2fe324f",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-11-30T04:00:00Z",
-      "endUtc": "2026-11-30T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "e894a456d46d77976575a5e6",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -692,6 +315,132 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e9f85da4690f3f746b8e6b81",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-11-30T05:00:00Z",
+      "endUtc": "2026-11-30T09:00:00Z",
+      "title": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "subtitle": "",
+      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ab367541ad686c0a44d12eb1",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-11-30T05:00:00Z",
+      "endUtc": "2026-11-30T09:00:00Z",
+      "title": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a5cd731237d5fb974d54d2a4",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-11-30T05:00:00Z",
+      "endUtc": "2026-11-30T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "865b9a40f783b748814d035d",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-11-30T05:00:00Z",
+      "endUtc": "2026-11-30T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a11cc8bf841da053173c5206",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-11-30T05:00:00Z",
+      "endUtc": "2026-11-30T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5b0ed216f6ec5973c9b18541",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-11-30T05:00:00Z",
+      "endUtc": "2026-11-30T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "13a99d10c1f0df518399c6b3",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-11-30T05:00:00Z",
+      "endUtc": "2026-11-30T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -840,161 +589,17 @@
       "matchEligible": true
     },
     {
-      "id": "def7bdc459b6c9b0d67850c3",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-11-30T07:45:00Z",
-      "endUtc": "2026-11-30T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "6c1340d761c6505447a59294",
+      "id": "dde26c660db5bf9106d56080",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2026-11-30T07:55:00Z",
-      "endUtc": "2026-11-30T09:40:00Z",
+      "endUtc": "2026-11-30T09:45:00Z",
       "title": "Borussia Dortmund - Bayer Leverkusen",
       "subtitle": "",
       "description": "S2026 E60\n... Bundesliga. - Dal Signal Iduna Park di Dortmund, Germania.",
       "categories": [
         "Sports",
         "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "197a4bf0fb46e0cce86d6dd9",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-11-30T08:00:00Z",
-      "endUtc": "2026-11-30T12:00:00Z",
-      "title": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
-      "subtitle": "",
-      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "83d38f5aca412f6adbbeba02",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-11-30T08:00:00Z",
-      "endUtc": "2026-11-30T12:00:00Z",
-      "title": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "537adbb5c50aa0dadd8b36f3",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-11-30T08:00:00Z",
-      "endUtc": "2026-11-30T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "f44675f487495e1941eed4d6",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-11-30T08:00:00Z",
-      "endUtc": "2026-11-30T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "43548dc47b1260835e3e7669",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-11-30T08:00:00Z",
-      "endUtc": "2026-11-30T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "4cd04d53452682367ad26df0",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-11-30T08:00:00Z",
-      "endUtc": "2026-11-30T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "39dd0630fda2c2aed7058876",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-11-30T08:00:00Z",
-      "endUtc": "2026-11-30T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -1016,6 +621,132 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3fd367753efa0212692cc0a4",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-11-30T09:00:00Z",
+      "endUtc": "2026-11-30T13:00:00Z",
+      "title": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "subtitle": "",
+      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2159fb625e3bb0163d453ff0",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-11-30T09:00:00Z",
+      "endUtc": "2026-11-30T13:00:00Z",
+      "title": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "633ca594a93356b0ad0d83e7",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-11-30T09:00:00Z",
+      "endUtc": "2026-11-30T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "483a9f7ab2950e197befd6ff",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-11-30T09:00:00Z",
+      "endUtc": "2026-11-30T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bc9dd300358cbb6a8a16ce42",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-11-30T09:00:00Z",
+      "endUtc": "2026-11-30T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "141d7bcf2d63c92489fdcfab",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-11-30T09:00:00Z",
+      "endUtc": "2026-11-30T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "efbcd059acf1b72c1e6aa660",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-11-30T09:00:00Z",
+      "endUtc": "2026-11-30T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -1056,11 +787,11 @@
       "matchEligible": true
     },
     {
-      "id": "c214ff33c95e7df25cefa033",
+      "id": "e434794a2ff38c7f2e1b28c9",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2026-11-30T09:40:00Z",
-      "endUtc": "2026-11-30T11:25:00Z",
+      "startUtc": "2026-11-30T09:45:00Z",
+      "endUtc": "2026-11-30T11:30:00Z",
       "title": "Everton - Liverpool",
       "subtitle": "",
       "description": "S2026 E115\nFrom Hill Dickinson Stadium in Liverpool, Merseyside, England.",
@@ -1126,11 +857,11 @@
       "matchEligible": true
     },
     {
-      "id": "679bbc8ec8387f19ee3f7ce5",
+      "id": "01cb16105e39ae2a8465df55",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2026-11-30T11:25:00Z",
-      "endUtc": "2026-11-30T12:25:00Z",
+      "startUtc": "2026-11-30T11:30:00Z",
+      "endUtc": "2026-11-30T12:30:00Z",
       "title": "Ep.15",
       "subtitle": "",
       "description": "S2025 E15\nLa trasmissione dedicata ai gol della Serie A, con la \"Gol Collection\" e gli \"SkyLights\" delle partite giocate. Inoltre, interviste e collegamenti con gli inviati.",
@@ -1181,17 +912,16 @@
       "matchEligible": true
     },
     {
-      "id": "7d13ec09f95247850f8b8340",
-      "channelId": "SkySport251.it",
+      "id": "482421790f06c66203f3bd29",
+      "channelId": "RAISport.it",
       "source": "it",
-      "startUtc": "2026-11-30T12:00:00Z",
-      "endUtc": "2026-11-30T16:00:00Z",
-      "title": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "startUtc": "2026-11-30T12:20:00Z",
+      "endUtc": "2026-11-30T15:20:00Z",
+      "title": "Calcio: Mondiali Under 17",
       "subtitle": "",
-      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "description": "",
       "categories": [
         "Sport",
-        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -1199,107 +929,16 @@
       "matchEligible": true
     },
     {
-      "id": "87131544643cc03e7f7f6db7",
-      "channelId": "SkySport252.it",
+      "id": "fed69028fdca6c2835e58615",
+      "channelId": "RaiSport1.it",
       "source": "it",
-      "startUtc": "2026-11-30T12:00:00Z",
-      "endUtc": "2026-11-30T16:00:00Z",
-      "title": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "startUtc": "2026-11-30T12:20:00Z",
+      "endUtc": "2026-11-30T15:20:00Z",
+      "title": "Calcio: Mondiali Under 17",
       "subtitle": "",
-      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "description": "",
       "categories": [
         "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d69403488eb7c8e2a7bdca19",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-11-30T12:00:00Z",
-      "endUtc": "2026-11-30T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a36647e03346e6fb6c95040d",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-11-30T12:00:00Z",
-      "endUtc": "2026-11-30T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "38bc71c74e111d662ab8e083",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-11-30T12:00:00Z",
-      "endUtc": "2026-11-30T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d805573589a14cf0b6663010",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-11-30T12:00:00Z",
-      "endUtc": "2026-11-30T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2198d9795df5cca123b478ad",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-11-30T12:00:00Z",
-      "endUtc": "2026-11-30T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -1324,17 +963,143 @@
       "matchEligible": true
     },
     {
-      "id": "4f5e6e1045732a3076730870",
+      "id": "6df96c8566732a5e025abae0",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2026-11-30T12:50:00Z",
-      "endUtc": "2026-11-30T14:40:00Z",
+      "startUtc": "2026-11-30T12:55:00Z",
+      "endUtc": "2026-11-30T14:45:00Z",
       "title": "Roma - Monza",
       "subtitle": "",
       "description": "S2026 E39\nGiallorossi ancora imbattuti, 9 vittorie e 3 pari. Monza reduce dal 3-0 ai viola, dopo 4 ko. Sempre sconfitto nei 4 precedenti all'Olimpico (sponda Roma). TC: Gentile-Scarchilli.",
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9ab08490b954bdcf1d8036f7",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-11-30T13:00:00Z",
+      "endUtc": "2026-11-30T17:00:00Z",
+      "title": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "subtitle": "",
+      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3a19fa90b3331873e8e5bc69",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-11-30T13:00:00Z",
+      "endUtc": "2026-11-30T17:00:00Z",
+      "title": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0bed5304e20a2df7e7a1065f",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-11-30T13:00:00Z",
+      "endUtc": "2026-11-30T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3396b5bfd7307006d3857030",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-11-30T13:00:00Z",
+      "endUtc": "2026-11-30T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8d22aa5dd20a95b66b549148",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-11-30T13:00:00Z",
+      "endUtc": "2026-11-30T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e71c72709507bee4674f0919",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-11-30T13:00:00Z",
+      "endUtc": "2026-11-30T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "93aa015b50034a491b1ba113",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-11-30T13:00:00Z",
+      "endUtc": "2026-11-30T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -1394,11 +1159,11 @@
       "matchEligible": true
     },
     {
-      "id": "672c8c6549c827809ecfc1de",
+      "id": "94975dbff8a5d6e3b012ecd5",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2026-11-30T14:40:00Z",
-      "endUtc": "2026-11-30T16:25:00Z",
+      "startUtc": "2026-11-30T14:45:00Z",
+      "endUtc": "2026-11-30T16:30:00Z",
       "title": "Arsenal - Manchester City",
       "subtitle": "",
       "description": "S2026 E120\nReduci da un pari rispettivamente contro Newcastle e Fulham. Gunners sempre in vetta a +6 sul City che non ha mai vinto nelle ultime 3 di Premier a Londra. TC: Massimo Marianella.",
@@ -1466,132 +1231,6 @@
       "matchEligible": true
     },
     {
-      "id": "59b01ccc2e1ed6629b806b12",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-11-30T16:00:00Z",
-      "endUtc": "2026-11-30T19:30:00Z",
-      "title": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
-      "subtitle": "",
-      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "4302b3e47401130adab5958b",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-11-30T16:00:00Z",
-      "endUtc": "2026-11-30T19:00:00Z",
-      "title": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "875bd1d09e295936517ffd11",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-11-30T16:00:00Z",
-      "endUtc": "2026-11-30T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "42122fa702d2ad5c8bac6078",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-11-30T16:00:00Z",
-      "endUtc": "2026-11-30T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "e8362c2bf2ee729b03daf5b4",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-11-30T16:00:00Z",
-      "endUtc": "2026-11-30T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "86c1329288af172ea1c8d68d",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-11-30T16:00:00Z",
-      "endUtc": "2026-11-30T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "eae4fdf5d43f2dee97f70a3d",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-11-30T16:00:00Z",
-      "endUtc": "2026-11-30T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "c8e5c8005a5624a236ee7a8e",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -1641,6 +1280,132 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "11107a5cf9354f18c64620ec",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "endUtc": "2026-11-30T19:30:00Z",
+      "title": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "subtitle": "",
+      "description": "Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1731f1f1e10791b262b81856",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "endUtc": "2026-11-30T19:00:00Z",
+      "title": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "01153649a51197eda62b63bd",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "endUtc": "2026-11-30T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c9095913bad95c7cc12fab1d",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "endUtc": "2026-11-30T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0cf2a171be432978e3a14170",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "endUtc": "2026-11-30T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "68f6e01358cabd9cc1724e6e",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "endUtc": "2026-11-30T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d85552f5d61c25aec75b1d20",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "endUtc": "2026-11-30T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -1920,96 +1685,6 @@
       "matchEligible": true
     },
     {
-      "id": "3886b297aa1cd29f70e358e2",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-11-30T20:00:00Z",
-      "endUtc": "2026-12-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2ddbe674854cb6d7889a899a",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-11-30T20:00:00Z",
-      "endUtc": "2026-12-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "75b9ca0d3ca45516fba0d6a8",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-11-30T20:00:00Z",
-      "endUtc": "2026-12-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "13daf9ce04061089c189a01c",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-11-30T20:00:00Z",
-      "endUtc": "2026-12-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "4704ac008d7aa566ef1fdb76",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-11-30T20:00:00Z",
-      "endUtc": "2026-12-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "f4c4203efd5b85278b42b8b6",
       "channelId": "SkySportMax.it",
       "source": "it",
@@ -2040,6 +1715,96 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b79dbe1abad34e5df552d1e1",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-11-30T21:00:00Z",
+      "endUtc": "2026-12-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3654bbf66850783e14ad165c",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-11-30T21:00:00Z",
+      "endUtc": "2026-12-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "694c99e3509e61f021765ca3",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-11-30T21:00:00Z",
+      "endUtc": "2026-12-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fdc8ec576cdcc7f2963a9546",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-11-30T21:00:00Z",
+      "endUtc": "2026-12-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "578a6072e520e422a78874ad",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-11-30T21:00:00Z",
+      "endUtc": "2026-12-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -2277,96 +2042,6 @@
       "matchEligible": true
     },
     {
-      "id": "7b02f80c88081a64a5b541a7",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-01T00:00:00Z",
-      "endUtc": "2026-12-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2919f3e12a31bc6588411f78",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-01T00:00:00Z",
-      "endUtc": "2026-12-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "46ae20e9a5cfc46b890a140d",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-01T00:00:00Z",
-      "endUtc": "2026-12-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "443672c0f19a9786ee7e7751",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-01T00:00:00Z",
-      "endUtc": "2026-12-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "eac8a206fcbb9197f4f39ac9",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-01T00:00:00Z",
-      "endUtc": "2026-12-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "61835baefab8f2b64afa0856",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -2429,6 +2104,96 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "32587df949809fd192b79826",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-01T01:00:00Z",
+      "endUtc": "2026-12-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "68869bdaddb348f675e91efc",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-01T01:00:00Z",
+      "endUtc": "2026-12-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c2af4b0115b70a437c831f93",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-01T01:00:00Z",
+      "endUtc": "2026-12-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3502b269d47a6a07ef981d63",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-01T01:00:00Z",
+      "endUtc": "2026-12-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "221a5e0d301cc14c1bfea02d",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-01T01:00:00Z",
+      "endUtc": "2026-12-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -2577,11 +2342,11 @@
       "matchEligible": true
     },
     {
-      "id": "3b8b1eb3946b13bb1158cb7f",
+      "id": "eed58642d4c06599b35c2ceb",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-01T04:00:00Z",
-      "endUtc": "2026-12-01T08:00:00Z",
+      "startUtc": "2026-12-01T05:00:00Z",
+      "endUtc": "2026-12-01T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
@@ -2595,11 +2360,11 @@
       "matchEligible": true
     },
     {
-      "id": "730e8a83fc754f488b5e2195",
+      "id": "9a96ed70c88170a1102fd156",
       "channelId": "SkySport254.it",
       "source": "it",
-      "startUtc": "2026-12-01T04:00:00Z",
-      "endUtc": "2026-12-01T08:00:00Z",
+      "startUtc": "2026-12-01T05:00:00Z",
+      "endUtc": "2026-12-01T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
@@ -2613,11 +2378,11 @@
       "matchEligible": true
     },
     {
-      "id": "a8807e316ba48538fc90f74b",
+      "id": "a3a80dc92016f0334d586180",
       "channelId": "SkySport255.it",
       "source": "it",
-      "startUtc": "2026-12-01T04:00:00Z",
-      "endUtc": "2026-12-01T08:00:00Z",
+      "startUtc": "2026-12-01T05:00:00Z",
+      "endUtc": "2026-12-01T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
@@ -2631,11 +2396,11 @@
       "matchEligible": true
     },
     {
-      "id": "273bb74268cac963285bce51",
+      "id": "8421390a950ab847b45eae19",
       "channelId": "SkySport256.it",
       "source": "it",
-      "startUtc": "2026-12-01T04:00:00Z",
-      "endUtc": "2026-12-01T08:00:00Z",
+      "startUtc": "2026-12-01T05:00:00Z",
+      "endUtc": "2026-12-01T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
@@ -2649,11 +2414,11 @@
       "matchEligible": true
     },
     {
-      "id": "62f759389e1f07f43408aa73",
+      "id": "ad70424cac98997d021489a1",
       "channelId": "SkySport257.it",
       "source": "it",
-      "startUtc": "2026-12-01T04:00:00Z",
-      "endUtc": "2026-12-01T08:00:00Z",
+      "startUtc": "2026-12-01T05:00:00Z",
+      "endUtc": "2026-12-01T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
@@ -2847,96 +2612,6 @@
       "matchEligible": true
     },
     {
-      "id": "8132129309182aeb0478d0df",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-01T08:00:00Z",
-      "endUtc": "2026-12-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d3d2ccf7451cfb85536eece3",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-01T08:00:00Z",
-      "endUtc": "2026-12-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "09489a9ab9a2f7f844f9ae1f",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-01T08:00:00Z",
-      "endUtc": "2026-12-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "02ecdf4049fd04c0ff2db656",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-01T08:00:00Z",
-      "endUtc": "2026-12-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "debb9d78ab6d572db34ce041",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-01T08:00:00Z",
-      "endUtc": "2026-12-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "a8ca0bf10648f68ea900d4a0",
       "channelId": "SkySportMax.it",
       "source": "it",
@@ -2952,6 +2627,96 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9407937dddfb22988c915537",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-01T09:00:00Z",
+      "endUtc": "2026-12-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "294e0d36f7eee302e10f3db7",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-01T09:00:00Z",
+      "endUtc": "2026-12-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f811e538618a111f5a1ac3a7",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-01T09:00:00Z",
+      "endUtc": "2026-12-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b1155d8afeb6d9465498bcf7",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-01T09:00:00Z",
+      "endUtc": "2026-12-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "752ce7fb2206f66048837b83",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-01T09:00:00Z",
+      "endUtc": "2026-12-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -3134,96 +2899,6 @@
       "matchEligible": true
     },
     {
-      "id": "d86e75671d3b12bfbd942da1",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-01T12:00:00Z",
-      "endUtc": "2026-12-01T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "8dd7efacaed57149b46ca303",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-01T12:00:00Z",
-      "endUtc": "2026-12-01T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "f82b727a416875286f35cfb1",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-01T12:00:00Z",
-      "endUtc": "2026-12-01T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "16d24610f01e929732aa33af",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-01T12:00:00Z",
-      "endUtc": "2026-12-01T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "6b171bd94e8499fbecc259ff",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-01T12:00:00Z",
-      "endUtc": "2026-12-01T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "f86d6f64761d4ccc2c7439b8",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -3288,6 +2963,96 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d70b461c33cadef1867fc879",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-01T13:00:00Z",
+      "endUtc": "2026-12-01T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "adbce5c38b6c4e97046c9c45",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-01T13:00:00Z",
+      "endUtc": "2026-12-01T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3860bf1f85c10ec5edfabd63",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-01T13:00:00Z",
+      "endUtc": "2026-12-01T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5ebc10d934ea082731a24f65",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-01T13:00:00Z",
+      "endUtc": "2026-12-01T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c5740cd9e3aab84879acffbf",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-01T13:00:00Z",
+      "endUtc": "2026-12-01T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -3561,11 +3326,45 @@
       "matchEligible": true
     },
     {
-      "id": "c9e299849032080d95f49b33",
+      "id": "3311b4f6dfbe80b273d28326",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-01T16:15:00Z",
+      "endUtc": "2026-12-01T18:15:00Z",
+      "title": "Inter - VfB Stoccarda",
+      "subtitle": "",
+      "description": "S2026 E93\n... League. - Nessun precedente. L'Inter sale a quota 6 dopo le vittorie con Shakhtar e Feyenoord. Lo Stoccarda resta a 7 dopo la sconfitta con il Galatasaray (2-0). TC: Caressa-Bergomi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "674097033aa968da76208f5f",
+      "channelId": "Rai2.it",
+      "source": "it",
+      "startUtc": "2026-12-01T16:20:00Z",
+      "endUtc": "2026-12-01T17:20:00Z",
+      "title": "Calcio: Mondiali femminili",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "915260ad7ddf687709a535b0",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-01T16:00:00Z",
-      "endUtc": "2026-12-01T20:00:00Z",
+      "startUtc": "2026-12-01T17:00:00Z",
+      "endUtc": "2026-12-01T21:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
@@ -3579,11 +3378,11 @@
       "matchEligible": true
     },
     {
-      "id": "8fe8740ddc9a51db6735581c",
+      "id": "3cb946095e6bfd9a4619a46f",
       "channelId": "SkySport254.it",
       "source": "it",
-      "startUtc": "2026-12-01T16:00:00Z",
-      "endUtc": "2026-12-01T20:00:00Z",
+      "startUtc": "2026-12-01T17:00:00Z",
+      "endUtc": "2026-12-01T21:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
@@ -3597,11 +3396,11 @@
       "matchEligible": true
     },
     {
-      "id": "e722e72f40fb18dbe16c522e",
+      "id": "6eb8a82969d963e5b5b71cec",
       "channelId": "SkySport255.it",
       "source": "it",
-      "startUtc": "2026-12-01T16:00:00Z",
-      "endUtc": "2026-12-01T20:00:00Z",
+      "startUtc": "2026-12-01T17:00:00Z",
+      "endUtc": "2026-12-01T21:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
@@ -3615,11 +3414,11 @@
       "matchEligible": true
     },
     {
-      "id": "06abbee3e3d5ec79ca82a8c1",
+      "id": "b076ab0af9ca3c9c1f596da3",
       "channelId": "SkySport256.it",
       "source": "it",
-      "startUtc": "2026-12-01T16:00:00Z",
-      "endUtc": "2026-12-01T20:00:00Z",
+      "startUtc": "2026-12-01T17:00:00Z",
+      "endUtc": "2026-12-01T21:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
@@ -3633,11 +3432,11 @@
       "matchEligible": true
     },
     {
-      "id": "1e4a4cc3bd84a39e95a6c673",
+      "id": "67ba82ce593e286d78463f02",
       "channelId": "SkySport257.it",
       "source": "it",
-      "startUtc": "2026-12-01T16:00:00Z",
-      "endUtc": "2026-12-01T20:00:00Z",
+      "startUtc": "2026-12-01T17:00:00Z",
+      "endUtc": "2026-12-01T21:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
@@ -3645,23 +3444,6 @@
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3311b4f6dfbe80b273d28326",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-12-01T16:15:00Z",
-      "endUtc": "2026-12-01T18:15:00Z",
-      "title": "Inter - VfB Stoccarda",
-      "subtitle": "",
-      "description": "S2026 E93\n... League. - Nessun precedente. L'Inter sale a quota 6 dopo le vittorie con Shakhtar e Feyenoord. Lo Stoccarda resta a 7 dopo la sconfitta con il Galatasaray (2-0). TC: Caressa-Bergomi.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -3720,6 +3502,23 @@
         "champions-league"
       ],
       "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "be92c9c02f6a171b3d85ac7d",
+      "channelId": "Rai2.it",
+      "source": "it",
+      "startUtc": "2026-12-01T17:25:00Z",
+      "endUtc": "2026-12-01T18:45:00Z",
+      "title": "Calcio: Mondiali femminili",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
       "matchEligible": true
     },
     {
@@ -3831,96 +3630,6 @@
       "matchEligible": true
     },
     {
-      "id": "6435cdce7a4c148ec54993bb",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-01T20:00:00Z",
-      "endUtc": "2026-12-02T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b2eeceb015d0e976eb00a4c9",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-01T20:00:00Z",
-      "endUtc": "2026-12-02T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "89b9ec23f52c11f67ef4497a",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-01T20:00:00Z",
-      "endUtc": "2026-12-02T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "bdfb6399a223350d1b7d31ec",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-01T20:00:00Z",
-      "endUtc": "2026-12-02T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d293ee331b3a82e1154df28c",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-01T20:00:00Z",
-      "endUtc": "2026-12-02T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "8443f2e8059c060fdc6ff2c5",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -3966,6 +3675,96 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "faf8457c929b6d218638bce3",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-01T21:00:00Z",
+      "endUtc": "2026-12-02T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0e44cce17f1440f44558c0f8",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-01T21:00:00Z",
+      "endUtc": "2026-12-02T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "073cc4600273f963a8db0111",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-01T21:00:00Z",
+      "endUtc": "2026-12-02T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7253607bf1e4bfd238de92c1",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-01T21:00:00Z",
+      "endUtc": "2026-12-02T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8811fae10aa7309a5bc10019",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-01T21:00:00Z",
+      "endUtc": "2026-12-02T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -4207,96 +4006,6 @@
       "matchEligible": true
     },
     {
-      "id": "1ea5f5e71df2c97e8b30b31f",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-02T00:00:00Z",
-      "endUtc": "2026-12-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "286ddbe86055ac6da2da6528",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-02T00:00:00Z",
-      "endUtc": "2026-12-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d2b26543f73773a326a31d30",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-02T00:00:00Z",
-      "endUtc": "2026-12-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "118c822965efed553e1b0c90",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-02T00:00:00Z",
-      "endUtc": "2026-12-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "61b11b9241fb95b4c1c7f910",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-02T00:00:00Z",
-      "endUtc": "2026-12-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "cbd6a2adfc1698ec05cffc9e",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -4341,6 +4050,96 @@
       "description": "",
       "categories": [
         "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7e8332de00f53ae66226df47",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-02T01:00:00Z",
+      "endUtc": "2026-12-02T05:00:00Z",
+      "title": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "25af2a65af4c8e51efa26959",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-02T01:00:00Z",
+      "endUtc": "2026-12-02T05:00:00Z",
+      "title": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1f9637c28627f282c78ce4fe",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-02T01:00:00Z",
+      "endUtc": "2026-12-02T05:00:00Z",
+      "title": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a1a972df308919ef04d927c8",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-02T01:00:00Z",
+      "endUtc": "2026-12-02T05:00:00Z",
+      "title": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7fb5d0792fe76264239756a6",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-02T01:00:00Z",
+      "endUtc": "2026-12-02T05:00:00Z",
+      "title": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -4545,96 +4344,6 @@
       "matchEligible": true
     },
     {
-      "id": "bf6415e1ad593789921c4332",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-02T04:00:00Z",
-      "endUtc": "2026-12-02T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b21d4565ea4638df5731daf9",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-02T04:00:00Z",
-      "endUtc": "2026-12-02T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "53193acde462779f1bf0255b",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-02T04:00:00Z",
-      "endUtc": "2026-12-02T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "477197af858cd80fe7421bb3",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-02T04:00:00Z",
-      "endUtc": "2026-12-02T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "8b037ea50ae41b76f7fa4ecc",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-02T04:00:00Z",
-      "endUtc": "2026-12-02T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "fde7477f3971a5aada039b69",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -4650,6 +4359,96 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "be6d67dfa71527170dd448b5",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-02T05:00:00Z",
+      "endUtc": "2026-12-02T09:00:00Z",
+      "title": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9de8631043487142d823d5ca",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-02T05:00:00Z",
+      "endUtc": "2026-12-02T09:00:00Z",
+      "title": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ba1b21ddb01d4cd123e351c0",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-02T05:00:00Z",
+      "endUtc": "2026-12-02T09:00:00Z",
+      "title": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3ffbe30023465df6b16b6692",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-02T05:00:00Z",
+      "endUtc": "2026-12-02T09:00:00Z",
+      "title": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "38e5fa2d54aead141e7c38dc",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-02T05:00:00Z",
+      "endUtc": "2026-12-02T09:00:00Z",
+      "title": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -4834,89 +4633,16 @@
       "matchEligible": true
     },
     {
-      "id": "fd767bde443aa98d757bf69b",
-      "channelId": "SkySport253.it",
+      "id": "40e6cd285b2494894583aa1b",
+      "channelId": "SkySportMax.it",
       "source": "it",
-      "startUtc": "2026-12-02T08:00:00Z",
-      "endUtc": "2026-12-02T12:00:00Z",
-      "title": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "startUtc": "2026-12-02T08:30:00Z",
+      "endUtc": "2026-12-02T10:15:00Z",
+      "title": "Coventry City - Ipswich Town Premier League",
       "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "description": "",
       "categories": [
         "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "02f80c3f436545cd45ce6326",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-02T08:00:00Z",
-      "endUtc": "2026-12-02T12:00:00Z",
-      "title": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "846eb72cf873e4ac1371d90c",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-02T08:00:00Z",
-      "endUtc": "2026-12-02T12:00:00Z",
-      "title": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d83de4ddd142e07332c09dd7",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-02T08:00:00Z",
-      "endUtc": "2026-12-02T12:00:00Z",
-      "title": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "4b3608d8f0f4f22c9acb2f93",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-02T08:00:00Z",
-      "endUtc": "2026-12-02T12:00:00Z",
-      "title": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -4939,6 +4665,96 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a8504be12fc4ca84d83cc25f",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-02T09:00:00Z",
+      "endUtc": "2026-12-02T13:00:00Z",
+      "title": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b863a4e709514a3df9413682",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-02T09:00:00Z",
+      "endUtc": "2026-12-02T13:00:00Z",
+      "title": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "79230ed6b202443e6f453483",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-02T09:00:00Z",
+      "endUtc": "2026-12-02T13:00:00Z",
+      "title": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "392efa9b642e69c40b19067c",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-02T09:00:00Z",
+      "endUtc": "2026-12-02T13:00:00Z",
+      "title": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d43e90a35cd41bae21b0523d",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-02T09:00:00Z",
+      "endUtc": "2026-12-02T13:00:00Z",
+      "title": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -5013,6 +4829,25 @@
       "matchEligible": true
     },
     {
+      "id": "e3284bb3f5ade9312cbc9e4a",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-02T11:00:00Z",
+      "endUtc": "2026-12-02T12:30:00Z",
+      "title": "Pro Recco - Brescia LEN Champions League",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "bd14ff3fc43c1915798a8518",
       "channelId": "ZONADAZN2.it",
       "source": "it",
@@ -5068,6 +4903,23 @@
       "matchEligible": true
     },
     {
+      "id": "596610ddc25d20c2d6fea425",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-02T12:00:00Z",
+      "endUtc": "2026-12-02T12:30:00Z",
+      "title": "Il Calcio e' Servito",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "ee7d2810c74d4eb8fbe8e0b1",
       "channelId": "SkySport251.it",
       "source": "it",
@@ -5094,96 +4946,6 @@
       "title": "Next Game: Chelsea - Crystal Palace on 2026-12-02 at 02:00PM EST",
       "subtitle": "",
       "description": "Next Game: Chelsea - Crystal Palace on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "13a6b54a8e5e6c4c9721a057",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-02T12:00:00Z",
-      "endUtc": "2026-12-02T16:00:00Z",
-      "title": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "254bf7fbefd6ad0aa04bed1c",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-02T12:00:00Z",
-      "endUtc": "2026-12-02T16:00:00Z",
-      "title": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "515219a7bb1a6b10b92ee9c1",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-02T12:00:00Z",
-      "endUtc": "2026-12-02T16:00:00Z",
-      "title": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "85f9dd1b049b66aa72ed7991",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-02T12:00:00Z",
-      "endUtc": "2026-12-02T16:00:00Z",
-      "title": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d531333674f001c2209f1129",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-02T12:00:00Z",
-      "endUtc": "2026-12-02T16:00:00Z",
-      "title": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
       "categories": [
         "Sport",
         "Calcio",
@@ -5247,6 +5009,23 @@
       "matchEligible": true
     },
     {
+      "id": "fb5c1dc4899bf6fc19f3b28e",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-02T12:30:00Z",
+      "endUtc": "2026-12-02T13:00:00Z",
+      "title": "Il Calcio e' Servito",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "50894037fc2921cd053404d4",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -5258,6 +5037,96 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b6f60a2ab208f8083fdf8310",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-02T13:00:00Z",
+      "endUtc": "2026-12-02T17:00:00Z",
+      "title": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "89841579d52d4612fab6cff9",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-02T13:00:00Z",
+      "endUtc": "2026-12-02T17:00:00Z",
+      "title": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8c6d085740d6f6ada55f1535",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-02T13:00:00Z",
+      "endUtc": "2026-12-02T17:00:00Z",
+      "title": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4dabc7392b4382d93542f015",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-02T13:00:00Z",
+      "endUtc": "2026-12-02T17:00:00Z",
+      "title": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "987a4220df1c2eb56aea6340",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-02T13:00:00Z",
+      "endUtc": "2026-12-02T17:00:00Z",
+      "title": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -5279,6 +5148,40 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "721aff18849c84b6e8b3ed69",
+      "channelId": "RAISport.it",
+      "source": "it",
+      "startUtc": "2026-12-02T13:05:00Z",
+      "endUtc": "2026-12-02T15:45:00Z",
+      "title": "Calcio",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9f3f1263a6f72121edf4028a",
+      "channelId": "RaiSport1.it",
+      "source": "it",
+      "startUtc": "2026-12-02T13:05:00Z",
+      "endUtc": "2026-12-02T15:45:00Z",
+      "title": "Calcio",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -5374,6 +5277,25 @@
       "matchEligible": true
     },
     {
+      "id": "3b0c9b200b1cb9fc1aa22bf7",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-02T15:30:00Z",
+      "endUtc": "2026-12-02T17:30:00Z",
+      "title": "Inter - Genoa Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "169c59b3283f9c34ce3a7ed6",
       "channelId": "SkySport251.it",
       "source": "it",
@@ -5410,96 +5332,6 @@
       "matchEligible": true
     },
     {
-      "id": "65191b516e856407e0eb285a",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-02T16:00:00Z",
-      "endUtc": "2026-12-02T19:00:00Z",
-      "title": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "f75372b1d45737cc76456a24",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-02T16:00:00Z",
-      "endUtc": "2026-12-02T19:00:00Z",
-      "title": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "102cb8f7d1ac7a41950cedb5",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-02T16:00:00Z",
-      "endUtc": "2026-12-02T20:00:00Z",
-      "title": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "0d290b148548efe2b46f77ba",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-02T16:00:00Z",
-      "endUtc": "2026-12-02T20:00:00Z",
-      "title": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7f89c74323c3b947ea48eafa",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-02T16:00:00Z",
-      "endUtc": "2026-12-02T20:00:00Z",
-      "title": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "cb19e802e5c6208522921b26",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -5517,23 +5349,6 @@
       "matchEligible": true
     },
     {
-      "id": "43780e5108e6068d3e2626ab",
-      "channelId": "Rai2.it",
-      "source": "it",
-      "startUtc": "2026-12-02T16:20:00Z",
-      "endUtc": "2026-12-02T17:20:00Z",
-      "title": "Calcio: Mondiali femminili",
-      "subtitle": "",
-      "description": "",
-      "categories": [
-        "Sport",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "9e63028100a301bf5b225002",
       "channelId": "ZONADAZN.it",
       "source": "it",
@@ -5545,6 +5360,96 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "73b095b980e7b3a46e0f9222",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-02T17:00:00Z",
+      "endUtc": "2026-12-02T19:00:00Z",
+      "title": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Liverpool - Sunderland on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5c8e013f6846806e1c31f8f2",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-02T17:00:00Z",
+      "endUtc": "2026-12-02T19:00:00Z",
+      "title": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Hull City - Nottingham Forest on 2026-12-02 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5e77199791fa9ec075ec8140",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-02T17:00:00Z",
+      "endUtc": "2026-12-02T20:00:00Z",
+      "title": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Newcastle - Manchester United on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4dcb37410be1b5e833e221e7",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-02T17:00:00Z",
+      "endUtc": "2026-12-02T20:00:00Z",
+      "title": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Bournemouth - Brighton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8d47cc13320c45e16a65b9a3",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-02T17:00:00Z",
+      "endUtc": "2026-12-02T20:00:00Z",
+      "title": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Aston Villa - Everton on 2026-12-02 at 03:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -5583,23 +5488,6 @@
       "competitions": [
         "serie-a"
       ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "aab8af58ff41ed1470ef5a02",
-      "channelId": "Rai2.it",
-      "source": "it",
-      "startUtc": "2026-12-02T17:25:00Z",
-      "endUtc": "2026-12-02T18:45:00Z",
-      "title": "Calcio: Mondiali femminili",
-      "subtitle": "",
-      "description": "",
-      "categories": [
-        "Sport",
-        "Sports"
-      ],
-      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -6178,6 +6066,25 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e04d87fca9aa0950ca710ea1",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-03T01:00:00Z",
+      "endUtc": "2026-12-03T03:00:00Z",
+      "title": "Inter - Genoa Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -9278,6 +9185,1072 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a314fc52f0264befe334c79e",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T00:00:00Z",
+      "endUtc": "2026-12-06T02:00:00Z",
+      "title": "Napoli - Lecce",
+      "subtitle": "",
+      "description": "S2026 E134\nDallo Stadio Diego Armando Maradona di Napoli, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b8a84552004f755bee3da96e",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T00:30:00Z",
+      "endUtc": "2026-12-06T01:00:00Z",
+      "title": "Roberto Baggio: Pallone d'oro 1993",
+      "subtitle": "",
+      "description": "S1 E1\n90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "756a071a6e56039c24142624",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T00:45:00Z",
+      "endUtc": "2026-12-06T01:15:00Z",
+      "title": "Manchester City - Napoli",
+      "subtitle": "",
+      "description": "S2026 E89\n... Champions League. - Citizens a quota 9 dopo le vittorie su Aek e Lipsia. Il Napoli resta a 3 dopo il ko con il Porto (4-1). Un solo successo nei 5 precedenti, 3 ko e un pari. TC: Zancan-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b46566d9274dc219ebbaa956",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T01:00:00Z",
+      "endUtc": "2026-12-06T03:00:00Z",
+      "title": "Inter - Real Madrid 25/11/98",
+      "subtitle": "",
+      "description": "S1 E158 — 1998, Fase a gironi: Inter - Real Madrid\n... Madrid UEFA Champions League Story. - Riviviamo i momenti piu' esaltanti di questa competizione attraverso le partite piu' interessanti. Buon divertimento!",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b327ac337a784256c9b570c7",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T01:15:00Z",
+      "endUtc": "2026-12-06T03:15:00Z",
+      "title": "Juventus - Omonia Nicosia",
+      "subtitle": "",
+      "description": "S2026 E36\n... Europa League. - Bianconeri ancora imbattuti a quota 10. L'Omonia resta con 6 punti dopo le sconfitte con Benfica e Nijmegen. Ha sempre perso nei 4 precedenti. TC: Compagnoni-Marocchi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "404f027303bf9c03556303e4",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T02:00:00Z",
+      "endUtc": "2026-12-06T02:30:00Z",
+      "title": "Premier League Stories - Ep. 27 - Premier League Stories 2026/2027 Ep.27 03/12/2026",
+      "subtitle": "",
+      "description": "E27\n... Ep.27 03/12/2026 Premier League Stories. - Considerato come uno dei calciatori asiatici di maggior successo, Park Ji-sung ripercorre la sua carriera: dagli inizi in Giappone alle sette stagioni con il Manchester United.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e8b0885cd9330da1da99ddbe",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T02:30:00Z",
+      "endUtc": "2026-12-06T02:45:00Z",
+      "title": "Tutti I Gol Di Shevchenko In Champions League",
+      "subtitle": "",
+      "description": "E91\n... Champions League. - Tutti i gol di Andriy Shevchenko in Champions League con le 3 maglie di club con cui ha giocato: Dinamo Kiev, Milan e Chelsea. Il Pallone d'oro 2004 ha alzato la coppa nel 2003.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5855eb5a9d64ed663d410e96",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T02:45:00Z",
+      "endUtc": "2026-12-06T04:30:00Z",
+      "title": "Eintracht Francoforte - Werder Brema",
+      "subtitle": "",
+      "description": "S2026 E63\n... Bundesliga. - Dal Deutsche Bank Park di Francoforte, Germania.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6010f28c4c5e2a0e6aa9ea08",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T03:00:00Z",
+      "endUtc": "2026-12-06T03:30:00Z",
+      "title": "Batistuta",
+      "subtitle": "",
+      "description": "S2 E4\nCalcio.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "267af38300942db5140d7930",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T03:15:00Z",
+      "endUtc": "2026-12-06T05:00:00Z",
+      "title": "Napoli - Lecce",
+      "subtitle": "",
+      "description": "S2026 E134\nDallo Stadio Diego Armando Maradona di Napoli, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "89811c26b6b9471e0874c629",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T03:30:00Z",
+      "endUtc": "2026-12-06T04:30:00Z",
+      "title": "Ep. 3",
+      "subtitle": "",
+      "description": "S1 E3\nGli ospiti di Rino Tommasi e Gianpaolo Ormezzano si confrontano su tifo e sport: Omar Sivori, Filippo Grassia, Gino Bacci e Fabio Bruno.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b3e487063cebee548e40a329",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T04:30:00Z",
+      "endUtc": "2026-12-06T04:45:00Z",
+      "title": "Tutti i gol di Van Nistelrooy in Champions League",
+      "subtitle": "",
+      "description": "... Champions League. - Rivediamo tutti i gol di Ruud Van Nistelrooy in Champions League, con le maglie di PSV Eindhoven, Manchester United e Real Madrid.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2e142d6d65fa18f7b5e64e80",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T04:30:00Z",
+      "endUtc": "2026-12-06T05:00:00Z",
+      "title": "Totti",
+      "subtitle": "",
+      "description": "S2 E2\n90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ef3d6e27965c807c9b080a9f",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T04:45:00Z",
+      "endUtc": "2026-12-06T05:00:00Z",
+      "title": "Tutti i gol di Henry nelle Coppe Europee",
+      "subtitle": "",
+      "description": "Rivediamo tutti i gol di Thierry Henry nelle coppe europee, con le maglie di Monaco, Arsenal e Barcellona.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2e65ce795f25ad6b81f0109b",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T05:00:00Z",
+      "endUtc": "2026-12-06T07:00:00Z",
+      "title": "Juventus - Omonia Nicosia",
+      "subtitle": "",
+      "description": "S2026 E36\n... Europa League. - Bianconeri ancora imbattuti a quota 10. L'Omonia resta con 6 punti dopo le sconfitte con Benfica e Nijmegen. Ha sempre perso nei 4 precedenti. TC: Compagnoni-Marocchi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9e9ab02d89df7417faedc0ad",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T05:00:00Z",
+      "endUtc": "2026-12-06T07:00:00Z",
+      "title": "Napoli - Lecce",
+      "subtitle": "",
+      "description": "S2026 E134\nDallo Stadio Diego Armando Maradona di Napoli, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c7fe8dea1c8b2154c0b0ca40",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-06T05:00:00Z",
+      "endUtc": "2026-12-06T11:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e86eaf765e694d43f7a7c7d2",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T07:00:00Z",
+      "endUtc": "2026-12-06T07:30:00Z",
+      "title": "Paris Saint-Germain - Roma",
+      "subtitle": "",
+      "description": "S2026 E7\n... Champions League. - Nessun precedente. PSG a punteggio pieno: vittorie su Slovan, City, Barcellona e Villarreal. La Roma resta con 4 punti dopo la sconfitta con lo United (3-2). TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0667802c0bc118ebe40e9700",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T07:00:00Z",
+      "endUtc": "2026-12-06T08:45:00Z",
+      "title": "Chelsea - Liverpool",
+      "subtitle": "",
+      "description": "S2026 E131\nDallo Stamford Bridge di Londra, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "55106decdde62c3e900a3574",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T07:00:00Z",
+      "endUtc": "2026-12-06T08:55:00Z",
+      "title": "Sassuolo - Napoli",
+      "subtitle": "",
+      "description": "S2026 — Bologna - Lazio\nSerie A - 13a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4af13f1b01b9167f6acec14d",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T08:30:00Z",
+      "endUtc": "2026-12-06T10:15:00Z",
+      "title": "Napoli - Lecce",
+      "subtitle": "",
+      "description": "S2026 E134\nDallo Stadio Diego Armando Maradona di Napoli, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d5ef8e2c83cb5fe2160136e0",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T08:55:00Z",
+      "endUtc": "2026-12-06T09:10:00Z",
+      "title": "Bordocam Juventus - Napoli 2026/27",
+      "subtitle": "",
+      "description": "Il 'derby' tra allenatori toscani viene deciso da due lampi di Alajbegovic e Boga. Rivivi tutti i retroscena di Juventus-Napoli da una posizione privilegiata con il 'Bordocam' di Davide Bernardi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "63d6c9880f6618d8d9db21a4",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T09:00:00Z",
+      "endUtc": "2026-12-06T11:00:00Z",
+      "title": "Napoli - Lecce",
+      "subtitle": "",
+      "description": "S2026 E134\nDallo Stadio Diego Armando Maradona di Napoli, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "84cff117f82af597023ef4de",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T09:10:00Z",
+      "endUtc": "2026-12-06T09:30:00Z",
+      "title": "Bordocam Napoli - Roma  2026/27",
+      "subtitle": "",
+      "description": "Bordocam Napoli - Roma  2026/27\nNervi tesi e pioggia di gol: al Maradona e' andata in scena una sfida epica e sorprese. Rivivi tutti i retroscena di Napoli-Roma da una posizione privilegiata con il 'Bordocam' di Davide Bernardi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9eae270c0bdcd9d95b72005b",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T09:30:00Z",
+      "endUtc": "2026-12-06T11:25:00Z",
+      "title": "Torino - Lazio",
+      "subtitle": "",
+      "description": "S2026 — Bologna - Lazio\nSerie A - 13a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "41ea2e1019a08f5bf253b261",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2026-12-06T10:30:00Z",
+      "endUtc": "2026-12-06T10:45:00Z",
+      "title": "Lusail",
+      "subtitle": "",
+      "description": "S8 E13\nScopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ecf9fb9bfce47cc8710f80f7",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T11:00:00Z",
+      "endUtc": "2026-12-06T12:45:00Z",
+      "title": "Milan - Juventus 2003",
+      "subtitle": "",
+      "description": "S1 E3 — 2003, Finale: Milan - Juventus\n... Champions League Story. - Tutte le emozioni della prima finale di Champions tra club italiani in cui il Milan sconfisse la Juventus per 3-2 dopo i calci di rigore.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "78a14d6fe6d274d0755070b4",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-06T11:00:00Z",
+      "endUtc": "2026-12-06T17:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b8f320a6f26f4db9f5100fb4",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-06T11:15:00Z",
+      "endUtc": "2026-12-06T11:30:00Z",
+      "title": "Programmazione non disponibile",
+      "subtitle": "",
+      "description": "E7\nHighlights Calcio.",
+      "categories": [
+        "Intrattenimento",
+        "Fiction"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "96a65e415a2fa53292531b3a",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-06T11:30:00Z",
+      "endUtc": "2026-12-06T13:30:00Z",
+      "title": "Pianese - Reggiana",
+      "subtitle": "",
+      "description": "S2026 E168\nTutte le partite del campionato di Serie C italiano.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "892a01202cede65f589d8ea5",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T11:30:00Z",
+      "endUtc": "2026-12-06T13:30:00Z",
+      "title": "Catania - Cavese",
+      "subtitle": "",
+      "description": "S2026 E164\nTutte le partite del campionato di Serie C italiano.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "9420da52f06c85b4e46f0d36",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T11:30:00Z",
+      "endUtc": "2026-12-06T12:05:00Z",
+      "title": "Genoa - Torino",
+      "subtitle": "",
+      "description": "S2026 — Bologna - Lazio\nSerie A - 14a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "2aec13a142dd423577304ece",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T12:05:00Z",
+      "endUtc": "2026-12-06T13:55:00Z",
+      "title": "Como - Juventus",
+      "subtitle": "",
+      "description": "S2026 — Bologna - Lazio\nSerie A - 13a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "abe17f3f502db330ae6ed80e",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T13:30:00Z",
+      "endUtc": "2026-12-06T15:30:00Z",
+      "title": "Union Brescia - Juventus Next Gen",
+      "subtitle": "",
+      "description": "S2026 E170\n... Next Gen Serie C. - Tutte le partite del campionato di Serie C italiano.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "61d27677e65eb34c6fe58a5e",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T13:45:00Z",
+      "endUtc": "2026-12-06T15:45:00Z",
+      "title": "È stato tutto bello - Storia di Paolino e Pablito",
+      "subtitle": "",
+      "description": "È stato tutto bello: Storia di Paolino e Pablito\n... Paolino e Pablito. - Walter Veltroni racconta in un documentario la vita e la carriera di Paolo Rossi, uno degli eroi della nazionale italiana che trionfo' ai Mondiali di calcio del 1982.",
+      "categories": [
+        "Film",
+        "Cinema"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d975d2c353e546ed5aaec623",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T13:55:00Z",
+      "endUtc": "2026-12-06T14:00:00Z",
+      "title": "Igor - L'eroe romantico del calcio",
+      "subtitle": "",
+      "description": "Un documentario sulla carriera unica di Igor Protti: l'umanita' di un campione capace di incarnare i sogni e la rivalsa delle province. Una storia fatta di gol, cuore e passione.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "df729d334b00741121ea5be2",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-06T14:00:00Z",
+      "endUtc": "2026-12-06T16:00:00Z",
+      "title": "Newcastle - Sunderland",
+      "subtitle": "",
+      "description": "S2026 E138\n... Premier League. - Dal St. James' Park a Newcastle upon Tyne, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "1517d15f0aea2b9e616aca03",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T14:00:00Z",
+      "endUtc": "2026-12-06T15:40:00Z",
+      "title": "Lazio - Atalanta",
+      "subtitle": "",
+      "description": "S2026 — Bologna - Lazio\nSerie A - 14a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "feb0bcfdfe94a205fd6c7b69",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T15:40:00Z",
+      "endUtc": "2026-12-06T16:00:00Z",
+      "title": "Bordocam Napoli - Como 2026/27",
+      "subtitle": "",
+      "description": "Al Maradona, Napoli e Como si sono affrontate nella prima grande sfida di questo campionato. Rivivi le immagini piu' curiose da una posizione privilegiata con il Bordocam di Davide Bernardi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2a83f552bb022d184868d96a",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T16:00:00Z",
+      "endUtc": "2026-12-06T17:00:00Z",
+      "title": "Sky Sunday Football Prepartita",
+      "subtitle": "",
+      "description": "La presentazione del match di Serie A, le immagini e le interviste ai protagonisti. Nello studio di Leo Di Bello, anche calcio internazionale e le news di tutti gli sport di Sky.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "live",
+      "matchEligible": false
+    },
+    {
+      "id": "a48f69a491bbd9a5e2fadc51",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T16:00:00Z",
+      "endUtc": "2026-12-06T17:00:00Z",
+      "title": "Sky Sunday Football Prepartita",
+      "subtitle": "",
+      "description": "La presentazione del match di Serie A, le immagini e le interviste ai protagonisti. Nello studio di Leo Di Bello, anche calcio internazionale e le news di tutti gli sport di Sky.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "live",
+      "matchEligible": false
+    },
+    {
+      "id": "96e6c3dfcff7c5ddb78b555b",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-06T16:30:00Z",
+      "endUtc": "2026-12-06T18:30:00Z",
+      "title": "Grosseto - Atalanta U23",
+      "subtitle": "",
+      "description": "S2026 E164\n... Serie C. - Tutte le partite del campionato di Serie C italiano.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "621a939f8e9ed91a49b328ee",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T17:00:00Z",
+      "endUtc": "2026-12-06T19:00:00Z",
+      "title": "Juventus - Udinese",
+      "subtitle": "",
+      "description": "S2026 E137\nDall'Allianz Stadium di Torino, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "a74a335cc2ca0ea617f2a314",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T17:00:00Z",
+      "endUtc": "2026-12-06T19:00:00Z",
+      "title": "Juventus - Udinese",
+      "subtitle": "",
+      "description": "S2026 E137\nDall'Allianz Stadium di Torino, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "eaf4360af6341c56e80bd030",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-06T17:00:00Z",
+      "endUtc": "2026-12-06T23:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "24ddebcfa0868d78b5d604e1",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T17:30:00Z",
+      "endUtc": "2026-12-06T17:45:00Z",
+      "title": "Tutti i gol di Del Piero in Champions",
+      "subtitle": "",
+      "description": "Una compilation di gol indimenticabili: riviviamo insieme le 42 reti che la bandiera della Juventus Alessandro Del Piero ha segnato in Champions League nel corso della sua carriera.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c01c2338c333a026af0bacea",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T18:25:00Z",
+      "endUtc": "2026-12-06T19:45:00Z",
+      "title": "Frosinone - Parma",
+      "subtitle": "",
+      "description": "S2026 — Bologna - Lazio\nSerie A - 13a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b31d3390212d2ffcf12a45a0",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T19:00:00Z",
+      "endUtc": "2026-12-06T19:45:00Z",
+      "title": "Ep.99",
+      "subtitle": "",
+      "description": "S2024 E12 — Anteprima Sky Calcio Club\n... Anteprima Sky Calcio Club. - Quindici minuti di notizie, immagini, gol e interviste che costituiscono il menu' di Sky Calcio Club. In onda subito dopo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "ead8dacb46dfddfadb2abd42",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T19:00:00Z",
+      "endUtc": "2026-12-06T19:45:00Z",
+      "title": "Ep.99",
+      "subtitle": "",
+      "description": "S2024 E12 — Anteprima Sky Calcio Club\n... Anteprima Sky Calcio Club. - Quindici minuti di notizie, immagini, gol e interviste che costituiscono il menu' di Sky Calcio Club. In onda subito dopo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "b1cf440688d7eb639c583fca",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-06T19:15:00Z",
+      "endUtc": "2026-12-06T19:30:00Z",
+      "title": "Tutti I Gol Di Shevchenko In Champions League",
+      "subtitle": "",
+      "description": "E91\n... Champions League. - Tutti i gol di Andriy Shevchenko in Champions League con le 3 maglie di club con cui ha giocato: Dinamo Kiev, Milan e Chelsea. Il Pallone d'oro 2004 ha alzato la coppa nel 2003.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1ec01c9d895862f4693ef021",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T19:45:00Z",
+      "endUtc": "2026-12-06T21:30:00Z",
+      "title": "Tottenham - Arsenal",
+      "subtitle": "",
+      "description": "S2026 E140\nDal Tottenham Hotspur Stadium di Londra, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6f4530baba63470d738e900d",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T19:45:00Z",
+      "endUtc": "2026-12-06T20:20:00Z",
+      "title": "Milan - Parma",
+      "subtitle": "",
+      "description": "S2026 — Bologna - Lazio\nSerie A - 14a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "a5d7343b0b9801aaa8f540f4",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T20:20:00Z",
+      "endUtc": "2026-12-06T21:40:00Z",
+      "title": "Uno, nessuno, Manenti",
+      "subtitle": "",
+      "description": "La storia di Giampietro Manenti: un documentario sul crac-Parma del 2015 e su tutto cio' che e' successo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3e7ec0f9f5738155da1fa73c",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-06T21:40:00Z",
+      "endUtc": "2026-12-06T23:30:00Z",
+      "title": "Bostik: La Bodega de D10S",
+      "subtitle": "",
+      "description": "La storia di Antonio Esposito, noto come 'Bostik' nei Quartieri Spagnoli di Napoli che negli anni '90 fece realizzare un murales in onore del Pibe de Oro. Oggi la piazza dell'opera e' meta turistica.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "39adebe94a822e819b0b9b9e",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T21:45:00Z",
+      "endUtc": "2026-12-06T23:30:00Z",
+      "title": "Napoli - Lecce",
+      "subtitle": "",
+      "description": "S2026 E134\nDallo Stadio Diego Armando Maradona di Napoli, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ebc287381be321dc6f3f6873",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-06T21:45:00Z",
+      "endUtc": "2026-12-06T23:30:00Z",
+      "title": "Juventus - Udinese",
+      "subtitle": "",
+      "description": "S2026 E137\nDall'Allianz Stadium di Torino, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "58424969d20c4118d113b175",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T21:45:00Z",
+      "endUtc": "2026-12-06T23:00:00Z",
+      "title": "Sky Calcio Club",
+      "subtitle": "",
+      "description": "Fabio Caressa, Beppe Bergomi e altri grandi ospiti commentano il posticipo di serie A e tutti gol, le azioni salienti e le maggiori curiosita' delle partite del weekend.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "8dd5829c69e5a2a1778d3551",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-06T23:00:00Z",
+      "endUtc": "2026-12-06T23:30:00Z",
+      "title": "Sky Calcio Club Senza Giacca (Diretta)",
+      "subtitle": "",
+      "description": "Sky Calcio Club Senza Giacca (Diretta)\n... Giacca (Diretta). - Il fatto del giorno o della settimana affrontato con la consueta competenza insieme alle anticipazioni sulle coppe europee rendono imperdibili gli ultimi 30 minuti del Club, da vivere senza giacca.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "c7c30543b4597fc3838fa173",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-06T23:00:00Z",
+      "endUtc": "2026-12-07T05:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4b7019db81e0efe91ed53382",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-06T23:30:00Z",
+      "endUtc": "2026-12-07T01:15:00Z",
+      "title": "Juventus - Udinese",
+      "subtitle": "",
+      "description": "S2026 E137\nDall'Allianz Stadium di Torino, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     }

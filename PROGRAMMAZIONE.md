@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-11-30T15:32:29.610074Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-01T06:56:11.181793Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,113 +21,13 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 30/11 00:00 | 30/11 00:30 | IT - Sky Sport24 | Sky Calcio Club Senza Giacca (Diretta) | live |  |
-| 30/11 01:25 | 30/11 03:15 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |
-| 30/11 01:30 | 30/11 03:30 | IT - Sky Sport Calcio | Roma - Monza | unknown |  |
-| 30/11 02:00 | 30/11 06:00 | IT - Sky Sport 251 | Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST | unknown |  |
-| 30/11 02:00 | 30/11 06:00 | IT - Sky Sport 252 | Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST | unknown |  |
-| 30/11 02:00 | 30/11 06:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 30/11 02:00 | 30/11 06:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 30/11 02:00 | 30/11 06:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 30/11 02:00 | 30/11 06:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 30/11 02:00 | 30/11 06:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 30/11 02:00 | 30/11 04:00 | IT - Sky Sport Max | Olympiakos - Milan UEFA Europa League | unknown |  |
-| 30/11 02:40 | 30/11 04:30 | IT - Sky Sport Legend | Roma - Feyenoord | unknown |  |
-| 30/11 03:30 | 30/11 05:10 | IT - Sky Sport Calcio | SC Friburgo - RB Lipsia | unknown |  |
-| 30/11 04:10 | 30/11 06:00 | IT - Sky Sport 4K | Venezia - Bologna | unknown |  |
-| 30/11 04:30 | 30/11 05:30 | IT - Sky Sport Legend | Ep. 3 | unknown |  |
-| 30/11 05:10 | 30/11 05:40 | IT - Sky Sport Calcio | Europa E Conference League Remix Ep.5 27/11/2026 | unknown |  |
-| 30/11 05:30 | 30/11 06:00 | IT - Sky Sport Legend | Vialli | unknown |  |
-| 30/11 05:40 | 30/11 06:00 | IT - Sky Sport Calcio | Kakà: tutti i gol in Champions League | unknown | champions-league |
-| 30/11 06:00 | 30/11 10:00 | IT - Sky Sport 251 | Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST | unknown |  |
-| 30/11 06:00 | 30/11 10:00 | IT - Sky Sport 252 | Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST | unknown |  |
-| 30/11 06:00 | 30/11 10:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 30/11 06:00 | 30/11 10:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 30/11 06:00 | 30/11 10:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 30/11 06:00 | 30/11 10:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 30/11 06:00 | 30/11 10:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 30/11 06:00 | 30/11 07:45 | IT - Sky Sport 4K | Venezia - Bologna | unknown |  |
-| 30/11 06:00 | 30/11 08:00 | IT - Sky Sport Calcio | Roma - Monza | unknown |  |
-| 30/11 06:00 | 30/11 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 30/11 07:45 | 30/11 08:15 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
-| 30/11 08:00 | 30/11 09:47 | IT - ZONA DAZN | Frosinone - Parma | unknown | serie-a |
-| 30/11 08:15 | 30/11 10:10 | IT - Sky Sport 4K | Inter - VfB Stoccarda | unknown |  |
-| 30/11 08:25 | 30/11 10:25 | IT - RAI Sport | Rugby: Serie A Elite maschile | unknown | serie-a |
-| 30/11 08:25 | 30/11 10:25 | IT - Rai Sport 1 | Rugby: Serie A Elite maschile | unknown | serie-a |
-| 30/11 08:55 | 30/11 10:45 | IT - Sky Sport Calcio | Borussia Dortmund - Bayer Leverkusen | unknown |  |
-| 30/11 09:30 | 30/11 11:10 | IT - Sky Sport Max | Venezia - Bologna Serie A | unknown | serie-a |
-| 30/11 10:00 | 30/11 14:00 | IT - Sky Sport 251 | Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST | unknown |  |
-| 30/11 10:00 | 30/11 14:00 | IT - Sky Sport 252 | Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST | unknown |  |
-| 30/11 10:00 | 30/11 14:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 30/11 10:00 | 30/11 14:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 30/11 10:00 | 30/11 14:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 30/11 10:00 | 30/11 14:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 30/11 10:00 | 30/11 14:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 30/11 10:10 | 30/11 11:55 | IT - Sky Sport 4K | Roma - Monza | unknown |  |
-| 30/11 10:17 | 30/11 12:04 | IT - ZONA DAZN | Torino - Lazio | unknown | serie-a |
-| 30/11 10:45 | 30/11 12:30 | IT - Sky Sport Calcio | Everton - Liverpool | unknown |  |
-| 30/11 11:55 | 30/11 12:25 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
-| 30/11 12:00 | 30/11 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 30/11 12:25 | 30/11 14:15 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |
-| 30/11 12:30 | 30/11 13:30 | IT - Sky Sport Calcio | Ep.15 | unknown | serie-a |
-| 30/11 12:49 | 30/11 14:35 | IT - ZONA DAZN | Udinese - Fiorentina | unknown | serie-a |
-| 30/11 13:00 | 30/11 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 30/11 13:20 | 30/11 16:20 | IT - RAI Sport | Calcio: Mondiali Under 17 | unknown |  |
-| 30/11 13:20 | 30/11 16:20 | IT - Rai Sport 1 | Calcio: Mondiali Under 17 | unknown |  |
-| 30/11 13:30 | 30/11 14:00 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 30/11 13:55 | 30/11 15:45 | IT - Sky Sport Calcio | Roma - Monza | unknown |  |
-| 30/11 14:00 | 30/11 18:00 | IT - Sky Sport 251 | Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST | unknown |  |
-| 30/11 14:00 | 30/11 18:00 | IT - Sky Sport 252 | Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST | unknown |  |
-| 30/11 14:00 | 30/11 18:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 30/11 14:00 | 30/11 18:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 30/11 14:00 | 30/11 18:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 30/11 14:00 | 30/11 18:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 30/11 14:00 | 30/11 18:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 30/11 14:35 | 30/11 14:52 | IT - ZONA DAZN | Bordocam Napoli - Como 2026/27 | unknown |  |
-| 30/11 14:52 | 30/11 16:38 | IT - ZONA DAZN | Sassuolo - Napoli | unknown | serie-a |
-| 30/11 15:10 | 30/11 16:55 | IT - Sky Sport 4K | Venezia - Bologna | unknown |  |
-| 30/11 15:45 | 30/11 17:30 | IT - Sky Sport Calcio | Arsenal - Manchester City | unknown |  |
-| 30/11 16:30 | 30/11 18:30 | IT - Sky Sport Max | Venezia - Bologna Serie A | unknown | serie-a |
-| 30/11 16:38 | 30/11 17:29 | IT - ZONA DAZN | 8a g | unknown | serie-a |
-| 30/11 16:55 | 30/11 18:55 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
-| 30/11 17:05 | 30/11 18:15 | IT - Sky Sport Legend | Enzo Ferrari | unknown |  |
-| 30/11 17:29 | 30/11 17:45 | IT - ZONA DAZN | Bordocam Napoli - Como 2026/27 | unknown |  |
-| 30/11 17:45 | 30/11 18:00 | IT - ZONA DAZN | Bordocam Inter - Como  2026/27 | unknown | champions-league |
-| 30/11 18:00 | 30/11 20:30 | IT - Sky Sport 251 | Next Game: Reggiana - Ostiamare on 2026-11-30 at 02:30PM EST | unknown |  |
-| 30/11 18:00 | 30/11 20:00 | IT - Sky Sport 252 | Next Game: Latina - Grosseto on 2026-11-30 at 02:00PM EST | unknown |  |
-| 30/11 18:00 | 30/11 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 30/11 18:00 | 30/11 22:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 30/11 18:00 | 30/11 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 30/11 18:00 | 30/11 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 30/11 18:00 | 30/11 22:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 30/11 18:00 | 30/11 20:33 | IT - ZONA DAZN | Lecce - Atalanta | live | serie-a |
-| 30/11 18:00 | 01/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 30/11 18:15 | 30/11 20:00 | IT - Sky Sport Legend | Quarti di finale di ritorno: Barcellona - Arsenal 06/04/10 | unknown | champions-league |
-| 30/11 18:50 | 30/11 19:25 | IT - Sky Sport Calcio | Uefa Champions League Magazine 2026/2027 Ep.13 30/11/2026 | unknown | champions-league |
-| 30/11 18:55 | 30/11 20:50 | IT - Sky Sport 4K | Juventus - Omonia Nicosia | unknown |  |
-| 30/11 19:25 | 30/11 20:20 | IT - Sky Sport Calcio | Ep.15 | unknown | serie-a |
-| 30/11 19:30 | 30/11 20:30 | IT - RAI Sport | Serie B | unknown | serie-b |
-| 30/11 19:30 | 30/11 20:30 | IT - Rai Sport 1 | Serie B | unknown | serie-b |
-| 30/11 20:00 | 01/12 00:00 | IT - Sky Sport 252 | Latina - Grosseto | live |  |
-| 30/11 20:20 | 30/11 22:25 | IT - Sky Sport Calcio | Latina - Grosseto | live |  |
-| 30/11 20:30 | 30/11 22:35 | IT - RAI Sport | Serie C | unknown |  |
-| 30/11 20:30 | 30/11 22:35 | IT - Rai Sport 1 | Serie C | unknown |  |
 | 30/11 20:30 | 01/12 00:30 | IT - Sky Sport 251 | Reggiana - Ostiamare | live |  |
 | 30/11 20:33 | 01/12 00:30 | IT - ZONA DAZN | Cagliari - Milan | live | serie-a |
-| 30/11 20:50 | 30/11 21:25 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
-| 30/11 21:00 | 30/11 23:00 | IT - Sky Sport Max | Inter - Genoa Serie A | unknown | serie-a |
-| 30/11 21:25 | 30/11 23:10 | IT - Sky Sport 4K | Roma - Monza | unknown |  |
 | 30/11 22:00 | 01/12 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
 | 30/11 22:00 | 01/12 02:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
 | 30/11 22:00 | 01/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 30/11 22:00 | 01/12 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 30/11 22:00 | 01/12 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 30/11 22:25 | 30/11 23:20 | IT - Sky Sport Calcio | Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026 | unknown |  |
-| 30/11 22:35 | 30/11 22:50 | IT - RAI Sport | Serie B | unknown | serie-b |
-| 30/11 22:35 | 30/11 22:50 | IT - Rai Sport 1 | Serie B | unknown | serie-b |
-| 30/11 22:45 | 30/11 23:00 | IT - Sky Sport24 | Anteprima Sky Calcio - L'originale | unknown |  |
-| 30/11 22:55 | 30/11 23:15 | IT - Sky Sport Arena | La Giovane Italia 2026 Ep.29 26/11/2026 | unknown |  |
-| 30/11 23:00 | 01/12 00:00 | IT - Sky Sport24 | Sky Calcio - L'originale | unknown |  |
 | 30/11 23:10 | 01/12 01:00 | IT - Sky Sport 4K | Venezia - Bologna | unknown |  |
 | 30/11 23:55 | 01/12 00:25 | IT - Sky Sport Calcio | Champions League Remix Ep.5 27/11/2026 | unknown | champions-league |
 | 01/12 00:00 | 01/12 04:00 | IT - Sky Sport 252 | Signing Off | unknown |  |

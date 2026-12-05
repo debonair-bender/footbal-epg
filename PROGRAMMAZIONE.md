@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-04T22:32:10.157857Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-05T04:24:46.346715Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,130 +21,13 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 04/12 01:30 | 04/12 02:00 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
-| 04/12 01:35 | 04/12 03:30 | IT - Sky Sport Calcio | Paris Saint-Germain - Roma | unknown | champions-league |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 251 | Next Game: Livorno - Vis Pesaro on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 252 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 253 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 04/12 02:00 | 04/12 06:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 04/12 02:00 | 04/12 04:00 | IT - Sky Sport 4K | Juventus - Omonia Nicosia | unknown |  |
-| 04/12 02:00 | 04/12 03:50 | IT - Sky Sport Max | Manchester City - Napoli UEFA Champions League | unknown | champions-league |
-| 04/12 02:15 | 04/12 02:30 | IT - Sky Sport Legend | Tutti I Gol Di Shevchenko In Champions League | unknown | champions-league |
-| 04/12 02:30 | 04/12 04:15 | IT - Sky Sport Legend | Milan - Barcellona 1994 | unknown | champions-league |
-| 04/12 03:30 | 04/12 04:00 | IT - Sky Sport Calcio | Bundesliga Weekly | unknown |  |
-| 04/12 04:00 | 04/12 06:00 | IT - Sky Sport 4K | Inter - VfB Stoccarda | unknown |  |
-| 04/12 04:00 | 04/12 06:00 | IT - Sky Sport Calcio | Como - AEK Atene | unknown |  |
-| 04/12 04:20 | 04/12 06:00 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 04/12 04:20 | 04/12 06:00 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 251 | Next Game: Livorno - Vis Pesaro on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 252 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 253 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 04/12 06:00 | 04/12 10:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 04/12 06:00 | 04/12 07:45 | IT - Sky Sport Calcio | Tottenham - Fulham | unknown |  |
-| 04/12 06:00 | 04/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 04/12 07:30 | 04/12 09:10 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |
-| 04/12 07:45 | 04/12 08:15 | IT - Sky Sport Calcio | Park Ji-sung | unknown |  |
-| 04/12 08:00 | 04/12 09:55 | IT - ZONA DAZN | Cagliari - Milan | unknown | serie-a |
-| 04/12 08:15 | 04/12 08:40 | IT - Sky Sport Calcio | Inter - Genoa | unknown |  |
-| 04/12 08:30 | 04/12 09:25 | IT - Sky Sport Tennis |  | unknown |  |
-| 04/12 08:40 | 04/12 10:25 | IT - Sky Sport Calcio | Venezia - Bologna | unknown |  |
-| 04/12 08:55 | 04/12 09:10 | IT - Sky Sport F1 | F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026 | unknown | serie-a |
-| 04/12 09:40 | 04/12 11:20 | IT - Sky Sport Max | Inter - Genoa Serie A | unknown | serie-a |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 251 | Next Game: Livorno - Vis Pesaro on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 252 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 253 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 04/12 10:00 | 04/12 14:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 04/12 10:25 | 04/12 12:15 | IT - Sky Sport Calcio | Brentford - Arsenal | unknown |  |
-| 04/12 10:30 | 04/12 12:20 | IT - ZONA DAZN | Lecce - Atalanta | unknown | serie-a |
-| 04/12 10:45 | 04/12 11:00 | IT - Sky Sport Legend | Tutti I Gol Di Shevchenko In Champions League | unknown | champions-league |
-| 04/12 10:55 | 04/12 12:30 | IT - Rai Movie | Bar Sport | unknown |  |
-| 04/12 11:00 | 04/12 13:00 | IT - Sky Sport Legend | Inter - Real Madrid 25/11/98 | unknown | champions-league |
-| 04/12 11:55 | 04/12 12:25 | IT - Sky Sport 4K | Manchester City - Napoli | unknown | champions-league |
-| 04/12 12:00 | 04/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 04/12 12:15 | 04/12 12:40 | IT - Sky Sport Calcio | Uefa Champions League Magazine 2026/2027 Ep.13 30/11/2026 | unknown | champions-league |
-| 04/12 12:25 | 04/12 12:40 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
-| 04/12 12:40 | 04/12 13:10 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
-| 04/12 12:40 | 04/12 13:45 | IT - Sky Sport Calcio | Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026 | unknown |  |
-| 04/12 13:00 | 04/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 04/12 13:00 | 04/12 13:45 | IT - Sky Sport Legend | Milito | unknown |  |
-| 04/12 13:05 | 04/12 15:00 | IT - ZONA DAZN | Sassuolo - Napoli | unknown | serie-a |
-| 04/12 13:30 | 04/12 14:00 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 251 | Next Game: Livorno - Vis Pesaro on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 252 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 253 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 04/12 14:00 | 04/12 18:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 04/12 14:15 | 04/12 16:00 | IT - Sky Sport Calcio | Tottenham - Fulham | unknown |  |
-| 04/12 14:35 | 04/12 15:00 | IT - Sky Sport Legend | Totti | unknown |  |
-| 04/12 15:00 | 04/12 17:05 | IT - Sky Sport Legend | Atalanta - Bayer Leverkusen | unknown | champions-league |
-| 04/12 15:00 | 04/12 15:30 | IT - ZONA DAZN | BordoCam Inter - Juventus 2025/26 | unknown |  |
-| 04/12 15:30 | 04/12 17:25 | IT - ZONA DAZN | Torino - Lazio | unknown | serie-a |
-| 04/12 16:00 | 04/12 16:30 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
-| 04/12 16:00 | 04/12 17:50 | IT - Sky Sport Calcio | Brentford - Arsenal | unknown |  |
-| 04/12 16:30 | 04/12 16:45 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
-| 04/12 16:30 | 04/12 18:25 | IT - Sky Sport Max | Roma - Monza Serie A | unknown | serie-a |
-| 04/12 16:35 | 04/12 17:55 | IT - Sky Sport Arena | Oradea - Pro Recco | unknown | champions-league |
-| 04/12 17:25 | 04/12 17:45 | IT - ZONA DAZN | Bordocam Juventus - Napoli 2026/27 | unknown |  |
-| 04/12 17:45 | 04/12 18:00 | IT - ZONA DAZN | Bordocam Inter - Como  2026/27 | unknown | champions-league |
-| 04/12 18:00 | 04/12 20:00 | IT - Sky Sport 251 | Next Game: Livorno - Vis Pesaro on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 18:00 | 04/12 20:00 | IT - Sky Sport 252 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 18:00 | 04/12 20:00 | IT - Sky Sport 253 | Next Game: Audace Cerignola - Sorrento on 2026-12-04 at 02:00PM EST | unknown |  |
-| 04/12 18:00 | 04/12 22:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 04/12 18:00 | 04/12 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 04/12 18:00 | 04/12 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 04/12 18:00 | 04/12 22:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 04/12 18:00 | 04/12 22:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 04/12 18:00 | 04/12 22:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 04/12 18:00 | 04/12 19:55 | IT - ZONA DAZN | Frosinone - Parma | unknown | serie-a |
-| 04/12 18:00 | 05/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 04/12 18:05 | 04/12 19:55 | IT - Sky Sport Calcio | Manchester City - Leeds United | unknown |  |
-| 04/12 18:50 | 04/12 19:45 | IT - Sky Sport Legend | 1a parte | unknown | serie-b |
-| 04/12 19:10 | 04/12 21:00 | IT - Sky Sport 4K | Inter - Genoa | unknown |  |
-| 04/12 19:45 | 04/12 21:00 | IT - Sky Sport Legend | Pistole e Palloni | unknown |  |
-| 04/12 19:55 | 04/12 20:25 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
-| 04/12 19:55 | 04/12 20:45 | IT - ZONA DAZN | Bostik: La Bodega de D10S | unknown |  |
-| 04/12 20:00 | 05/12 00:00 | IT - Sky Sport 251 | Livorno - Vis Pesaro | live |  |
-| 04/12 20:00 | 05/12 00:00 | IT - Sky Sport 252 | Audace Cerignola - Sorrento | live |  |
-| 04/12 20:00 | 05/12 00:00 | IT - Sky Sport 253 | Audace Cerignola - Sorrento | live |  |
-| 04/12 20:20 | 04/12 22:25 | IT - Sky Sport Arena | Audace Cerignola - Sorrento | live |  |
-| 04/12 20:25 | 04/12 22:30 | IT - Sky Sport Calcio | FC Bayern Monaco - Paderborn | live |  |
-| 04/12 20:45 | 04/12 21:30 | IT - ZONA DAZN | Bologna - Roma | live | serie-a |
-| 04/12 21:00 | 04/12 21:30 | IT - Sky Sport 4K | Paris Saint-Germain - Roma | unknown | champions-league |
-| 04/12 21:00 | 04/12 21:45 | IT - Sky Sport Legend | La maledizione | unknown |  |
-| 04/12 21:30 | 04/12 21:45 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
-| 04/12 21:30 | 04/12 23:25 | IT - ZONA DAZN | Como - Juventus | unknown | serie-a |
-| 04/12 21:45 | 04/12 23:30 | IT - Sky Sport 4K | Roma - Monza | unknown |  |
-| 04/12 21:45 | 04/12 23:45 | IT - Sky Sport Legend | Atalanta - Bayer Leverkusen | unknown | champions-league |
 | 04/12 22:00 | 05/12 02:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
 | 04/12 22:00 | 05/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 04/12 22:00 | 05/12 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 04/12 22:00 | 05/12 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
 | 04/12 22:00 | 05/12 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
 | 04/12 22:00 | 05/12 02:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 04/12 22:30 | 04/12 22:55 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
-| 04/12 22:45 | 04/12 23:15 | IT - Sky Sport Arena | Uefa Champions League Magazine 2026/2027 Ep.13 30/11/2026 | unknown | champions-league |
-| 04/12 22:55 | 05/12 00:00 | IT - Sky Sport Calcio | Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026 | unknown |  |
 | 04/12 23:25 | 05/12 01:10 | IT - Sky Sport Max | Obrenovac - Scandicci CEV Champions League Femminile | unknown | champions-league |
-| 04/12 23:30 | 05/12 00:00 | IT - Sky Sport Arena | Ep.6 | unknown |  |
 | 05/12 00:00 | 05/12 04:00 | IT - Sky Sport 251 | Signing Off | unknown |  |
 | 05/12 00:00 | 05/12 04:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 05/12 00:00 | 05/12 04:00 | IT - Sky Sport 253 | Signing Off | unknown |  |

@@ -1,314 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T02:40:15.916159Z",
+  "updatedAt": "2026-12-09T16:51:51.420727Z",
   "timezone": "Europe/Rome",
   "programmes": [
-    {
-      "id": "a5db0640c1368c00a80d42cd",
-      "channelId": "SkySport.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:00:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "AEK Atene - Galatasaray",
-      "subtitle": "",
-      "description": "S2026 E105\nCod. 420816 - UEFA Champions League - 6a giornata. Calcio d'inizio ore 21:00.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "0efbc7f0c056220c06201476",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:00:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "Roma - Sporting Lisbona",
-      "subtitle": "",
-      "description": "S2026 E102\nCod. 420781 - UEFA Champions League - 6a giornata. Calcio d'inizio ore 21:00.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "9971dc2a03bcaa68f36f1bfa",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:00:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "Napoli - Club Bruges",
-      "subtitle": "",
-      "description": "S2026 E106\nCod. 420827 - UEFA Champions League - 6a giornata. Calcio d'inizio ore 21:00.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "99c17ed3759cb6db11ab1b63",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:00:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "Bayern Monaco - Slavia Praga",
-      "subtitle": "",
-      "description": "S2026 E100 — FC Bayern Monaco - Slavia Praga\nCod. 420769 - UEFA Champions League - 6a giornata. Calcio d'inizio ore 21:00.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "4bebf15c9afdf2768142dc68",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:00:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "Manchester UTD - Lipsia",
-      "subtitle": "",
-      "description": "S2026 E103 — Manchester United - RB Lipsia\nCod. 420792 - UEFA Champions League - 6a giornata. Calcio d'inizio ore 21:00.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "a47bca3555502d5c49f12ead",
-      "channelId": "SkySport258.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:00:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "AEK Atene - Galatasaray",
-      "subtitle": "",
-      "description": "S2026 E105\nCod. 420816 - UEFA Champions League - 6a giornata. Calcio d'inizio ore 21:00.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "f47ae93e3bce5e0625faba1e",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:55:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "Diretta Gol Ucl 08/12/2026",
-      "subtitle": "",
-      "description": "E12\nDalle 18:45 Diretta Gol Champions League.\\n.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": false
-    },
-    {
-      "id": "3782106a7c00369452606e32",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:55:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "FC Barcellona - Manchester City",
-      "subtitle": "",
-      "description": "S2026 E104\nCod. 420805 - UEFA Champions League - 6a giornata. Calcio d'inizio ore 21:00.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "da2df901502810603efe1a78",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-08T19:55:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "Aston Villa - Paris Saint-Germain",
-      "subtitle": "",
-      "description": "S2026 E101\nCod. 420770 - UEFA Champions League - 6a giornata. Calcio d'inizio ore 21:00.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "bf1e47708bc31b727a1f4194",
-      "channelId": "SkySportMax.it",
-      "source": "it",
-      "startUtc": "2026-12-08T22:10:00Z",
-      "endUtc": "2026-12-09T00:00:00Z",
-      "title": "Napoli - Club Bruges UEFA Champions League",
-      "subtitle": "",
-      "description": "",
-      "categories": [
-        "Sport",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7b87964f94f8d6b249600ed9",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2026-12-08T22:15:00Z",
-      "endUtc": "2026-12-09T00:15:00Z",
-      "title": "Roma - Sporting Lisbona",
-      "subtitle": "",
-      "description": "S2026 E102\n... Champions League. - Giallorossi al 25esimo posto con 5 punti dopo il 2-2 con il PSG. Sporting nono a quota 10 con un solo ko. Non ha mai vinto nei 2 precedenti, un pari e un ko. TC: Caressa-Bergomi.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "0cf5caf51920f0552d2a1b49",
-      "channelId": "ZONADAZN.it",
-      "source": "it",
-      "startUtc": "2026-12-08T22:28:00Z",
-      "endUtc": "2026-12-08T23:30:00Z",
-      "title": "Leonardo Pavoletti",
-      "subtitle": "",
-      "description": "S2026 E7\nLeonardo Pavoletti - Gli intervistati vengono accompagnati in un viaggio interiore tra ferite, traumi, conti in sospeso, rinascite, segreti non detti. Nel settimo episodio l'ospite di Giorgia Rossi e' Leonardo Pavoletti.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "05ca3bee0e5daee945b4c081",
-      "channelId": "SkySportLegend.it",
-      "source": "it",
-      "startUtc": "2026-12-08T22:30:00Z",
-      "endUtc": "2026-12-08T23:30:00Z",
-      "title": "1a parte",
-      "subtitle": "",
-      "description": "S1 E1 — La grandezza\n... maledetta. - La favola della squadra di Maestrelli, che dalla serie B sfioro' lo scudetto nel 73, per poi vincerlo nel 74, grazie a un allenatore bonario e psicologo.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "serie-b"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "bb1ed92d6887d34f5dae3be1",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-12-08T23:00:00Z",
-      "endUtc": "2026-12-09T00:00:00Z",
-      "title": "Ep.18",
-      "subtitle": "",
-      "description": "S2026 E18\n... notte dei campioni. - Le grandi giocate, le immagini da ricordare e gli aspetti piu' esclusivi della serata europea. In studio Mario Giunta, Giorgia Cenni, Luca Mastrorilli e Alessandro Florenzi.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "c4d9de0e76af9eb5ba7a00cb",
-      "channelId": "ZONADAZN2.it",
-      "source": "it",
-      "startUtc": "2026-12-08T23:00:00Z",
-      "endUtc": "2026-12-09T05:00:00Z",
-      "title": "Nessun evento in onda",
-      "subtitle": "",
-      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
-      "categories": [
-        "Altri Programmi",
-        "Altri Canali"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d3a6979fb5a747028f28eca5",
-      "channelId": "SkySportLegend.it",
-      "source": "it",
-      "startUtc": "2026-12-08T23:30:00Z",
-      "endUtc": "2026-12-09T00:30:00Z",
-      "title": "Pistole e Palloni",
-      "subtitle": "",
-      "description": "S1 E2\n... e maledetta. - La storia di un gruppo stravagante, che giocava a calcio e con le pistole nel contesto di forti contrasti sociali della Roma violenta degli anni '70.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
     {
       "id": "588d9003306192c6a72e773e",
       "channelId": "SkySport4K.it",
@@ -363,152 +57,6 @@
       "matchEligible": true
     },
     {
-      "id": "3300861e95be1cf3097f020f",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-09T00:30:00Z",
-      "endUtc": "2026-12-09T04:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "8f5aab1aa07e8ac79f6d6f43",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-09T00:30:00Z",
-      "endUtc": "2026-12-09T04:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "e960d7161b858886e2a5f2ee",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-09T00:30:00Z",
-      "endUtc": "2026-12-09T04:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "8255e645aedcf30b7722d5a6",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-09T00:30:00Z",
-      "endUtc": "2026-12-09T04:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "952df3ef6370893df5c34827",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-09T00:30:00Z",
-      "endUtc": "2026-12-09T04:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2e4745f7c99ba239d165659f",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-09T00:30:00Z",
-      "endUtc": "2026-12-09T04:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "06abe0fc67d1824a1fe3f4fc",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-09T00:30:00Z",
-      "endUtc": "2026-12-09T04:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "1537174948596c095c5c7e79",
-      "channelId": "SkySport258.it",
-      "source": "it",
-      "startUtc": "2026-12-09T00:30:00Z",
-      "endUtc": "2026-12-09T04:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "8c952d163e4bf971f0846cf8",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -541,6 +89,152 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e6e5969709c2b628404b1554",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-09T01:00:00Z",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "live",
+      "matchEligible": false
+    },
+    {
+      "id": "916a611f92b0779310d706d6",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-09T01:00:00Z",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "57f085d7d54124de2fad8bd1",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-09T01:00:00Z",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "93d51ff233d4576b966d2c3e",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-09T01:00:00Z",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "75d491e24ff087d757ad756a",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-09T01:00:00Z",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "93f1b431244b63d40e52aabd",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-09T01:00:00Z",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f9f4d89bbab30d0770e344db",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-09T01:00:00Z",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0fb2d0c396de985283d911ef",
+      "channelId": "SkySport258.it",
+      "source": "it",
+      "startUtc": "2026-12-09T01:00:00Z",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -708,12 +402,29 @@
       "matchEligible": true
     },
     {
-      "id": "ba983ba3ffbcb70000f98cf3",
-      "channelId": "SkySport251.it",
+      "id": "6eb94c099f6d0e72c0921001",
+      "channelId": "SkySport4K.it",
       "source": "it",
       "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T08:00:00Z",
-      "title": "Signing Off",
+      "endUtc": "2026-12-09T05:00:00Z",
+      "title": "Napoli - Club Bruges",
+      "subtitle": "",
+      "description": "S2026 E106\n... League. - Dallo Stadio Diego Armando Maradona di Napoli, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "763b9550b44be2f95d6efe19",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-09T05:00:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "title": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
       "subtitle": "",
       "description": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
       "categories": [
@@ -725,15 +436,15 @@
         "champions-league"
       ],
       "broadcastType": "live",
-      "matchEligible": true
+      "matchEligible": false
     },
     {
-      "id": "675c59fa12b51e5f1fc40e58",
+      "id": "33823caf123a7d8adfacf202",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T08:00:00Z",
-      "title": "Signing Off",
+      "startUtc": "2026-12-09T05:00:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "title": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
       "subtitle": "",
       "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
       "categories": [
@@ -746,12 +457,12 @@
       "matchEligible": true
     },
     {
-      "id": "45a0620cb748566650db5ff3",
+      "id": "5592eadfce8a5666160d6b8e",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T08:00:00Z",
-      "title": "Signing Off",
+      "startUtc": "2026-12-09T05:00:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "title": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
       "subtitle": "",
       "description": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
       "categories": [
@@ -764,12 +475,12 @@
       "matchEligible": true
     },
     {
-      "id": "74b4c2aca69ff0743ae49d5d",
+      "id": "57e709f402a00a55ad53c650",
       "channelId": "SkySport254.it",
       "source": "it",
-      "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T08:00:00Z",
-      "title": "Signing Off",
+      "startUtc": "2026-12-09T05:00:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "title": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
       "subtitle": "",
       "description": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
       "categories": [
@@ -782,12 +493,12 @@
       "matchEligible": true
     },
     {
-      "id": "54036c4d4c6e6953074e60bd",
+      "id": "eb6f04c15f493ba6efac26d2",
       "channelId": "SkySport255.it",
       "source": "it",
-      "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T08:00:00Z",
-      "title": "Signing Off",
+      "startUtc": "2026-12-09T05:00:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "title": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
       "subtitle": "",
       "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
       "categories": [
@@ -800,12 +511,12 @@
       "matchEligible": true
     },
     {
-      "id": "94c0ea939945644bde9b9073",
+      "id": "e1c20c644e59a372dbbc76f6",
       "channelId": "SkySport256.it",
       "source": "it",
-      "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T08:00:00Z",
-      "title": "Signing Off",
+      "startUtc": "2026-12-09T05:00:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "title": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
       "subtitle": "",
       "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
       "categories": [
@@ -818,12 +529,12 @@
       "matchEligible": true
     },
     {
-      "id": "f5792e18668e5624ca57e779",
+      "id": "e6d942e0c8057f6392327914",
       "channelId": "SkySport257.it",
       "source": "it",
-      "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T08:00:00Z",
-      "title": "Signing Off",
+      "startUtc": "2026-12-09T05:00:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "title": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
       "subtitle": "",
       "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
       "categories": [
@@ -836,35 +547,18 @@
       "matchEligible": true
     },
     {
-      "id": "b8afad28a1d32fa13622770f",
+      "id": "af812d406e3cba7f5a790a3f",
       "channelId": "SkySport258.it",
       "source": "it",
-      "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T08:00:00Z",
-      "title": "Signing Off",
+      "startUtc": "2026-12-09T05:00:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "title": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
       "subtitle": "",
       "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
       "categories": [
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "6eb94c099f6d0e72c0921001",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-12-09T04:30:00Z",
-      "endUtc": "2026-12-09T05:00:00Z",
-      "title": "Napoli - Club Bruges",
-      "subtitle": "",
-      "description": "S2026 E106\n... League. - Dallo Stadio Diego Armando Maradona di Napoli, Italia.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -1034,152 +728,6 @@
       "matchEligible": true
     },
     {
-      "id": "62e70f6932e3fb73703215fb",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-09T08:00:00Z",
-      "endUtc": "2026-12-09T12:00:00Z",
-      "title": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": false
-    },
-    {
-      "id": "d13d574adddc9a07c1a537ba",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-09T08:00:00Z",
-      "endUtc": "2026-12-09T12:00:00Z",
-      "title": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "23ff79b004363235b9f32191",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-09T08:00:00Z",
-      "endUtc": "2026-12-09T12:00:00Z",
-      "title": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "27fcad8211587c275af9ce9c",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-09T08:00:00Z",
-      "endUtc": "2026-12-09T12:00:00Z",
-      "title": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7c67a419b91974e5c4231ca1",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-09T08:00:00Z",
-      "endUtc": "2026-12-09T12:00:00Z",
-      "title": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "edc46f0fa3c394540b030326",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-09T08:00:00Z",
-      "endUtc": "2026-12-09T12:00:00Z",
-      "title": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "ce3cbfb39354cfe53b8d82df",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-09T08:00:00Z",
-      "endUtc": "2026-12-09T12:00:00Z",
-      "title": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "6a1840403cc923eab6a4a60d",
-      "channelId": "SkySport258.it",
-      "source": "it",
-      "startUtc": "2026-12-09T08:00:00Z",
-      "endUtc": "2026-12-09T12:00:00Z",
-      "title": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "3d03c10c58db4567fc9c198e",
       "channelId": "SkySportNBA.it",
       "source": "it",
@@ -1271,6 +819,152 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2e3faf5bd8556eb986a91416",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "endUtc": "2026-12-09T13:00:00Z",
+      "title": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "live",
+      "matchEligible": false
+    },
+    {
+      "id": "f4caeff0c856c18a2fdfe5dd",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "endUtc": "2026-12-09T13:00:00Z",
+      "title": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cb467da2b24edb480817fb79",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "endUtc": "2026-12-09T13:00:00Z",
+      "title": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "13da5280f41d5db0356f3df4",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "endUtc": "2026-12-09T13:00:00Z",
+      "title": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5b79a1e450f61ad83f819748",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "endUtc": "2026-12-09T13:00:00Z",
+      "title": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "377d4c742a25601fcc30cea1",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "endUtc": "2026-12-09T13:00:00Z",
+      "title": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "065ca074669ba3e26d901817",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "endUtc": "2026-12-09T13:00:00Z",
+      "title": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "043c958fd1b67c57cc69d6a9",
+      "channelId": "SkySport258.it",
+      "source": "it",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "endUtc": "2026-12-09T13:00:00Z",
+      "title": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -1525,152 +1219,6 @@
       "matchEligible": true
     },
     {
-      "id": "b67ec206824ece7a9a1a4e3a",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-09T12:00:00Z",
-      "endUtc": "2026-12-09T16:00:00Z",
-      "title": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": false
-    },
-    {
-      "id": "383e967b356208bc91aa076c",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-09T12:00:00Z",
-      "endUtc": "2026-12-09T16:00:00Z",
-      "title": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d323efb787ef23323ff804be",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-09T12:00:00Z",
-      "endUtc": "2026-12-09T16:00:00Z",
-      "title": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a3ac828bd6829364fd6f5b79",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-09T12:00:00Z",
-      "endUtc": "2026-12-09T16:00:00Z",
-      "title": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "035e69448222e23b39a21f65",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-09T12:00:00Z",
-      "endUtc": "2026-12-09T16:00:00Z",
-      "title": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "cfc5944ef2ae67602b145361",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-09T12:00:00Z",
-      "endUtc": "2026-12-09T16:00:00Z",
-      "title": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d66e33b9eeb943e44cea4490",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-09T12:00:00Z",
-      "endUtc": "2026-12-09T16:00:00Z",
-      "title": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "30735b3edc89cd81d6108c60",
-      "channelId": "SkySport258.it",
-      "source": "it",
-      "startUtc": "2026-12-09T12:00:00Z",
-      "endUtc": "2026-12-09T16:00:00Z",
-      "title": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "ec403b98b09b61a498d7a7a0",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -1698,6 +1246,152 @@
       "description": "",
       "categories": [
         "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d47a7689b43f84564e743ed3",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-09T13:00:00Z",
+      "endUtc": "2026-12-09T17:00:00Z",
+      "title": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "live",
+      "matchEligible": false
+    },
+    {
+      "id": "0d825beb61d70822c85477ad",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-09T13:00:00Z",
+      "endUtc": "2026-12-09T17:00:00Z",
+      "title": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ecc54c841877604bcef532d4",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-09T13:00:00Z",
+      "endUtc": "2026-12-09T17:00:00Z",
+      "title": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b55a1cb9005e494a550c4125",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-09T13:00:00Z",
+      "endUtc": "2026-12-09T17:00:00Z",
+      "title": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "19bad380d59fcfccf6a0ec2c",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-09T13:00:00Z",
+      "endUtc": "2026-12-09T17:00:00Z",
+      "title": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b494ca5153844e04331d5c05",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-09T13:00:00Z",
+      "endUtc": "2026-12-09T17:00:00Z",
+      "title": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9ed534b065d9f76bbd378aae",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-09T13:00:00Z",
+      "endUtc": "2026-12-09T17:00:00Z",
+      "title": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "39c017914ca76341cd562cb7",
+      "channelId": "SkySport258.it",
+      "source": "it",
+      "startUtc": "2026-12-09T13:00:00Z",
+      "endUtc": "2026-12-09T17:00:00Z",
+      "title": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -1866,152 +1560,6 @@
       "matchEligible": true
     },
     {
-      "id": "056254dc833bbb36601d71c0",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-09T16:00:00Z",
-      "endUtc": "2026-12-09T17:00:00Z",
-      "title": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "live",
-      "matchEligible": false
-    },
-    {
-      "id": "3008c20f37f42dd1311c2f24",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-09T16:00:00Z",
-      "endUtc": "2026-12-09T19:00:00Z",
-      "title": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9cb4574b6200d9456e8f892d",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-09T16:00:00Z",
-      "endUtc": "2026-12-09T17:00:00Z",
-      "title": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Betis - Como on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "6abc9890f124e0a7712d5b47",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-09T16:00:00Z",
-      "endUtc": "2026-12-09T17:00:00Z",
-      "title": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "21463b35bda97504d625cfab",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-09T16:00:00Z",
-      "endUtc": "2026-12-09T19:00:00Z",
-      "title": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3defa52c0f8a7ed8c64d47ae",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-09T16:00:00Z",
-      "endUtc": "2026-12-09T19:00:00Z",
-      "title": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a2131508152140da5acfbe5a",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-09T16:00:00Z",
-      "endUtc": "2026-12-09T19:00:00Z",
-      "title": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "4bfd5ccdf30d6d9ca944defd",
-      "channelId": "SkySport258.it",
-      "source": "it",
-      "startUtc": "2026-12-09T16:00:00Z",
-      "endUtc": "2026-12-09T19:00:00Z",
-      "title": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
-      "subtitle": "",
-      "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "33e34619b02acbb16289a2a5",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -2104,6 +1652,24 @@
       "matchEligible": false
     },
     {
+      "id": "f5d2765d261daddb2a94392d",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "endUtc": "2026-12-09T19:00:00Z",
+      "title": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "589c67c6505ce83f7678a807",
       "channelId": "SkySport253.it",
       "source": "it",
@@ -2141,6 +1707,78 @@
         "champions-league"
       ],
       "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "81a8a02480f8a75e4b41c4cb",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "endUtc": "2026-12-09T19:00:00Z",
+      "title": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "24298038d56fc5139bab240c",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "endUtc": "2026-12-09T19:00:00Z",
+      "title": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "27480d9cfbffb9e2e26412a8",
+      "channelId": "SkySport257.it",
+      "source": "it",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "endUtc": "2026-12-09T19:00:00Z",
+      "title": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "42eff56b17a3fe7f43a71d44",
+      "channelId": "SkySport258.it",
+      "source": "it",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "endUtc": "2026-12-09T19:00:00Z",
+      "title": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
       "matchEligible": true
     },
     {
@@ -5734,6 +5372,23 @@
       "matchEligible": true
     },
     {
+      "id": "fd8d1da7182d611d041abd8c",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-11T08:30:00Z",
+      "endUtc": "2026-12-11T10:30:00Z",
+      "title": "Hapoel Beer Sheva - Juventus UEFA Europa League",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "3e1de1bc9e5d615e88e729c1",
       "channelId": "ZONADAZN.it",
       "source": "it",
@@ -5896,6 +5551,23 @@
       "matchEligible": true
     },
     {
+      "id": "6075ded72d88bbbf37201876",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-11T12:00:00Z",
+      "endUtc": "2026-12-11T12:30:00Z",
+      "title": "Il Calcio e' Servito",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "e6bff8cd195acbadc3b5bf8e",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -5932,6 +5604,23 @@
       "matchEligible": true
     },
     {
+      "id": "9d2b02da99855cdbe2db5eb8",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-11T12:30:00Z",
+      "endUtc": "2026-12-11T13:00:00Z",
+      "title": "Il Calcio e' Servito",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "fe5cf8e58df737d183b32d9d",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -5946,6 +5635,25 @@
       ],
       "competitions": [
         "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "edd7b5c17813ad19a77a3f93",
+      "channelId": "SkySportNBA.it",
+      "source": "it",
+      "startUtc": "2026-12-11T12:45:00Z",
+      "endUtc": "2026-12-11T13:15:00Z",
+      "title": "Ep.11 Basket Room Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
       ],
       "broadcastType": "unknown",
       "matchEligible": true
@@ -6299,6 +6007,61 @@
       "matchEligible": true
     },
     {
+      "id": "fa3a11c0657391abffbd8d33",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-11T19:30:00Z",
+      "endUtc": "2026-12-11T21:30:00Z",
+      "title": "Crotone - Scafatese Serie C (Diretta)",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "291b79e44fab6768023be729",
+      "channelId": "RAISport.it",
+      "source": "it",
+      "startUtc": "2026-12-11T19:45:00Z",
+      "endUtc": "2026-12-11T21:50:00Z",
+      "title": "Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5118d5d6fb9a074939c16412",
+      "channelId": "RaiSport1.it",
+      "source": "it",
+      "startUtc": "2026-12-11T19:45:00Z",
+      "endUtc": "2026-12-11T21:50:00Z",
+      "title": "Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "23248c001299d42846ff4533",
       "channelId": "ZONADAZN.it",
       "source": "it",
@@ -6329,6 +6092,23 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0dad26e7fccf5c0361f6391e",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-11T21:30:00Z",
+      "endUtc": "2026-12-11T22:00:00Z",
+      "title": "Ep.6 Europa & Conference League Remix",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -6382,6 +6162,23 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4bbde4132bccccc0e1a65a69",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-11T22:00:00Z",
+      "endUtc": "2026-12-11T23:45:00Z",
+      "title": "Amburgo  - Schalke 04 Bundesliga",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -6558,6 +6355,23 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "35be858b7d43d8c11d718e48",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-12T01:00:00Z",
+      "endUtc": "2026-12-12T03:00:00Z",
+      "title": "Hapoel Beer Sheva - Juventus UEFA Europa League",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -8972,14 +8786,14 @@
       "matchEligible": true
     },
     {
-      "id": "af3358772dc3f13f09558b95",
+      "id": "f907b76bca7647fd8d9a1fea",
       "channelId": "SkySportTennis.it",
       "source": "it",
       "startUtc": "2026-12-14T04:00:00Z",
       "endUtc": "2026-12-14T05:00:00Z",
-      "title": "",
+      "title": "L'uomo della Domenica: Roger Federer",
       "subtitle": "",
-      "description": "E70 — L'uomo della Domenica: Roger Federer\nGiorgio Porra' racconta Roger Federer, il piu' grande tennista di sempre. Con le voci di Sandro Veronesi, Panatta, Bertolucci, Zugarelli e Ljubicic.",
+      "description": "E70\nGiorgio Porra' racconta Roger Federer, il piu' grande tennista di sempre. Con le voci di Sandro Veronesi, Panatta, Bertolucci, Zugarelli e Ljubicic.",
       "categories": [
         "Sports",
         "Calcio"
@@ -9758,6 +9572,888 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "03498f0d3b13abda616f9b54",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-15T00:30:00Z",
+      "endUtc": "2026-12-15T00:45:00Z",
+      "title": "Ep.31",
+      "subtitle": "",
+      "description": "S2026 E31\nServizi informativi dedicati ai piu' piccoli sportivi italiani e alle realta' giovanili legate al calcio, tra trofei, incontri, e storie.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "567712f185aaad4c1744d992",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T00:45:00Z",
+      "endUtc": "2026-12-15T02:30:00Z",
+      "title": "Como - Bologna",
+      "subtitle": "",
+      "description": "S2026 E43\nLariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall'1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "730a5c6a3b2c3a8458fd718c",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T01:00:00Z",
+      "endUtc": "2026-12-15T02:00:00Z",
+      "title": "Ep.13",
+      "subtitle": "",
+      "description": "S2026 E13\nLa Bundesliga regala sempre spettacolo e sorprese. Riviviamo tutti i gol e le principali azioni del turno di gioco.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fe26e1ccbb4ff97036d3b730",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2026-12-15T01:30:00Z",
+      "endUtc": "2026-12-15T01:45:00Z",
+      "title": "Ep.15",
+      "subtitle": "",
+      "description": "S8 E15\nScopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "35b5c484203cc391273eb6b6",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T02:00:00Z",
+      "endUtc": "2026-12-15T03:00:00Z",
+      "title": "Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026",
+      "subtitle": "",
+      "description": "S2026 E3\n... 2026/2027 Review Ep.3 30/11/2026 UEFA Nations League Magazine. - UEFA Nations League Magazine.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": false
+    },
+    {
+      "id": "8b101d37466e6fddea87c2ce",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T02:30:00Z",
+      "endUtc": "2026-12-15T02:45:00Z",
+      "title": "Betis - Como",
+      "subtitle": "",
+      "description": "S2026 E107\nEntrambe a quota 12 e con una sola sconfitta: Betis contro il Dortmund e Como contro il Feyenoord. I lariani hanno vinto 3-2 in un'amichevole del 2025. TC: Gentile-Minotti.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ad0b2a96346552e472140c35",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T02:45:00Z",
+      "endUtc": "2026-12-15T04:30:00Z",
+      "title": "Parma - Fiorentina",
+      "subtitle": "",
+      "description": "E44\nGialloblu' ultimi dopo il 4^ ko consecutivo. La Fiorentina sale a quota 12 dopo il 3-1 al Cagliari.  Una vittoria a testa nelle ultime 4 sfide al Tardini, 2 pari. TC: Nucera-Gobbi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "28fd2d34d64ddeaeb6553c0a",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-15T03:00:00Z",
+      "endUtc": "2026-12-15T05:00:00Z",
+      "title": "Virtus Bologna - Udine",
+      "subtitle": "",
+      "description": "S2026 E22\n... Serie A. - Due giorni dopo la prima contro il Maccabi, la Virtus riapre la sua nuova Arena anche per il Campionato. A Bologna arriva Udine reduce dal bel successo nel derby contro Trieste. TC: De Rosa-Meneghin.",
+      "categories": [
+        "Sports",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0844f3ffb59cc8e36bbde66b",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T03:00:00Z",
+      "endUtc": "2026-12-15T05:00:00Z",
+      "title": "Betis - Como",
+      "subtitle": "",
+      "description": "S2026 E107\nEntrambe a quota 12 e con una sola sconfitta: Betis contro il Dortmund e Como contro il Feyenoord. I lariani hanno vinto 3-2 in un'amichevole del 2025. TC: Gentile-Minotti.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ce09eedb7b268877db351066",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T04:30:00Z",
+      "endUtc": "2026-12-15T05:00:00Z",
+      "title": "Borussia Dortmund - Inter",
+      "subtitle": "",
+      "description": "S2026 E8\n... Champions League. - Tedeschi a quota 10 dopo l'1-1 con l'Arsenal. Inter con 9 punti dopo le 3 vittorie con Shakhtar, Feyenoord e Stoccarda. In vantaggio 4 a 2 in 7 sfide, un pari. TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "23c3c278c4afa868a3fa37c2",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T05:00:00Z",
+      "endUtc": "2026-12-15T06:45:00Z",
+      "title": "Juventus - Monza",
+      "subtitle": "",
+      "description": "S2026 E150\nBianconeri reduci dal 4-0 all'Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b798c26245ebd40eb346115f",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T05:00:00Z",
+      "endUtc": "2026-12-15T06:45:00Z",
+      "title": "Juventus - Monza",
+      "subtitle": "",
+      "description": "S2026 E150\nBianconeri reduci dal 4-0 all'Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f39c8e3a8d243ff84fc2b795",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-15T05:00:00Z",
+      "endUtc": "2026-12-15T11:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8bc74cc31ac51c9f41c35386",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T06:45:00Z",
+      "endUtc": "2026-12-15T08:30:00Z",
+      "title": "Como - Bologna",
+      "subtitle": "",
+      "description": "S2026 E43\nLariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall'1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3be03caee22b68f540167bc8",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-15T07:00:00Z",
+      "endUtc": "2026-12-15T09:00:00Z",
+      "title": "Virtus Bologna - Udine",
+      "subtitle": "",
+      "description": "S2026 E22\n... Serie A. - Due giorni dopo la prima contro il Maccabi, la Virtus riapre la sua nuova Arena anche per il Campionato. A Bologna arriva Udine reduce dal bel successo nel derby contro Trieste. TC: De Rosa-Meneghin.",
+      "categories": [
+        "Sports",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e5e619b297f49f895be3fae3",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2026-12-15T07:30:00Z",
+      "endUtc": "2026-12-15T07:45:00Z",
+      "title": "Ep.15",
+      "subtitle": "",
+      "description": "S8 E15\nScopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "df6726a26e4e8733b304e152",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T07:45:00Z",
+      "endUtc": "2026-12-15T09:30:00Z",
+      "title": "Werder Brema - Bayer Leverkusen",
+      "subtitle": "",
+      "description": "E71\n... Bundesliga. - Biancoverdi con un solo punto nelle ultime 2 giornate. -6 dal Bayer reduce da 4 vittorie consecutive e imbattuto nelle ultime 8 sfide a Brema, 4 vittorie e 4 pari. TC: Manuel Favia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "64d643d43a59dec595789bd5",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T08:30:00Z",
+      "endUtc": "2026-12-15T10:15:00Z",
+      "title": "Parma - Fiorentina",
+      "subtitle": "",
+      "description": "E44\nGialloblu' ultimi dopo il 4^ ko consecutivo. La Fiorentina sale a quota 12 dopo il 3-1 al Cagliari.  Una vittoria a testa nelle ultime 4 sfide al Tardini, 2 pari. TC: Nucera-Gobbi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f484025a417e91c959707f87",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T09:30:00Z",
+      "endUtc": "2026-12-15T11:15:00Z",
+      "title": "Hull City - Tottenham",
+      "subtitle": "",
+      "description": "S2026 E150\nTigers a quota 21 dopo il 2-0 al Bournemouth. Spurs con 20 punti dopo l'1-1 con l'Arsenal. Imbattuti nelle ultime 5 sfide a Hull, 4 vittorie e un pareggio. TC: Massimo Marianella.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "53c48c85e42654d9f451c51b",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T10:00:00Z",
+      "endUtc": "2026-12-15T12:45:00Z",
+      "title": "Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale",
+      "subtitle": "",
+      "description": "S2020 E25 — Conegliano - Istanbul. Finale\n... Champions League F. - A Verona va in scena l'ultimo atto della Champions League femminile, le \"pantere\" di Conegliano sfidano le turche del Vakifbank Istanbul. TC: Prini-Mangifesta.",
+      "categories": [
+        "Sports",
+        "Volley"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e5d207c32452ebd29dd98823",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T10:15:00Z",
+      "endUtc": "2026-12-15T12:15:00Z",
+      "title": "Roma - Sporting Lisbona",
+      "subtitle": "",
+      "description": "S2026 E102\n... Champions League. - Giallorossi al 25esimo posto con 5 punti dopo il 2-2 con il PSG. Sporting nono a quota 10 con un solo ko. Non ha mai vinto nei 2 precedenti, un pari e un ko. TC: Caressa-Bergomi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a62cac085c90cf78261c513e",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-15T11:00:00Z",
+      "endUtc": "2026-12-15T17:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "39688e6a9eaad490de07d1b4",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T12:15:00Z",
+      "endUtc": "2026-12-15T14:15:00Z",
+      "title": "Milan - Sunderland",
+      "subtitle": "",
+      "description": "S2026 E45\nNessun precedente. Il Milan sale a quota 6 dopo il 4-2 all'Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b4e574b0b7a17b2995dce38c",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T12:45:00Z",
+      "endUtc": "2026-12-15T13:00:00Z",
+      "title": "Tutti i gol di Henry nelle Coppe Europee",
+      "subtitle": "",
+      "description": "Rivediamo tutti i gol di Thierry Henry nelle coppe europee, con le maglie di Monaco, Arsenal e Barcellona.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fd0ad076bad646afbc9f2efa",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T13:00:00Z",
+      "endUtc": "2026-12-15T13:30:00Z",
+      "title": "Lo sbarco del fenomeno: Ronnie e l'Inter",
+      "subtitle": "",
+      "description": "S1 E8\n... l'Inter 90/10. - 90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "935110f5470f2d83c18a7636",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T13:15:00Z",
+      "endUtc": "2026-12-15T15:15:00Z",
+      "title": "Juventus - Monza",
+      "subtitle": "",
+      "description": "S2026 E150\nBianconeri reduci dal 4-0 all'Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "db398f2c97ca470efa349ac2",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2026-12-15T13:30:00Z",
+      "endUtc": "2026-12-15T13:45:00Z",
+      "title": "Ep.15",
+      "subtitle": "",
+      "description": "S8 E15\nScopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "84fb2290b4ee3189d4c36678",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T14:15:00Z",
+      "endUtc": "2026-12-15T16:00:00Z",
+      "title": "Juventus - Monza",
+      "subtitle": "",
+      "description": "S2026 E150\nBianconeri reduci dal 4-0 all'Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bdca26b42f34dafc9eb839e0",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T15:15:00Z",
+      "endUtc": "2026-12-15T17:00:00Z",
+      "title": "TSG 1899 Hoffenheim - FC Bayern Monaco",
+      "subtitle": "",
+      "description": "E70\n... Monaco Bundesliga. - Dalla SNP Arena di Sinsheim, Germania.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0ef42a93cd646974cce09396",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T16:00:00Z",
+      "endUtc": "2026-12-15T16:30:00Z",
+      "title": "Napoli - Club Bruges",
+      "subtitle": "",
+      "description": "S2026 E106\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "56f3e0bb69172aeb814b419b",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T16:30:00Z",
+      "endUtc": "2026-12-15T17:00:00Z",
+      "title": "Borussia Dortmund - Inter",
+      "subtitle": "",
+      "description": "S2026 E8\n... Champions League. - Tedeschi a quota 10 dopo l'1-1 con l'Arsenal. Inter con 9 punti dopo le 3 vittorie con Shakhtar, Feyenoord e Stoccarda. In vantaggio 4 a 2 in 7 sfide, un pari. TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2efae578124849f8cbd4926b",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T17:00:00Z",
+      "endUtc": "2026-12-15T19:00:00Z",
+      "title": "Manchester City - Chelsea",
+      "subtitle": "",
+      "description": "S2026 E144\nSegui la partita di Premier League in programma.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a87c98b8b5ba1b687a01c930",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-15T17:00:00Z",
+      "endUtc": "2026-12-15T23:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "78b2b80faaf82358d8fd6c84",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T17:45:00Z",
+      "endUtc": "2026-12-15T18:15:00Z",
+      "title": "Lo sbarco del fenomeno: Ronnie e l'Inter",
+      "subtitle": "",
+      "description": "S1 E8\n... l'Inter 90/10. - 90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b1fa6c887612fb79866d9cad",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T18:15:00Z",
+      "endUtc": "2026-12-15T20:00:00Z",
+      "title": "Inter - Lazio 1998",
+      "subtitle": "",
+      "description": "S1 E10 — 1998, Finale: Inter - Lazio\n... Europa League Story. - Riviviamo la finale di Coppa Uefa della stagione 1997/98. Quarta volta nella storia del trofeo che due squadre italiane si incontrano in finale, ma e' la prima in un gara secca.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "eddbe9052620a6931d4faca5",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T19:15:00Z",
+      "endUtc": "2026-12-15T21:15:00Z",
+      "title": "Milan - Sunderland",
+      "subtitle": "",
+      "description": "S2026 E45\nNessun precedente. Il Milan sale a quota 6 dopo il 4-2 all'Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "784dcc7acccc1f0dcaa51c21",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2026-12-15T19:30:00Z",
+      "endUtc": "2026-12-15T19:45:00Z",
+      "title": "F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026",
+      "subtitle": "",
+      "description": "S8 E12\n... Season Finale Build Up 27/11/2026 F2 Chasing The Dream. - Scopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "16d9d03844631ee018cceb39",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T20:00:00Z",
+      "endUtc": "2026-12-15T21:00:00Z",
+      "title": "Gattuso",
+      "subtitle": "",
+      "description": "S2018 E28\nGiorgio Porra' racconta Rino Gattuso, campione del mondo nel 2006 e plurititolato in rossonero. Con i contributi di M. Ambrosini, D. Adani e L. Amoruso. Ed i richiami letterari di Anna Billo'.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4a308c302b3a90623c0029de",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T20:30:00Z",
+      "endUtc": "2026-12-15T21:00:00Z",
+      "title": "Ep.6",
+      "subtitle": "",
+      "description": "S2026 E6\nIl meglio della massima competizione continentale per club, attraverso le immagini piu' interessanti, i goal e le interviste ai protagonisti. Vediamo tutte le storie piu' importanti, con un montaggio spettacolare.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9e896187b9175739467f9fa4",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T21:00:00Z",
+      "endUtc": "2026-12-15T21:30:00Z",
+      "title": "Como - Bologna",
+      "subtitle": "",
+      "description": "S2026 E43\nLariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall'1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c9a3e4a79d2f9e29f14edd99",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T21:00:00Z",
+      "endUtc": "2026-12-15T22:00:00Z",
+      "title": "Sintesi Juventus - Ajax 1996/1997",
+      "subtitle": "",
+      "description": "E110\nSintesi Juventus - Ajax 1996/1997.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": false
+    },
+    {
+      "id": "be210557ff69c1594993e160",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T21:15:00Z",
+      "endUtc": "2026-12-15T23:00:00Z",
+      "title": "Parma - Fiorentina",
+      "subtitle": "",
+      "description": "E44\nGialloblu' ultimi dopo il 4^ ko consecutivo. La Fiorentina sale a quota 12 dopo il 3-1 al Cagliari.  Una vittoria a testa nelle ultime 4 sfide al Tardini, 2 pari. TC: Nucera-Gobbi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c95a0aab5a7fa4fc6f419902",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T22:00:00Z",
+      "endUtc": "2026-12-15T22:15:00Z",
+      "title": "Ep.31",
+      "subtitle": "",
+      "description": "S2026 E31\nServizi informativi dedicati ai piu' piccoli sportivi italiani e alle realta' giovanili legate al calcio, tra trofei, incontri, e storie.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "dbe620c6fe7e115e1adcc686",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T22:00:00Z",
+      "endUtc": "2026-12-15T23:00:00Z",
+      "title": "Parte 1",
+      "subtitle": "",
+      "description": "S1 E2\n... una squadra. - E' una stagione ricca di contraddizioni, quella che si prepara a vivere il Milan nel 1993-1994, diviso tra la rincorsa alla Champions e la campagna elettorale di Berlusconi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9eb79a98218db8006581b362",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-15T22:15:00Z",
+      "endUtc": "2026-12-16T00:00:00Z",
+      "title": "Juventus - Monza",
+      "subtitle": "",
+      "description": "S2026 E150\nBianconeri reduci dal 4-0 all'Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "99309d0ee7f58c5be6f49fc2",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-15T22:30:00Z",
+      "endUtc": "2026-12-15T23:00:00Z",
+      "title": "Ep.6",
+      "subtitle": "",
+      "description": "S2026 E6\nIl meglio della massima competizione continentale per club, attraverso le immagini piu' interessanti, i goal e le interviste ai protagonisti. Vediamo tutte le storie piu' importanti, con un montaggio spettacolare.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b18cae69bff629306fafb519",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-15T23:00:00Z",
+      "endUtc": "2026-12-16T01:00:00Z",
+      "title": "Roma - Sporting Lisbona",
+      "subtitle": "",
+      "description": "S2026 E102\n... Champions League. - Giallorossi al 25esimo posto con 5 punti dopo il 2-2 con il PSG. Sporting nono a quota 10 con un solo ko. Non ha mai vinto nei 2 precedenti, un pari e un ko. TC: Caressa-Bergomi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e85703f0c625b50dfc3e8767",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2026-12-15T23:00:00Z",
+      "endUtc": "2026-12-15T23:30:00Z",
+      "title": "Como - Bologna",
+      "subtitle": "",
+      "description": "S2026 E43\nLariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall'1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "88cefe610c5ae5acd14edada",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-15T23:00:00Z",
+      "endUtc": "2026-12-16T00:00:00Z",
+      "title": "Parte 2",
+      "subtitle": "",
+      "description": "S1 E3\n... una squadra. - Dalla discesa in campo di Silvio Berlusconi al successo del Milan in Champions League, il racconto di una stagione memorabile attraverso le voci dei protagonisti e un ospite speciale.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8d754b8f21930bef617597bd",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-15T23:00:00Z",
+      "endUtc": "2026-12-16T05:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     }

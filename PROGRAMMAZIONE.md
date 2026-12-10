@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-09T16:51:51.420727Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-10T06:54:42.350272Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,136 +21,20 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 09/12 01:00 | 09/12 03:00 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 09/12 01:00 | 09/12 01:55 | IT - Sky Sport Max | Ep.6 UEFA Europa e Conference League Magazine | unknown |  |
-| 09/12 01:15 | 09/12 03:15 | IT - Sky Sport Calcio | Napoli - Club Bruges | unknown |  |
-| 09/12 01:30 | 09/12 02:30 | IT - Sky Sport Legend | La maledizione | unknown |  |
-| 09/12 01:55 | 09/12 03:55 | IT - Sky Sport Max | Juventus - Udinese Serie A | unknown | serie-a |
-| 09/12 02:00 | 09/12 06:00 | IT - Sky Sport 251 | Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST | live | champions-league |
-| 09/12 02:00 | 09/12 06:00 | IT - Sky Sport 252 | Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 02:00 | 09/12 06:00 | IT - Sky Sport 253 | Next Game: Betis - Como on 2026-12-09 at 12:00PM EST | unknown |  |
-| 09/12 02:00 | 09/12 06:00 | IT - Sky Sport 254 | Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST | unknown |  |
-| 09/12 02:00 | 09/12 06:00 | IT - Sky Sport 255 | Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 02:00 | 09/12 06:00 | IT - Sky Sport 256 | Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 02:00 | 09/12 06:00 | IT - Sky Sport 257 | Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 02:00 | 09/12 06:00 | IT - Sky Sport 258 | Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 02:15 | 09/12 02:45 | IT - Sky Sport NBA | Ep.11 Basket Room Serie A | unknown | serie-a |
-| 09/12 03:00 | 09/12 03:25 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 09/12 03:15 | 09/12 04:15 | IT - Sky Sport Calcio | Premier League Review | unknown |  |
-| 09/12 03:25 | 09/12 03:45 | IT - Sky Sport 4K | Programmazione non disponibile | unknown |  |
-| 09/12 03:45 | 09/12 05:30 | IT - Sky Sport 4K | Fiorentina - Cagliari | unknown |  |
-| 09/12 04:00 | 09/12 04:15 | IT - Sky Sport F1 | F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026 | unknown | serie-a |
-| 09/12 04:05 | 09/12 06:00 | IT - Sky Sport Arena | Acqua S.Bernardo Cantù - Openjobmetis Varese | unknown | serie-a |
-| 09/12 04:15 | 09/12 06:00 | IT - Sky Sport Calcio | FC Barcellona - Manchester City | unknown | champions-league |
-| 09/12 04:45 | 09/12 05:10 | IT - Sky Sport Legend | Tutti I Gol Di Shevchenko In Champions League | unknown | champions-league |
-| 09/12 05:30 | 09/12 06:00 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 09/12 06:00 | 09/12 10:00 | IT - Sky Sport 251 | Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST | live | champions-league |
-| 09/12 06:00 | 09/12 10:00 | IT - Sky Sport 252 | Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 06:00 | 09/12 10:00 | IT - Sky Sport 253 | Next Game: Betis - Como on 2026-12-09 at 12:00PM EST | unknown |  |
-| 09/12 06:00 | 09/12 10:00 | IT - Sky Sport 254 | Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST | unknown |  |
-| 09/12 06:00 | 09/12 10:00 | IT - Sky Sport 255 | Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 06:00 | 09/12 10:00 | IT - Sky Sport 256 | Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 06:00 | 09/12 10:00 | IT - Sky Sport 257 | Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 06:00 | 09/12 10:00 | IT - Sky Sport 258 | Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 06:00 | 09/12 06:35 | IT - Sky Sport Arena | Il Toro Di Mondonico | unknown |  |
-| 09/12 06:00 | 09/12 08:00 | IT - Sky Sport Calcio | Roma - Sporting Lisbona | unknown | champions-league |
-| 09/12 06:00 | 09/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 09/12 06:35 | 09/12 07:30 | IT - Sky Sport Arena | Ep.6 | unknown |  |
-| 09/12 08:00 | 09/12 10:00 | IT - Sky Sport Arena | Umana Reyer Venezia - Bertram Derthona Tortona | unknown | serie-a |
-| 09/12 08:00 | 09/12 08:30 | IT - Sky Sport Calcio | Napoli - Club Bruges | unknown |  |
-| 09/12 08:00 | 09/12 09:00 | IT - Sky Sport Tennis |  | unknown |  |
-| 09/12 08:00 | 09/12 09:47 | IT - ZONA DAZN | Genoa - Torino | unknown | serie-a |
-| 09/12 08:30 | 09/12 10:15 | IT - Sky Sport Calcio | FC Barcellona - Manchester City | unknown | champions-league |
-| 09/12 09:25 | 09/12 10:00 | IT - Sky Sport NBA | Ep.11 Basket Room Serie A | unknown | serie-a |
-| 09/12 09:35 | 09/12 11:30 | IT - Sky Sport Max | Roma - Sporting Lisbona UEFA Champions League | unknown | champions-league |
-| 09/12 09:45 | 09/12 12:30 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 09/12 09:45 | 09/12 12:30 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 09/12 09:47 | 09/12 11:34 | IT - ZONA DAZN | Lazio - Atalanta | unknown | serie-a |
-| 09/12 10:00 | 09/12 14:00 | IT - Sky Sport 251 | Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST | live | champions-league |
-| 09/12 10:00 | 09/12 14:00 | IT - Sky Sport 252 | Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 10:00 | 09/12 14:00 | IT - Sky Sport 253 | Next Game: Betis - Como on 2026-12-09 at 12:00PM EST | unknown |  |
-| 09/12 10:00 | 09/12 14:00 | IT - Sky Sport 254 | Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST | unknown |  |
-| 09/12 10:00 | 09/12 14:00 | IT - Sky Sport 255 | Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 10:00 | 09/12 14:00 | IT - Sky Sport 256 | Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 10:00 | 09/12 14:00 | IT - Sky Sport 257 | Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 10:00 | 09/12 14:00 | IT - Sky Sport 258 | Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 10:00 | 09/12 10:15 | IT - Sky Sport F1 | F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026 | unknown | serie-a |
-| 09/12 10:45 | 09/12 11:15 | IT - Sky Sport Calcio | Napoli - Club Bruges | unknown |  |
-| 09/12 11:00 | 09/12 12:45 | IT - Sky Sport 4K | Juventus - Udinese | unknown |  |
-| 09/12 11:15 | 09/12 11:45 | IT - Sky Sport Calcio | Il Toro Di Mondonico | unknown |  |
-| 09/12 11:34 | 09/12 12:30 | IT - ZONA DAZN | Winning José Mourinho | unknown |  |
-| 09/12 11:45 | 09/12 12:00 | IT - Sky Sport Calcio | Fiorentina - Cagliari | unknown |  |
-| 09/12 12:00 | 09/12 14:00 | IT - Sky Sport Calcio | Roma - Sporting Lisbona | unknown | champions-league |
-| 09/12 12:00 | 09/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 09/12 12:30 | 09/12 14:20 | IT - RAI Sport | Serie C | unknown |  |
-| 09/12 12:30 | 09/12 14:20 | IT - Rai Sport 1 | Serie C | unknown |  |
-| 09/12 12:30 | 09/12 12:44 | IT - ZONA DAZN | Bordocam Inter - Como  2026/27 | unknown | champions-league |
-| 09/12 12:44 | 09/12 14:30 | IT - ZONA DAZN | Bologna - Roma | unknown | serie-a |
-| 09/12 12:45 | 09/12 14:45 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 09/12 13:00 | 09/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 09/12 13:25 | 09/12 13:45 | IT - Sky Sport Legend | Milito | unknown |  |
-| 09/12 13:30 | 09/12 14:00 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 09/12 14:00 | 09/12 18:00 | IT - Sky Sport 251 | Next Game: Diretta Gol Ucl 09/12/2026 on 2026-12-09 at 12:00PM EST | live | champions-league |
-| 09/12 14:00 | 09/12 18:00 | IT - Sky Sport 252 | Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 14:00 | 09/12 18:00 | IT - Sky Sport 253 | Next Game: Betis - Como on 2026-12-09 at 12:00PM EST | unknown |  |
-| 09/12 14:00 | 09/12 18:00 | IT - Sky Sport 254 | Next Game: Slovan Bratislava - Shakhtar Donetsk on 2026-12-09 at 12:00PM EST | unknown |  |
-| 09/12 14:00 | 09/12 18:00 | IT - Sky Sport 255 | Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 14:00 | 09/12 18:00 | IT - Sky Sport 256 | Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 14:00 | 09/12 18:00 | IT - Sky Sport 257 | Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 14:00 | 09/12 18:00 | IT - Sky Sport 258 | Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 14:00 | 09/12 14:15 | IT - Sky Sport Calcio | Juventus - Udinese | unknown |  |
-| 09/12 14:15 | 09/12 16:15 | IT - Sky Sport Calcio | Napoli - Club Bruges | unknown |  |
-| 09/12 14:45 | 09/12 16:30 | IT - Sky Sport 4K | Napoli - Lecce | unknown |  |
-| 09/12 14:58 | 09/12 16:44 | IT - ZONA DAZN | Monza - Como | unknown | serie-a |
-| 09/12 16:00 | 09/12 16:15 | IT - Sky Sport F1 | F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026 | unknown | serie-a |
-| 09/12 16:15 | 09/12 18:10 | IT - Sky Sport Calcio | Aston Villa - Paris Saint-Germain | unknown | champions-league |
-| 09/12 16:25 | 09/12 18:20 | IT - Sky Sport Max | Roma - Sporting Lisbona UEFA Champions League | unknown | champions-league |
-| 09/12 16:30 | 09/12 17:00 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 09/12 16:40 | 09/12 17:10 | IT - Sky Sport Legend | Vialli | unknown |  |
-| 09/12 17:10 | 09/12 18:10 | IT - Sky Sport Legend | Enzo Ferrari | unknown |  |
-| 09/12 17:25 | 09/12 17:55 | IT - Sky Sport NBA | Ep.11 Basket Room Serie A | unknown | serie-a |
-| 09/12 17:59 | 09/12 20:15 | IT - ZONA DAZN | Frosinone - Inter | unknown | serie-a |
-| 09/12 18:00 | 09/12 18:35 | IT - Sky Sport24 | 09/12/2026 Sky Calcio Show | unknown |  |
-| 09/12 18:00 | 09/12 20:55 | IT - Sky Sport 251 | Diretta Gol Ucl 09/12/2026 | live | champions-league |
-| 09/12 18:00 | 09/12 20:00 | IT - Sky Sport 252 | Next Game: Arsenal - Real Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 18:00 | 09/12 22:00 | IT - Sky Sport 253 | Betis - Como | live | champions-league |
-| 09/12 18:00 | 09/12 20:55 | IT - Sky Sport 254 | Slovan Bratislava - Shakhtar Donetsk | live | champions-league |
-| 09/12 18:00 | 09/12 20:00 | IT - Sky Sport 255 | Next Game: PSV - Atletico Madrid on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 18:00 | 09/12 20:00 | IT - Sky Sport 256 | Next Game: Stoccarda - Lille on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 18:00 | 09/12 20:00 | IT - Sky Sport 257 | Next Game: LASK - Fenerbahce on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 18:00 | 09/12 20:00 | IT - Sky Sport 258 | Next Game: Lens - Bodø/Glimt on 2026-12-09 at 02:00PM EST | unknown |  |
-| 09/12 18:00 | 09/12 20:00 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 09/12 18:00 | 10/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 09/12 18:10 | 09/12 18:40 | IT - Sky Sport Calcio | Centrocampo Il Cuore Del Gioco | unknown |  |
-| 09/12 18:10 | 09/12 19:50 | IT - Sky Sport Legend | Quarti di finale di ritorno: Barcellona - Arsenal 06/04/10 | unknown | champions-league |
-| 09/12 18:40 | 09/12 20:35 | IT - Sky Sport Calcio | Slovan Bratislava - Shakhtar Donetsk | live | champions-league |
 | 09/12 20:00 | 10/12 01:30 | IT - Sky Sport | Lens - Bodø/Glimt | live | champions-league |
-| 09/12 20:00 | 09/12 20:55 | IT - Sky Sport24 | 09/12/2026 Sky Calcio Show | unknown |  |
 | 09/12 20:00 | 10/12 01:30 | IT - Sky Sport 252 | Arsenal - Real Madrid | live | champions-league |
 | 09/12 20:00 | 10/12 01:30 | IT - Sky Sport 255 | PSV - Atletico Madrid | live | champions-league |
 | 09/12 20:00 | 10/12 01:30 | IT - Sky Sport 256 | Stoccarda - Lille | live | champions-league |
 | 09/12 20:00 | 10/12 01:30 | IT - Sky Sport 257 | LASK - Fenerbahce | live | champions-league |
 | 09/12 20:00 | 10/12 01:30 | IT - Sky Sport 258 | Lens - Bodø/Glimt | live | champions-league |
-| 09/12 20:15 | 09/12 22:31 | IT - ZONA DAZN | Perugia - Dinamo Bucaresti | live | champions-league |
-| 09/12 20:20 | 09/12 20:55 | IT - TV8 | Tv8 Football Night | live | champions-league |
-| 09/12 20:25 | 09/12 22:40 | IT - Sky Sport Arena | Perugia - Bucuresti | live | champions-league |
-| 09/12 20:30 | 09/12 22:15 | IT - Sky Sport 4K | Napoli - Lecce | unknown |  |
-| 09/12 20:35 | 09/12 20:55 | IT - Sky Sport Calcio | Programmazione non disponibile | unknown |  |
-| 09/12 20:55 | 09/12 21:30 | IT - Sky Sport24 | 09/12/2026 Sky Calcio Show | unknown |  |
 | 09/12 20:55 | 10/12 01:30 | IT - Sky Sport 251 | Diretta Gol Ucl 09/12/2026 | live | champions-league |
 | 09/12 20:55 | 10/12 01:30 | IT - Sky Sport 254 | Liverpool - Porto | live | champions-league |
-| 09/12 20:55 | 09/12 23:00 | IT - Sky Sport Calcio | Arsenal - Real Madrid | live | champions-league |
-| 09/12 20:55 | 09/12 23:00 | IT - TV8 | Arsenal - Real Madrid | live | champions-league |
 | 09/12 22:00 | 10/12 02:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
 | 09/12 22:15 | 10/12 00:05 | IT - Sky Sport 4K | Juventus - Udinese | unknown |  |
-| 09/12 22:31 | 09/12 23:17 | IT - ZONA DAZN | Inter: Tutti i gol della stagione 25-26 | unknown |  |
-| 09/12 23:00 | 10/12 00:00 | IT - Sky Sport24 | 09/12/2026 Sky Calcio Show | unknown |  |
-| 09/12 23:00 | 09/12 23:30 | IT - Sky Sport Calcio | Il Toro Di Mondonico | unknown |  |
 | 09/12 23:00 | 10/12 00:30 | IT - TV8 | Tv8 Football Night | live | champions-league |
 | 09/12 23:17 | 10/12 00:30 | IT - ZONA DAZN | Bordocam Inter - Parma 2025/26 | unknown |  |
 | 09/12 23:30 | 10/12 01:30 | IT - Sky Sport Calcio | Betis - Como | unknown |  |
 | 09/12 23:45 | 10/12 01:30 | IT - Sky Sport Arena | Arsenal - Real Madrid | unknown |  |
-| 09/12 23:45 | 10/12 00:00 | IT - Sky Sport F1 | Lusail | unknown | serie-a |
 | 09/12 23:45 | 10/12 00:45 | IT - Sky Sport Tennis | L'uomo della Domenica: Roger Federer | unknown |  |
 | 09/12 23:55 | 10/12 00:25 | IT - Sky Sport Legend | Batistuta | unknown |  |
 | 10/12 00:00 | 10/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |

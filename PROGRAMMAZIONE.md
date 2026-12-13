@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-12T08:14:08.628892Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-13T00:13:44.357460Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,120 +21,15 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 12/12 01:20 | 12/12 03:05 | IT - Sky Sport 4K | Fiorentina - Cagliari | unknown |  |
-| 12/12 01:30 | 12/12 03:15 | IT - Sky Sport Calcio | Amburgo - Schalke 04 | unknown |  |
-| 12/12 02:00 | 12/12 06:00 | IT - Sky Sport 251 | Next Game: Cavese - Inter U23 on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 02:00 | 12/12 06:00 | IT - Sky Sport 252 | Next Game: Atalanta U23 - Pianese on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 02:00 | 12/12 06:00 | IT - Sky Sport 253 | Next Game: Lumezzane - Treviso on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 02:00 | 12/12 06:00 | IT - Sky Sport 254 | Next Game: Forlì - Perugia on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 02:00 | 12/12 06:00 | IT - Sky Sport 255 | Next Game: Picerno - Casertana on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 02:00 | 12/12 06:00 | IT - Sky Sport 256 | Next Game: Pineto - Torres on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 02:00 | 12/12 06:00 | IT - Sky Sport 257 | No Game Today | live |  |
-| 12/12 02:00 | 12/12 06:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 12/12 02:00 | 12/12 03:55 | IT - Sky Sport Max | Hapoel Beer Sheva - Juventus UEFA Europa League | unknown |  |
-| 12/12 02:40 | 12/12 04:35 | IT - Sky Sport Legend | Roma - Feyenoord | unknown |  |
-| 12/12 03:05 | 12/12 03:30 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |
-| 12/12 03:15 | 12/12 03:30 | IT - Sky Sport Calcio | Ep.31 | unknown |  |
-| 12/12 03:30 | 12/12 04:00 | IT - Sky Sport Calcio | Premier League Preview | unknown |  |
-| 12/12 04:00 | 12/12 06:00 | IT - Sky Sport Calcio | Betis - Como | unknown |  |
-| 12/12 04:35 | 12/12 05:30 | IT - Sky Sport Legend | Ep. 3 | unknown |  |
-| 12/12 05:30 | 12/12 06:00 | IT - Sky Sport Legend | Noir Marsigliese | unknown |  |
-| 12/12 06:00 | 12/12 10:00 | IT - Sky Sport 251 | Next Game: Cavese - Inter U23 on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 06:00 | 12/12 10:00 | IT - Sky Sport 252 | Next Game: Atalanta U23 - Pianese on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 06:00 | 12/12 10:00 | IT - Sky Sport 253 | Next Game: Lumezzane - Treviso on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 06:00 | 12/12 10:00 | IT - Sky Sport 254 | Next Game: Forlì - Perugia on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 06:00 | 12/12 10:00 | IT - Sky Sport 255 | Next Game: Picerno - Casertana on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 06:00 | 12/12 10:00 | IT - Sky Sport 256 | Next Game: Pineto - Torres on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 06:00 | 12/12 10:00 | IT - Sky Sport 257 | No Game Today | live |  |
-| 12/12 06:00 | 12/12 10:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 12/12 06:00 | 12/12 07:45 | IT - Sky Sport 4K | Fiorentina - Cagliari | unknown |  |
-| 12/12 06:00 | 12/12 07:45 | IT - Sky Sport Calcio | Amburgo - Schalke 04 | unknown |  |
-| 12/12 06:00 | 12/12 07:00 | IT - Sky Sport Legend | Lippi | unknown |  |
-| 12/12 06:00 | 12/12 06:30 | IT - Sky Sport NBA | Ep.11 Basket Room Serie A | unknown | serie-a |
-| 12/12 06:00 | 12/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 12/12 07:00 | 12/12 09:00 | IT - Sky Sport Max | Milan - Sunderland UEFA Europa League | unknown |  |
-| 12/12 07:45 | 12/12 09:45 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 12/12 07:45 | 12/12 08:15 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
-| 12/12 08:00 | 12/12 09:55 | IT - ZONA DAZN | Monza - Como | unknown | serie-a |
-| 12/12 08:15 | 12/12 08:45 | IT - Sky Sport Calcio | Ep.6 | unknown | champions-league |
-| 12/12 08:40 | 12/12 10:25 | IT - Sky Sport Legend | Bayern M. - Milan 11/04/07 | unknown | champions-league |
-| 12/12 08:45 | 12/12 10:35 | IT - Sky Sport Calcio | Hapoel Beer Sheva - Juventus | unknown |  |
-| 12/12 09:00 | 12/12 09:55 | IT - Sky Sport Max | Ep.12 Bundesliga Matchplan | unknown |  |
-| 12/12 09:45 | 12/12 11:30 | IT - Sky Sport 4K | Juventus - Udinese | unknown |  |
-| 12/12 09:55 | 12/12 11:40 | IT - ZONA DAZN | Frosinone - Inter | unknown | serie-a |
-| 12/12 10:00 | 12/12 14:00 | IT - Sky Sport 251 | Next Game: Cavese - Inter U23 on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 10:00 | 12/12 14:00 | IT - Sky Sport 252 | Next Game: Atalanta U23 - Pianese on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 10:00 | 12/12 14:00 | IT - Sky Sport 253 | Next Game: Lumezzane - Treviso on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 10:00 | 12/12 14:00 | IT - Sky Sport 254 | Next Game: Forlì - Perugia on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 10:00 | 12/12 14:00 | IT - Sky Sport 255 | Next Game: Picerno - Casertana on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 10:00 | 12/12 14:00 | IT - Sky Sport 256 | Next Game: Pineto - Torres on 2026-12-12 at 08:00AM EST | unknown |  |
-| 12/12 10:00 | 12/12 14:00 | IT - Sky Sport 257 | No Game Today | live |  |
-| 12/12 10:00 | 12/12 14:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 12/12 10:25 | 12/12 12:30 | IT - Sky Sport Legend | Milan - Liverpool 2007 | unknown | champions-league |
-| 12/12 10:35 | 12/12 10:55 | IT - Sky Sport Calcio | Ep.31 | unknown |  |
-| 12/12 10:55 | 12/12 12:50 | IT - Sky Sport Calcio | Borussia Dortmund - Inter | unknown | champions-league |
-| 12/12 11:55 | 12/12 13:55 | IT - Sky Sport Max | Arsenal - Real Madrid UEFA Champions League | unknown | champions-league |
-| 12/12 12:00 | 12/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 12/12 12:25 | 12/12 14:45 | IT - ZONA DAZN | Milan - Fiorentina | live | serie-a |
-| 12/12 12:50 | 12/12 13:20 | IT - Sky Sport Calcio | Ep.28 | unknown |  |
-| 12/12 13:50 | 12/12 14:20 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
-| 12/12 14:00 | 12/12 17:25 | IT - Sky Sport 251 | Cavese - Inter U23 | live |  |
-| 12/12 14:00 | 12/12 17:25 | IT - Sky Sport 252 | Atalanta U23 - Pianese | live |  |
-| 12/12 14:00 | 12/12 17:25 | IT - Sky Sport 253 | Lumezzane - Treviso | live |  |
-| 12/12 14:00 | 12/12 17:25 | IT - Sky Sport 254 | Forlì - Perugia | live |  |
-| 12/12 14:00 | 12/12 17:25 | IT - Sky Sport 255 | Picerno - Casertana | live |  |
-| 12/12 14:00 | 12/12 17:25 | IT - Sky Sport 256 | Pineto - Torres | live |  |
-| 12/12 14:00 | 12/12 18:00 | IT - Sky Sport 257 | No Game Today | live |  |
-| 12/12 14:00 | 12/12 18:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 12/12 14:00 | 12/12 15:55 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 12/12 14:20 | 12/12 16:15 | IT - Sky Sport Calcio | Cavese - Inter U23 | live |  |
-| 12/12 14:45 | 12/12 17:00 | IT - ZONA DAZN | Cagliari - Venezia | live | serie-a |
-| 12/12 14:50 | 12/12 17:00 | IT - RAI Sport | Serie A Women Athora | unknown | serie-a |
-| 12/12 14:50 | 12/12 17:00 | IT - Rai Sport 1 | Serie A Women Athora | unknown | serie-a |
-| 12/12 14:55 | 12/12 15:25 | IT - Sky Sport Arena | Il Toro Di Mondonico | unknown |  |
-| 12/12 15:25 | 12/12 17:25 | IT - Sky Sport Arena | Borussia Dortmund - FC Augsburg | live |  |
-| 12/12 15:55 | 12/12 17:50 | IT - Sky Sport 4K | Liverpool - Leeds United | live |  |
-| 12/12 16:35 | 12/12 16:50 | IT - Sky Sport Calcio | Betis - Como | unknown |  |
-| 12/12 16:50 | 12/12 17:20 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
-| 12/12 17:00 | 12/12 20:50 | IT - ZONA DAZN | Lecce - Sassuolo | live | serie-a |
-| 12/12 17:20 | 12/12 19:30 | IT - Sky Sport Calcio | Foggia - Altamura | live |  |
-| 12/12 17:25 | 12/12 20:00 | IT - Sky Sport 251 | Foggia - Altamura | live |  |
-| 12/12 17:25 | 12/12 21:00 | IT - Sky Sport 252 | Albinoleffe - Lecco | live |  |
-| 12/12 17:25 | 12/12 21:00 | IT - Sky Sport 253 | Ostiamare - Campobasso | live |  |
-| 12/12 17:25 | 12/12 21:00 | IT - Sky Sport 254 | Casarano - Cosenza | live |  |
-| 12/12 17:25 | 12/12 21:00 | IT - Sky Sport 255 | Ospitaletto F. - Giana Erminio | live |  |
-| 12/12 17:25 | 12/12 21:00 | IT - Sky Sport 256 | Renate - Pro Vercelli | live |  |
-| 12/12 17:25 | 12/12 17:55 | IT - Sky Sport Arena | Ep.6 | unknown |  |
-| 12/12 17:50 | 12/12 18:25 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 12/12 17:55 | 12/12 18:25 | IT - Sky Sport Arena | Ep.6 | unknown |  |
-| 12/12 18:00 | 12/12 22:00 | IT - Sky Sport 257 | No Game Today | live |  |
-| 12/12 18:00 | 12/12 22:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 12/12 18:00 | 13/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 12/12 18:25 | 12/12 20:20 | IT - Sky Sport 4K | Manchester City - Chelsea | live |  |
-| 12/12 18:25 | 12/12 20:25 | IT - Sky Sport Arena | Borussia M. - Eintracht Francoforte | live |  |
-| 12/12 18:30 | 12/12 19:00 | IT - Sky Sport Max | Ep.6 UEFA Europa e Conference League Remix | unknown |  |
 | 12/12 20:00 | 13/12 00:30 | IT - Sky Sport 251 | Como - Bologna | live | serie-a |
-| 12/12 20:00 | 12/12 20:40 | IT - Sky Sport Calcio | Sky Saturday Night | live | serie-a |
-| 12/12 20:20 | 12/12 20:40 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 12/12 20:25 | 12/12 20:40 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
-| 12/12 20:40 | 12/12 22:45 | IT - Sky Sport 4K | Como - Bologna | live |  |
-| 12/12 20:40 | 12/12 22:45 | IT - Sky Sport Calcio | Como - Bologna | live |  |
-| 12/12 20:50 | 12/12 21:05 | IT - Sky Sport Legend | Kakà: tutti i gol in Champions League | unknown | champions-league |
-| 12/12 20:50 | 12/12 23:15 | IT - ZONA DAZN | Real Betis - Racing Santander | live |  |
 | 12/12 21:00 | 13/12 01:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 12/12 21:00 | 13/12 01:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
 | 12/12 21:00 | 13/12 01:00 | IT - Sky Sport 254 | Signing Off | unknown |  |
 | 12/12 21:00 | 13/12 01:00 | IT - Sky Sport 255 | Signing Off | unknown |  |
 | 12/12 21:00 | 13/12 01:00 | IT - Sky Sport 256 | Signing Off | unknown |  |
-| 12/12 21:05 | 12/12 21:30 | IT - Sky Sport Legend | Totti | unknown |  |
-| 12/12 21:15 | 12/12 23:05 | IT - Sky Sport Arena | Manchester City - Chelsea | unknown |  |
 | 12/12 22:00 | 13/12 02:00 | IT - Sky Sport 257 | No Game Today | live |  |
 | 12/12 22:00 | 13/12 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 12/12 22:15 | 12/12 22:30 | IT - Sky Sport F1 | Spielberg | unknown | serie-a |
-| 12/12 22:30 | 12/12 23:20 | IT - Sky Sport Legend | Parte 1 | unknown |  |
 | 12/12 22:40 | 13/12 00:30 | IT - Sky Sport Max | Como - Bologna Serie A | unknown | serie-a |
-| 12/12 22:45 | 13/12 00:00 | IT - Sky Sport 4K | Sky Saturday Night | live | serie-a |
-| 12/12 22:45 | 13/12 00:00 | IT - Sky Sport Calcio | Sky Saturday Night | live | serie-a |
 | 12/12 23:20 | 13/12 00:05 | IT - Sky Sport Legend | Tokyo | unknown |  |
 | 13/12 00:00 | 13/12 01:45 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
 | 13/12 00:00 | 13/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |

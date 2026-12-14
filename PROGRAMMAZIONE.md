@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-13T13:33:40.706259Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-14T05:06:58.378323Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,129 +21,16 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 13/12 01:00 | 13/12 01:30 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
-| 13/12 01:30 | 13/12 03:30 | IT - Sky Sport Calcio | Como - Bologna | unknown |  |
-| 13/12 01:45 | 13/12 03:45 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 13/12 02:00 | 13/12 06:00 | IT - Sky Sport 251 | Next Game: Novara - Union Brescia on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 02:00 | 13/12 06:00 | IT - Sky Sport 252 | Next Game: Potenza - Giugliano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 02:00 | 13/12 06:00 | IT - Sky Sport 253 | Next Game: Cittadella - Alcione Milano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 02:00 | 13/12 06:00 | IT - Sky Sport 254 | Next Game: Gubbio - Sambenedettese on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 02:00 | 13/12 06:00 | IT - Sky Sport 255 | Next Game: Pergolettese - Desenzano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 02:00 | 13/12 06:00 | IT - Sky Sport 256 | Next Game: Arzignano V. - Dolomiti B. on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 02:00 | 13/12 06:00 | IT - Sky Sport 257 | Next Game: Juventus Next Gen - F. Caratese(diretta) on 2026-12-13 at 06:00AM EST | live |  |
-| 13/12 02:00 | 13/12 06:00 | IT - Sky Sport 258 | Next Game: Carpi - Trento on 2026-12-13 at 06:00AM EST | unknown |  |
-| 13/12 02:00 | 13/12 03:50 | IT - Sky Sport Max | Napoli - Club Bruges UEFA Champions League | unknown | champions-league |
-| 13/12 02:25 | 13/12 02:40 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
-| 13/12 03:20 | 13/12 04:15 | IT - Sky Sport Legend | Gattuso | unknown |  |
-| 13/12 03:30 | 13/12 04:00 | IT - Sky Sport Calcio | Ep.28 | unknown |  |
-| 13/12 03:40 | 13/12 06:00 | IT - RAI Sport | Pallavolo: Serie A Femminile | unknown | serie-a |
-| 13/12 03:40 | 13/12 06:00 | IT - Rai Sport 1 | Pallavolo: Serie A Femminile | unknown | serie-a |
-| 13/12 03:45 | 13/12 04:00 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 13/12 04:00 | 13/12 06:00 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 13/12 04:00 | 13/12 04:10 | IT - Sky Sport Calcio | Milan - Sunderland | unknown |  |
-| 13/12 04:10 | 13/12 06:00 | IT - Sky Sport Calcio | Borussia M. - Eintracht Francoforte | unknown |  |
-| 13/12 04:10 | 13/12 04:25 | IT - Sky Sport F1 | Spielberg | unknown | serie-a |
-| 13/12 06:00 | 13/12 10:00 | IT - Sky Sport 251 | Next Game: Novara - Union Brescia on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 06:00 | 13/12 10:00 | IT - Sky Sport 252 | Next Game: Potenza - Giugliano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 06:00 | 13/12 10:00 | IT - Sky Sport 253 | Next Game: Cittadella - Alcione Milano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 06:00 | 13/12 10:00 | IT - Sky Sport 254 | Next Game: Gubbio - Sambenedettese on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 06:00 | 13/12 10:00 | IT - Sky Sport 255 | Next Game: Pergolettese - Desenzano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 06:00 | 13/12 10:00 | IT - Sky Sport 256 | Next Game: Arzignano V. - Dolomiti B. on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 06:00 | 13/12 10:00 | IT - Sky Sport 257 | Next Game: Juventus Next Gen - F. Caratese(diretta) on 2026-12-13 at 06:00AM EST | live |  |
-| 13/12 06:00 | 13/12 10:00 | IT - Sky Sport 258 | Next Game: Carpi - Trento on 2026-12-13 at 06:00AM EST | unknown |  |
-| 13/12 06:00 | 13/12 07:45 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
-| 13/12 06:00 | 13/12 08:00 | IT - Sky Sport Calcio | Como - Bologna | unknown |  |
-| 13/12 06:00 | 13/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 13/12 06:35 | 13/12 08:20 | IT - Sky Sport Max | Borussia M. - Eintracht Francoforte Bundesliga | unknown |  |
-| 13/12 08:00 | 13/12 09:45 | IT - Sky Sport Calcio | Liverpool - Leeds United | unknown |  |
-| 13/12 08:00 | 13/12 09:40 | IT - ZONA DAZN | Bologna - Roma | unknown | serie-a |
-| 13/12 08:30 | 13/12 08:45 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
-| 13/12 08:35 | 13/12 10:25 | IT - Sky Sport Max | Riga Fc - Atalanta UEFA Conference League | unknown |  |
-| 13/12 09:40 | 13/12 11:30 | IT - ZONA DAZN | Lazio - Atalanta | unknown | serie-a |
-| 13/12 09:45 | 13/12 10:10 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 13/12 09:45 | 13/12 11:30 | IT - Sky Sport Calcio | Como - Bologna | unknown |  |
-| 13/12 10:00 | 13/12 14:00 | IT - Sky Sport 251 | Next Game: Novara - Union Brescia on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 10:00 | 13/12 14:00 | IT - Sky Sport 252 | Next Game: Potenza - Giugliano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 10:00 | 13/12 14:00 | IT - Sky Sport 253 | Next Game: Cittadella - Alcione Milano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 10:00 | 13/12 14:00 | IT - Sky Sport 254 | Next Game: Gubbio - Sambenedettese on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 10:00 | 13/12 14:00 | IT - Sky Sport 255 | Next Game: Pergolettese - Desenzano on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 10:00 | 13/12 14:00 | IT - Sky Sport 256 | Next Game: Arzignano V. - Dolomiti B. on 2026-12-13 at 08:00AM EST | unknown |  |
-| 13/12 10:00 | 13/12 12:00 | IT - Sky Sport 257 | Next Game: Juventus Next Gen - F. Caratese(diretta) on 2026-12-13 at 06:00AM EST | live |  |
-| 13/12 10:00 | 13/12 12:00 | IT - Sky Sport 258 | Next Game: Carpi - Trento on 2026-12-13 at 06:00AM EST | unknown |  |
-| 13/12 10:15 | 13/12 10:30 | IT - Sky Sport F1 | Spielberg | unknown | serie-a |
-| 13/12 10:55 | 13/12 13:40 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
-| 13/12 11:10 | 13/12 12:55 | IT - Sky Sport Max | Liverpool - Leeds United Premier League | unknown |  |
-| 13/12 11:15 | 13/12 13:00 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
-| 13/12 11:30 | 13/12 11:50 | IT - Sky Sport Calcio | Ep.31 | unknown |  |
-| 13/12 11:30 | 13/12 14:30 | IT - ZONA DAZN | Lazio - Roma | live | serie-a |
-| 13/12 11:50 | 13/12 12:20 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
-| 13/12 12:00 | 13/12 16:00 | IT - Sky Sport | Carpi - Trento | live |  |
-| 13/12 12:00 | 13/12 14:55 | IT - Sky Sport 257 | Juventus Next Gen - F. Caratese(diretta) | live |  |
-| 13/12 12:00 | 13/12 16:00 | IT - Sky Sport 258 | Carpi - Trento | live |  |
-| 13/12 12:00 | 13/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 13/12 12:20 | 13/12 14:25 | IT - Sky Sport Arena | Carpi - Trento | live |  |
-| 13/12 12:20 | 13/12 14:20 | IT - Sky Sport Calcio | Juventus Next Gen - F. Caratese | live |  |
-| 13/12 13:00 | 13/12 14:55 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 13/12 14:00 | 13/12 17:00 | IT - Sky Sport 251 | Novara - Union Brescia | live |  |
-| 13/12 14:00 | 13/12 17:25 | IT - Sky Sport 252 | Potenza - Giugliano | live |  |
-| 13/12 14:00 | 13/12 17:25 | IT - Sky Sport 253 | Cittadella - Alcione Milano | live |  |
-| 13/12 14:00 | 13/12 17:25 | IT - Sky Sport 254 | Gubbio - Sambenedettese | live |  |
-| 13/12 14:00 | 13/12 17:25 | IT - Sky Sport 255 | Pergolettese - Desenzano | live |  |
-| 13/12 14:00 | 13/12 17:25 | IT - Sky Sport 256 | Arzignano V. - Dolomiti B. | live |  |
-| 13/12 14:20 | 13/12 16:30 | IT - RAI Sport | Rugby: Serie A Elite maschile | unknown | serie-a |
-| 13/12 14:20 | 13/12 16:30 | IT - Rai Sport 1 | Rugby: Serie A Elite maschile | unknown | serie-a |
-| 13/12 14:20 | 13/12 16:30 | IT - Sky Sport Calcio | Novara - Union Brescia | live |  |
-| 13/12 14:25 | 13/12 14:55 | IT - Sky Sport Arena | Ep.6 | unknown |  |
-| 13/12 14:25 | 13/12 14:40 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
-| 13/12 14:30 | 13/12 16:55 | IT - ZONA DAZN | Inter - Torino | live | serie-a |
-| 13/12 14:55 | 13/12 17:25 | IT - Sky Sport 257 | Sundeerland - Nottingham F. | live |  |
-| 13/12 14:55 | 13/12 17:00 | IT - Sky Sport 4K | Arsenal - Bournemouth | live |  |
-| 13/12 14:55 | 13/12 16:50 | IT - Sky Sport Arena | Brighton - Everton | live |  |
-| 13/12 15:00 | 13/12 15:30 | IT - Sky Sport24 | La Casa Dello Sport... (Diretta) Prepartita Serie A | live | serie-a |
-| 13/12 16:15 | 13/12 16:30 | IT - Sky Sport F1 | Spielberg | unknown | serie-a |
-| 13/12 17:00 | 13/12 21:15 | IT - Sky Sport 251 | Parma - Fiorentina | live | serie-a |
-| 13/12 17:00 | 13/12 17:55 | IT - Sky Sport 4K | Sky Sunday Football Prepartita | live | serie-a |
-| 13/12 17:00 | 13/12 17:55 | IT - Sky Sport Calcio | Sky Sunday Football Prepartita | live | serie-a |
-| 13/12 17:10 | 13/12 17:25 | IT - Sky Sport Arena | Ep.31 | unknown |  |
-| 13/12 17:25 | 13/12 21:00 | IT - Sky Sport 252 | Bari - Monopoli | live |  |
-| 13/12 17:25 | 13/12 21:00 | IT - Sky Sport 253 | Savoia - Catania | live |  |
-| 13/12 17:25 | 13/12 21:00 | IT - Sky Sport 254 | Spezia - Guidonia Montecelio | live |  |
-| 13/12 17:25 | 13/12 21:00 | IT - Sky Sport 255 | Ravenna - Grosseto | live |  |
-| 13/12 17:25 | 13/12 21:00 | IT - Sky Sport 256 | Reggiana - Pescara | live |  |
-| 13/12 17:25 | 13/12 21:00 | IT - Sky Sport 257 | Vis Pesaro - Vado | live |  |
-| 13/12 17:25 | 13/12 19:25 | IT - Sky Sport Arena | TSG 1899 Hoffenheim - FC Bayern Monaco | live |  |
-| 13/12 17:50 | 13/12 20:30 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 13/12 17:50 | 13/12 20:30 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 13/12 17:55 | 13/12 19:55 | IT - Sky Sport 4K | Parma - Fiorentina | live |  |
-| 13/12 17:55 | 13/12 20:00 | IT - Sky Sport Calcio | Parma - Fiorentina | live |  |
-| 13/12 18:00 | 14/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 13/12 18:40 | 13/12 19:10 | IT - Sky Sport Legend | Lo sbarco del fenomeno: Ronnie e l'Inter | unknown |  |
-| 13/12 19:10 | 13/12 20:55 | IT - Sky Sport Legend | Inter - Lazio 1998 | unknown |  |
-| 13/12 19:15 | 13/12 19:30 | IT - ZONA DAZN | Bordocam Inter - Monza 2026/27 | unknown |  |
-| 13/12 19:25 | 13/12 21:30 | IT - Sky Sport Arena | Werder Brema - Bayer Leverkusen | live |  |
 | 13/12 19:30 | 14/12 00:30 | IT - ZONA DAZN | Napoli - Milan | live | serie-a |
-| 13/12 19:45 | 13/12 20:00 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
-| 13/12 19:55 | 13/12 22:00 | IT - Sky Sport 4K | Crystal Palace - Manchester United | live |  |
-| 13/12 20:00 | 13/12 20:45 | IT - Sky Sport24 | Anteprima Sky Calcio Club Anteprima Sky Calcio Club | unknown |  |
-| 13/12 20:00 | 13/12 20:45 | IT - Sky Sport Calcio | Ep.99 | live |  |
-| 13/12 20:55 | 13/12 21:55 | IT - Sky Sport Legend | Gattuso | unknown |  |
 | 13/12 21:00 | 14/12 01:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 13/12 21:00 | 14/12 01:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
 | 13/12 21:00 | 14/12 01:00 | IT - Sky Sport 254 | Signing Off | unknown |  |
 | 13/12 21:00 | 14/12 01:00 | IT - Sky Sport 255 | Signing Off | unknown |  |
 | 13/12 21:00 | 14/12 01:00 | IT - Sky Sport 256 | Signing Off | unknown |  |
 | 13/12 21:15 | 14/12 01:15 | IT - Sky Sport 251 | Signing Off | unknown |  |
-| 13/12 21:30 | 13/12 22:00 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
-| 13/12 21:55 | 13/12 22:55 | IT - Sky Sport Legend | Sintesi Juventus - Ajax 1996/1997 | unknown |  |
-| 13/12 22:00 | 13/12 22:30 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 13/12 22:00 | 13/12 22:30 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
 | 13/12 22:25 | 14/12 00:10 | IT - Sky Sport Arena | Arsenal - Bournemouth | unknown |  |
 | 13/12 22:30 | 14/12 00:15 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
-| 13/12 22:30 | 13/12 22:45 | IT - Sky Sport Calcio | Ep.31 | unknown |  |
 | 13/12 22:40 | 14/12 00:25 | IT - Sky Sport Max | Parma - Fiorentina Serie A | unknown | serie-a |
-| 13/12 22:45 | 14/12 00:00 | IT - Sky Sport24 | Sky Calcio Club | unknown |  |
-| 13/12 22:45 | 14/12 00:00 | IT - Sky Sport Calcio | Sky Calcio Club | live | serie-a |
-| 13/12 22:55 | 13/12 23:55 | IT - Sky Sport Legend | Parte 1 | unknown |  |
 | 13/12 23:15 | 14/12 01:20 | IT - Sky Sport NBA | Olimpia Milano - Reggio Emilia Serie Basket Serie A | unknown | serie-a |
 | 13/12 23:55 | 14/12 00:55 | IT - Sky Sport Legend | Parte 2 | unknown | champions-league |
 | 14/12 00:00 | 14/12 00:30 | IT - Sky Sport24 | Sky Calcio Club Senza Giacca (Diretta) | live |  |

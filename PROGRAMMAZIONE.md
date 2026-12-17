@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-16T18:57:51.766160Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-17T00:57:16.824274Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,106 +21,6 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 16/12 00:30 | 16/12 01:00 | IT - Sky Sport NBA | Ep.12 Basket Room Serie A | unknown | serie-a |
-| 16/12 01:20 | 16/12 02:15 | IT - Sky Sport Calcio | Premier League Review | unknown |  |
-| 16/12 01:55 | 16/12 02:40 | IT - Sky Sport Legend | Parte 1 | unknown |  |
-| 16/12 02:00 | 16/12 06:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 16/12 02:00 | 16/12 06:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 16/12 02:00 | 16/12 06:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 16/12 02:00 | 16/12 06:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 16/12 02:00 | 16/12 06:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 16/12 02:00 | 16/12 06:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 16/12 02:00 | 16/12 06:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 16/12 02:00 | 16/12 03:45 | IT - Sky Sport 4K | Juventus - Monza | unknown |  |
-| 16/12 02:00 | 16/12 04:00 | IT - Sky Sport Max | Como - Bologna Serie A | unknown | serie-a |
-| 16/12 02:15 | 16/12 04:10 | IT - Sky Sport Calcio | Borussia Dortmund - Inter | unknown | champions-league |
-| 16/12 02:30 | 16/12 02:45 | IT - Sky Sport F1 | F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026 | unknown | serie-a |
-| 16/12 02:40 | 16/12 03:25 | IT - Sky Sport Legend | Tokyo | unknown |  |
-| 16/12 03:30 | 16/12 03:45 | IT - Sky Sport Legend | Tutti i gol di Del Piero in Champions | unknown | champions-league |
-| 16/12 03:45 | 16/12 05:30 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
-| 16/12 03:50 | 16/12 06:00 | IT - Sky Sport Arena | Olimpia Milano - Reggio Emilia | unknown | serie-a |
-| 16/12 04:10 | 16/12 06:00 | IT - Sky Sport Calcio | Roma - Sporting Lisbona | unknown | champions-league |
-| 16/12 05:30 | 16/12 06:00 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |
-| 16/12 06:00 | 16/12 06:45 | IT - RAI Sport | Serie A Women Athora | unknown | serie-a |
-| 16/12 06:00 | 16/12 06:45 | IT - Rai Sport 1 | Serie A Women Athora | unknown | serie-a |
-| 16/12 06:00 | 16/12 10:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 16/12 06:00 | 16/12 10:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 16/12 06:00 | 16/12 10:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 16/12 06:00 | 16/12 10:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 16/12 06:00 | 16/12 10:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 16/12 06:00 | 16/12 10:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 16/12 06:00 | 16/12 10:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 16/12 06:00 | 16/12 07:45 | IT - Sky Sport Calcio | TSG 1899 Hoffenheim - FC Bayern Monaco | unknown |  |
-| 16/12 06:00 | 16/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 16/12 07:00 | 16/12 07:30 | IT - Sky Sport Legend | Batistuta | unknown |  |
-| 16/12 07:30 | 16/12 08:00 | IT - Sky Sport Legend | Vialli | unknown |  |
-| 16/12 07:45 | 16/12 08:15 | IT - Sky Sport Calcio | Como - Bologna | unknown |  |
-| 16/12 07:50 | 16/12 09:55 | IT - Sky Sport Arena | Olimpia Milano - Reggio Emilia | unknown | serie-a |
-| 16/12 08:00 | 16/12 09:00 | IT - Sky Sport Legend | Enzo Ferrari | unknown |  |
-| 16/12 08:00 | 16/12 08:30 | IT - Sky Sport NBA | Ep.12 Basket Room Serie A | unknown | serie-a |
-| 16/12 08:00 | 16/12 09:55 | IT - ZONA DAZN | Udinese - Frosinone | unknown | serie-a |
-| 16/12 08:15 | 16/12 08:45 | IT - Sky Sport Calcio | Ep.15 | unknown | champions-league |
-| 16/12 08:30 | 16/12 08:45 | IT - Sky Sport F1 | F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026 | unknown | serie-a |
-| 16/12 08:45 | 16/12 10:35 | IT - Sky Sport Calcio | Juventus - Monza | unknown |  |
-| 16/12 09:20 | 16/12 11:15 | IT - Sky Sport Max | Hull City - Tottenham Premier League | unknown |  |
-| 16/12 10:00 | 16/12 14:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 16/12 10:00 | 16/12 14:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 16/12 10:00 | 16/12 14:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 16/12 10:00 | 16/12 14:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 16/12 10:00 | 16/12 14:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 16/12 10:00 | 16/12 14:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 16/12 10:00 | 16/12 14:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 16/12 10:05 | 16/12 11:50 | IT - Sky Sport 4K | Juventus - Monza | unknown |  |
-| 16/12 10:30 | 16/12 12:25 | IT - ZONA DAZN | Cagliari - Venezia | unknown | serie-a |
-| 16/12 10:35 | 16/12 12:25 | IT - Sky Sport Calcio | Liverpool - Leeds United | unknown |  |
-| 16/12 11:00 | 16/12 11:30 | IT - Sky Sport NBA | Ep.12 Basket Room Serie A | unknown | serie-a |
-| 16/12 11:05 | 16/12 12:55 | IT - RAI Sport | Calcio: Mondiali Under 17 | unknown |  |
-| 16/12 11:05 | 16/12 12:55 | IT - Rai Sport 1 | Calcio: Mondiali Under 17 | unknown |  |
-| 16/12 11:50 | 16/12 13:35 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
-| 16/12 12:00 | 16/12 12:55 | IT - Sky Sport Arena | Ep.7 | unknown |  |
-| 16/12 12:00 | 16/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 16/12 12:25 | 16/12 14:10 | IT - Sky Sport Calcio | Como - Bologna | unknown |  |
-| 16/12 13:00 | 16/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 16/12 13:25 | 16/12 14:30 | IT - Sky Sport Legend | Lippi | unknown |  |
-| 16/12 13:30 | 16/12 14:00 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 16/12 13:35 | 16/12 15:25 | IT - Sky Sport 4K | Parma - Fiorentina | unknown |  |
-| 16/12 14:00 | 16/12 18:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 16/12 14:00 | 16/12 18:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 16/12 14:00 | 16/12 18:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 16/12 14:00 | 16/12 18:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 16/12 14:00 | 16/12 18:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 16/12 14:00 | 16/12 18:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 16/12 14:00 | 16/12 18:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 16/12 14:10 | 16/12 15:10 | IT - Sky Sport Calcio | Ep.7 | unknown |  |
-| 16/12 14:30 | 16/12 14:45 | IT - Sky Sport F1 | F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026 | unknown | serie-a |
-| 16/12 14:30 | 16/12 15:00 | IT - Sky Sport Legend | Milan Campione d'Europa '89 | unknown | champions-league |
-| 16/12 15:00 | 16/12 15:55 | IT - Sky Sport Legend | Parte 1 | unknown |  |
-| 16/12 15:10 | 16/12 15:40 | IT - Sky Sport Calcio | Ep.15 | unknown | champions-league |
-| 16/12 15:30 | 16/12 17:20 | IT - Sky Sport Max | Arsenal - Bournemouth Premier League | unknown |  |
-| 16/12 15:55 | 16/12 16:55 | IT - Sky Sport Legend | Parte 2 | unknown | champions-league |
-| 16/12 16:05 | 16/12 18:00 | IT - Sky Sport Calcio | Parma - Fiorentina | unknown |  |
-| 16/12 17:25 | 16/12 17:40 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 16/12 17:40 | 16/12 19:30 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 16/12 18:00 | 16/12 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 16/12 18:00 | 16/12 22:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 16/12 18:00 | 16/12 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 16/12 18:00 | 16/12 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 16/12 18:00 | 16/12 22:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 16/12 18:00 | 16/12 22:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 16/12 18:00 | 16/12 22:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 16/12 18:00 | 16/12 19:55 | IT - Sky Sport Calcio | Juventus - Monza | unknown |  |
-| 16/12 18:00 | 16/12 20:30 | IT - ZONA DAZN | CEV Champions League F 2026 Rzeszow - Conegliano | live | champions-league |
-| 16/12 18:00 | 17/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 16/12 19:00 | 16/12 19:15 | IT - Sky Sport Legend | Kakà: tutti i gol in Champions League | unknown | champions-league |
-| 16/12 19:30 | 16/12 21:15 | IT - Sky Sport 4K | Juventus - Monza | unknown |  |
-| 16/12 19:50 | 16/12 20:50 | IT - Sky Sport Tennis |  | unknown |  |
-| 16/12 19:55 | 16/12 20:10 | IT - Sky Sport Calcio | Hapoel Beer Sheva - Juventus | unknown |  |
-| 16/12 20:00 | 16/12 21:00 | IT - Sky Sport F1 | Enzo Ferrari | unknown |  |
-| 16/12 20:10 | 16/12 21:05 | IT - Sky Sport Calcio | 1a parte | unknown | serie-b |
-| 16/12 20:25 | 16/12 22:00 | IT - Sky Sport Arena | Pro Recco - Radnicki | live | champions-league |
-| 16/12 21:05 | 16/12 22:05 | IT - Sky Sport Calcio | Pistole e Palloni | unknown |  |
-| 16/12 21:15 | 16/12 23:05 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
-| 16/12 21:40 | 16/12 22:30 | IT - Sky Sport Legend | Parte 1 | unknown |  |
 | 16/12 22:00 | 17/12 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
 | 16/12 22:00 | 17/12 02:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
 | 16/12 22:00 | 17/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
@@ -128,17 +28,8 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 16/12 22:00 | 17/12 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
 | 16/12 22:00 | 17/12 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
 | 16/12 22:00 | 17/12 02:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 16/12 22:05 | 16/12 23:00 | IT - Sky Sport Calcio | La maledizione | unknown |  |
 | 16/12 22:30 | 17/12 02:30 | IT - Sky Sport 251 | Signing Off | live |  |
-| 16/12 22:30 | 16/12 23:20 | IT - Sky Sport Legend | Tokyo | unknown |  |
-| 16/12 22:45 | 16/12 23:05 | IT - ZONA DAZN | Bordocam Milan - Inter 2026/27 | unknown |  |
-| 16/12 23:00 | 16/12 23:35 | IT - Sky Sport Calcio | Golden Boy 2026 | unknown |  |
-| 16/12 23:05 | 16/12 23:20 | IT - Sky Sport 4K | Betis - Como | unknown |  |
 | 16/12 23:05 | 17/12 00:30 | IT - Sky Sport Max | Brescia - Oradea LEN Champions League | unknown | champions-league |
-| 16/12 23:05 | 16/12 23:25 | IT - ZONA DAZN | Bordocam Juventus - Napoli 2026/27 | unknown |  |
-| 16/12 23:20 | 16/12 23:50 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 16/12 23:20 | 16/12 23:35 | IT - Sky Sport Legend | Tutti i gol di Del Piero in Champions | unknown | champions-league |
-| 16/12 23:25 | 16/12 23:40 | IT - ZONA DAZN | Diego Moreira | unknown |  |
 | 16/12 23:35 | 17/12 01:30 | IT - Sky Sport Calcio | Milan - Steaua Bucarest 1989 | unknown | champions-league |
 | 16/12 23:40 | 17/12 03:40 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 16/12 23:40 | 17/12 00:30 | IT - ZONA DAZN | Bordocam Roma - Inter 2026/27 | unknown |  |

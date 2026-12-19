@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-18T22:03:10.143311Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-19T01:21:12.976817Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,113 +21,9 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 18/12 01:05 | 18/12 01:40 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 18/12 01:25 | 18/12 03:25 | IT - Sky Sport Calcio | Panathinaikos - Brighton | unknown |  |
-| 18/12 01:40 | 18/12 03:30 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 251 | Next Game: Frosinone - Lazio on 2026-12-18 at 12:00PM EST | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 252 | Next Game: Team Altamura - Salernitana on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 253 | Next Game: Sambenedettese - Ostiamare on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 254 | Next Game: Grosseto - Forlì on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 255 | Next Game: Scafatese - Savoia on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 256 | Next Game: Monopoli - Picerno on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 257 | Next Game: Feldi Eboli - Benevento on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 18/12 02:00 | 18/12 06:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 18/12 02:00 | 18/12 02:30 | IT - Sky Sport Legend | Milito | unknown |  |
-| 18/12 02:25 | 18/12 04:10 | IT - Sky Sport Max | Juventus - Monza Serie A | unknown | serie-a |
-| 18/12 02:30 | 18/12 04:15 | IT - Sky Sport Legend | Milan - Juventus 2003 | unknown | champions-league |
-| 18/12 03:30 | 18/12 04:00 | IT - Sky Sport Calcio | Bundesliga Weekly | unknown |  |
-| 18/12 04:00 | 18/12 06:00 | IT - Sky Sport Calcio | Arsenal - Real Madrid | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 251 | Next Game: Frosinone - Lazio on 2026-12-18 at 12:00PM EST | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 252 | Next Game: Team Altamura - Salernitana on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 253 | Next Game: Sambenedettese - Ostiamare on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 254 | Next Game: Grosseto - Forlì on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 255 | Next Game: Scafatese - Savoia on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 256 | Next Game: Monopoli - Picerno on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 257 | Next Game: Feldi Eboli - Benevento on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 18/12 06:00 | 18/12 10:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 18/12 06:00 | 18/12 08:00 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
-| 18/12 06:00 | 18/12 07:45 | IT - Sky Sport Calcio | Atalanta - Mjällby | unknown |  |
-| 18/12 06:00 | 18/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 18/12 07:45 | 18/12 08:45 | IT - Sky Sport Calcio | Ep. 3 | unknown | champions-league |
-| 18/12 08:00 | 18/12 09:55 | IT - ZONA DAZN | Lecce - Sassuolo | unknown | serie-a |
-| 18/12 08:25 | 18/12 09:25 | IT - Sky Sport Tennis |  | unknown |  |
-| 18/12 08:45 | 18/12 10:15 | IT - Sky Sport Calcio | Aldair: Cuore giallorosso | unknown |  |
-| 18/12 09:30 | 18/12 11:15 | IT - Sky Sport Max | TSG 1899 Hoffenheim - FC Bayern Monaco Bundesliga | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 251 | Next Game: Frosinone - Lazio on 2026-12-18 at 12:00PM EST | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 252 | Next Game: Team Altamura - Salernitana on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 253 | Next Game: Sambenedettese - Ostiamare on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 254 | Next Game: Grosseto - Forlì on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 255 | Next Game: Scafatese - Savoia on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 256 | Next Game: Monopoli - Picerno on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 257 | Next Game: Feldi Eboli - Benevento on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 18/12 10:00 | 18/12 14:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 18/12 10:15 | 18/12 10:30 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 18/12 10:30 | 18/12 12:20 | IT - Sky Sport Calcio | Panathinaikos - Brighton | unknown |  |
-| 18/12 10:30 | 18/12 12:20 | IT - ZONA DAZN | Udinese - Frosinone | unknown | serie-a |
-| 18/12 10:40 | 18/12 11:10 | IT - Sky Sport NBA | Ep.12 Basket Room Serie A | unknown | serie-a |
-| 18/12 12:00 | 18/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 18/12 12:15 | 18/12 12:50 | IT - RAI Sport | Serie A Women Athora | unknown | serie-a |
-| 18/12 12:15 | 18/12 12:50 | IT - Rai Sport 1 | Serie A Women Athora | unknown | serie-a |
-| 18/12 12:20 | 18/12 14:10 | IT - Sky Sport Calcio | Arsenal - Real Madrid | unknown |  |
-| 18/12 13:00 | 18/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 18/12 13:05 | 18/12 13:30 | IT - ZONA DAZN | Bordocam Roma - Inter 2026/27 | unknown |  |
-| 18/12 13:25 | 18/12 13:40 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 18/12 13:30 | 18/12 14:00 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 18/12 13:40 | 18/12 15:35 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 251 | Next Game: Frosinone - Lazio on 2026-12-18 at 12:00PM EST | unknown |  |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 252 | Next Game: Team Altamura - Salernitana on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 253 | Next Game: Sambenedettese - Ostiamare on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 254 | Next Game: Grosseto - Forlì on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 255 | Next Game: Scafatese - Savoia on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 256 | Next Game: Monopoli - Picerno on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 257 | Next Game: Feldi Eboli - Benevento on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 18/12 14:00 | 18/12 18:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 18/12 14:10 | 18/12 16:10 | IT - Sky Sport Calcio | Atalanta - Mjällby | unknown |  |
-| 18/12 15:35 | 18/12 17:40 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
-| 18/12 16:10 | 18/12 18:00 | IT - Sky Sport Calcio | FC Barcellona - Manchester City | unknown | champions-league |
-| 18/12 17:35 | 18/12 18:05 | IT - ZONA DAZN | Franco Mastantuono | unknown |  |
-| 18/12 17:40 | 18/12 18:00 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 18/12 18:00 | 18/12 21:45 | IT - Sky Sport 251 | Frosinone - Lazio | live | serie-a |
-| 18/12 18:00 | 18/12 20:00 | IT - Sky Sport 252 | Next Game: Team Altamura - Salernitana on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 18:00 | 18/12 20:00 | IT - Sky Sport 253 | Next Game: Sambenedettese - Ostiamare on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 18:00 | 18/12 20:00 | IT - Sky Sport 254 | Next Game: Grosseto - Forlì on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 18:00 | 18/12 20:00 | IT - Sky Sport 255 | Next Game: Scafatese - Savoia on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 18:00 | 18/12 20:00 | IT - Sky Sport 256 | Next Game: Monopoli - Picerno on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 18:00 | 18/12 20:00 | IT - Sky Sport 257 | Next Game: Feldi Eboli - Benevento on 2026-12-18 at 02:00PM EST | unknown |  |
-| 18/12 18:00 | 18/12 22:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 18/12 18:00 | 18/12 22:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 18/12 18:00 | 18/12 18:25 | IT - Sky Sport 4K | Sky Friday Night Football Prepartita | live | serie-a |
-| 18/12 18:00 | 18/12 18:25 | IT - Sky Sport Calcio | Sky Friday Night Football Prepartita | live | serie-a |
-| 18/12 18:00 | 19/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 18/12 18:05 | 18/12 18:30 | IT - ZONA DAZN | Bordocam Genoa - Juventus  2026/27 | unknown |  |
-| 18/12 18:25 | 18/12 20:30 | IT - Sky Sport 4K | Frosinone - Lazio | live |  |
-| 18/12 18:25 | 18/12 20:30 | IT - Sky Sport Calcio | Frosinone - Lazio | live |  |
-| 18/12 18:30 | 18/12 20:45 | IT - ZONA DAZN | Cagliari - Venezia | unknown | serie-a |
-| 18/12 20:00 | 19/12 00:00 | IT - Sky Sport 252 | Team Altamura - Salernitana | live |  |
-| 18/12 20:00 | 19/12 00:00 | IT - Sky Sport 253 | Sambenedettese - Ostiamare | live |  |
-| 18/12 20:00 | 19/12 00:00 | IT - Sky Sport 254 | Grosseto - Forlì | live |  |
-| 18/12 20:00 | 19/12 00:00 | IT - Sky Sport 255 | Scafatese - Savoia | live |  |
-| 18/12 20:00 | 19/12 00:00 | IT - Sky Sport 256 | Monopoli - Picerno | live |  |
-| 18/12 20:00 | 19/12 00:00 | IT - Sky Sport 257 | Feldi Eboli - Benevento | live | serie-a |
-| 18/12 20:20 | 18/12 22:30 | IT - RAI Sport | Serie C | unknown |  |
-| 18/12 20:20 | 18/12 22:30 | IT - Rai Sport 1 | Serie C | unknown |  |
-| 18/12 20:25 | 18/12 22:30 | IT - Sky Sport Arena | FC Bayern Monaco - Werder Brema | live |  |
-| 18/12 20:30 | 18/12 21:15 | IT - Sky Sport 4K | Sky Friday Night Football Postpartita | live | serie-a |
-| 18/12 20:30 | 18/12 21:15 | IT - Sky Sport Calcio | Sky Friday Night Football Postpartita | live | serie-a |
-| 18/12 20:45 | 18/12 23:15 | IT - ZONA DAZN | Lecce - Inter | live | serie-a |
-| 18/12 21:15 | 18/12 21:45 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 18/12 21:15 | 18/12 22:00 | IT - Sky Sport Calcio | Ep.13 Roma-Juventus | unknown |  |
 | 18/12 21:45 | 19/12 01:45 | IT - Sky Sport 251 | Signing Off | unknown |  |
-| 18/12 21:45 | 18/12 23:35 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
 | 18/12 22:00 | 19/12 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
 | 18/12 22:00 | 19/12 02:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 18/12 22:15 | 19/12 00:00 | IT - Sky Sport Max | Frosinone - Lazio Serie A | unknown | serie-a |
-| 18/12 22:30 | 18/12 23:00 | IT - Sky Sport Calcio | Golden Boy 2026 | unknown |  |
-| 18/12 23:00 | 18/12 23:30 | IT - Sky Sport Calcio | Ep.29 | unknown |  |
 | 18/12 23:15 | 19/12 00:30 | IT - ZONA DAZN | Serie A 2026/27 Matchday Highlights 2026 12a g | unknown | serie-a |
 | 18/12 23:30 | 19/12 00:15 | IT - Sky Sport Calcio | Ep.13 Roma-Juventus | unknown |  |
 | 18/12 23:35 | 19/12 00:05 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |

@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-19T22:13:16.604749Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-20T01:03:16.240811Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,128 +21,14 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 19/12 00:30 | 19/12 01:15 | IT - Sky Sport Max | Ep.13 Roma-Juventus Bundesliga Matchplan | unknown |  |
-| 19/12 01:35 | 19/12 02:05 | IT - Sky Sport Max | Ep.6 UEFA Champions League Remix | unknown | champions-league |
-| 19/12 01:55 | 19/12 02:10 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 251 | Next Game: Sorrento - Potenza on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 252 | Next Game: Pianese - Spezia on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 253 | Next Game: Trento - Novara on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 254 | Next Game: Alcione Milano - Juve Next Gen on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 255 | Next Game: Cosenza - Barletta on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 256 | Next Game: Torres - Vis Pesaro on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 257 | Next Game: Leeds - Fulham on 2026-12-19 at 09:30AM EST | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 19/12 02:00 | 19/12 06:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 19/12 02:05 | 19/12 03:45 | IT - Sky Sport Calcio | FC Bayern Monaco - Werder Brema | unknown |  |
-| 19/12 02:05 | 19/12 04:00 | IT - Sky Sport Max | Atalanta - Mjallby UEFA Conference League | unknown |  |
-| 19/12 03:45 | 19/12 04:15 | IT - Sky Sport Calcio | Premier League Preview | unknown |  |
-| 19/12 04:10 | 19/12 06:00 | IT - RAI Sport | Serie C | unknown |  |
-| 19/12 04:10 | 19/12 06:00 | IT - Rai Sport 1 | Serie C | unknown |  |
-| 19/12 04:15 | 19/12 06:00 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
-| 19/12 04:15 | 19/12 06:00 | IT - Sky Sport Calcio | Atalanta - Mjällby | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 251 | Next Game: Sorrento - Potenza on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 252 | Next Game: Pianese - Spezia on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 253 | Next Game: Trento - Novara on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 254 | Next Game: Alcione Milano - Juve Next Gen on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 255 | Next Game: Cosenza - Barletta on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 256 | Next Game: Torres - Vis Pesaro on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 257 | Next Game: Leeds - Fulham on 2026-12-19 at 09:30AM EST | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 19/12 06:00 | 19/12 10:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 19/12 06:00 | 19/12 08:00 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 19/12 06:00 | 19/12 07:55 | IT - Sky Sport Calcio | Frosinone - Lazio | unknown |  |
-| 19/12 06:00 | 19/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 19/12 07:00 | 19/12 09:00 | IT - Sky Sport Max | FC Bayern Monaco - Werder Brema Bundesliga | unknown |  |
-| 19/12 07:55 | 19/12 08:10 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 19/12 08:00 | 19/12 08:30 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 19/12 08:00 | 19/12 09:00 | IT - Sky Sport Legend | Enzo Ferrari | unknown |  |
-| 19/12 08:00 | 19/12 09:45 | IT - ZONA DAZN | Fiorentina - Frosinone | unknown | serie-a |
-| 19/12 08:10 | 19/12 09:00 | IT - Sky Sport Calcio | Ep.13 Roma-Juventus | unknown |  |
-| 19/12 09:00 | 19/12 09:45 | IT - Sky Sport Max | Ep.13 Roma-Juventus Bundesliga Matchplan | unknown |  |
-| 19/12 09:45 | 19/12 11:25 | IT - ZONA DAZN | Sassuolo - Juventus | unknown | serie-a |
-| 19/12 09:55 | 19/12 10:40 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 251 | Next Game: Sorrento - Potenza on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 252 | Next Game: Pianese - Spezia on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 253 | Next Game: Trento - Novara on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 254 | Next Game: Alcione Milano - Juve Next Gen on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 255 | Next Game: Cosenza - Barletta on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 256 | Next Game: Torres - Vis Pesaro on 2026-12-19 at 08:00AM EST | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 257 | Next Game: Leeds - Fulham on 2026-12-19 at 09:30AM EST | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 19/12 10:00 | 19/12 14:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 19/12 10:40 | 19/12 11:25 | IT - Sky Sport Legend | Ep.2 | unknown |  |
-| 19/12 10:55 | 19/12 12:45 | IT - Sky Sport Calcio | Frosinone - Lazio | unknown |  |
-| 19/12 11:05 | 19/12 11:35 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 19/12 11:25 | 19/12 12:10 | IT - Sky Sport Legend | Ep.3 | unknown |  |
-| 19/12 11:35 | 19/12 13:25 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
-| 19/12 12:00 | 19/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 19/12 12:05 | 19/12 14:00 | IT - Sky Sport Arena | Amburgo - Schalke 04 | unknown |  |
-| 19/12 12:10 | 19/12 12:25 | IT - Sky Sport Legend | Tutti i gol di Del Piero in Champions | unknown | champions-league |
-| 19/12 12:15 | 19/12 12:55 | IT - Sky Sport Max | Ep.13 Roma-Juventus Bundesliga Matchplan | unknown |  |
-| 19/12 12:15 | 19/12 14:05 | IT - ZONA DAZN | Udinese - Frosinone | unknown | serie-a |
-| 19/12 12:25 | 19/12 12:55 | IT - Sky Sport Legend | Totti | unknown |  |
-| 19/12 12:45 | 19/12 13:15 | IT - Sky Sport Calcio | Ep.29 | unknown |  |
-| 19/12 12:55 | 19/12 13:25 | IT - Sky Sport NBA | Ep.12 Basket Room Serie A | unknown | serie-a |
-| 19/12 13:15 | 19/12 13:35 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 19/12 13:25 | 19/12 15:25 | IT - Sky Sport 4K | Brentford - Newcastle | live |  |
-| 19/12 13:35 | 19/12 14:20 | IT - Sky Sport Calcio | Ep.13 Roma-Juventus | unknown |  |
-| 19/12 14:00 | 19/12 17:25 | IT - Sky Sport 251 | Sorrento - Potenza | live |  |
-| 19/12 14:00 | 19/12 17:25 | IT - Sky Sport 252 | Pianese - Spezia | live |  |
-| 19/12 14:00 | 19/12 17:25 | IT - Sky Sport 253 | Trento - Novara | live |  |
-| 19/12 14:00 | 19/12 17:25 | IT - Sky Sport 254 | Alcione Milano - Juve Next Gen | live |  |
-| 19/12 14:00 | 19/12 17:25 | IT - Sky Sport 255 | Cosenza - Barletta | live |  |
-| 19/12 14:00 | 19/12 17:25 | IT - Sky Sport 256 | Torres - Vis Pesaro | live |  |
-| 19/12 14:00 | 19/12 15:30 | IT - Sky Sport 257 | Next Game: Leeds - Fulham on 2026-12-19 at 09:30AM EST | unknown |  |
-| 19/12 14:00 | 19/12 18:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 19/12 14:00 | 19/12 18:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 19/12 14:05 | 19/12 14:25 | IT - ZONA DAZN | Bordocam Milan - Parma 2026/27 2026 | unknown |  |
-| 19/12 14:20 | 19/12 16:20 | IT - Sky Sport Calcio | Sorrento - Potenza | live |  |
-| 19/12 14:25 | 19/12 14:45 | IT - ZONA DAZN | My Skills 1 Jean Butez | unknown | serie-a |
-| 19/12 14:45 | 19/12 17:00 | IT - ZONA DAZN | Sassuolo - Parma | live | serie-a |
-| 19/12 15:25 | 19/12 15:55 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 19/12 15:30 | 19/12 19:30 | IT - Sky Sport 257 | Leeds - Fulham | live |  |
-| 19/12 15:45 | 19/12 15:55 | IT - Sky Sport Max | Highlights Calcio | unknown |  |
-| 19/12 15:55 | 19/12 17:50 | IT - Sky Sport 4K | Manchester City - Hull City | live |  |
-| 19/12 16:20 | 19/12 17:05 | IT - Sky Sport Calcio | Ep.13 Roma-Juventus | unknown |  |
-| 19/12 17:00 | 19/12 17:55 | IT - Sky Sport Legend | Gattuso | unknown |  |
-| 19/12 17:00 | 19/12 20:50 | IT - ZONA DAZN | Milan - Como | live | serie-a |
-| 19/12 17:05 | 19/12 17:20 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 19/12 17:20 | 19/12 19:30 | IT - Sky Sport Calcio | Audace Cerignola - Bari | live |  |
-| 19/12 17:25 | 19/12 19:30 | IT - Sky Sport 251 | Audace Cerignola - Bari | live |  |
-| 19/12 17:25 | 19/12 21:00 | IT - Sky Sport 252 | Pescara - Latina | live |  |
-| 19/12 17:25 | 19/12 21:00 | IT - Sky Sport 253 | Campobasso - Reggiana | live |  |
-| 19/12 17:25 | 19/12 21:00 | IT - Sky Sport 254 | Livorno - Gubbio | live |  |
-| 19/12 17:25 | 19/12 21:00 | IT - Sky Sport 255 | Casertana - Crotone | live |  |
-| 19/12 17:25 | 19/12 21:00 | IT - Sky Sport 256 | Vado - Pineto | live |  |
-| 19/12 17:50 | 19/12 18:25 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 19/12 18:00 | 19/12 22:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 19/12 18:00 | 19/12 22:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 19/12 18:00 | 20/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 19/12 18:05 | 19/12 18:25 | IT - Sky Sport Arena | Ep.32 | unknown |  |
-| 19/12 18:25 | 19/12 20:25 | IT - Sky Sport 4K | Liverpool - Tottenham | live |  |
-| 19/12 18:25 | 19/12 20:30 | IT - Sky Sport Arena | RB Lipsia - Borussia Dortmund | live |  |
 | 19/12 19:30 | 20/12 00:30 | IT - Sky Sport 251 | Roma - Juventus | live | serie-a |
-| 19/12 19:30 | 19/12 23:30 | IT - Sky Sport 257 | Signing Off | live |  |
-| 19/12 19:30 | 19/12 20:40 | IT - Sky Sport Calcio | Sky Saturday Night | live | serie-a |
-| 19/12 19:50 | 19/12 20:35 | IT - Sky Sport Legend | Pistole e Palloni | unknown |  |
-| 19/12 20:20 | 19/12 23:00 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 19/12 20:20 | 19/12 23:00 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 19/12 20:25 | 19/12 20:40 | IT - Sky Sport 4K | Programmazione non disponibile | unknown |  |
-| 19/12 20:35 | 19/12 21:25 | IT - Sky Sport Legend | La maledizione | unknown |  |
-| 19/12 20:40 | 19/12 22:45 | IT - Sky Sport 4K | Roma - Juventus | live |  |
-| 19/12 20:40 | 19/12 22:45 | IT - Sky Sport Calcio | Roma - Juventus | live |  |
-| 19/12 20:50 | 19/12 23:00 | IT - ZONA DAZN | Barcellona - Real Sociedad | live |  |
 | 19/12 21:00 | 20/12 01:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 19/12 21:00 | 20/12 01:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
 | 19/12 21:00 | 20/12 01:00 | IT - Sky Sport 254 | Signing Off | unknown |  |
 | 19/12 21:00 | 20/12 01:00 | IT - Sky Sport 255 | Signing Off | unknown |  |
 | 19/12 21:00 | 20/12 01:00 | IT - Sky Sport 256 | Signing Off | unknown |  |
-| 19/12 21:25 | 19/12 22:25 | IT - Sky Sport Legend | Buffa Racconta - Stag. 1 Ep. 36 - Buffa Racconta Gigi Riva 1a Parte 13/12/19 | unknown |  |
 | 19/12 22:00 | 20/12 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
 | 19/12 22:00 | 20/12 02:00 | IT - Sky Sport 259 | No Game Today | live |  |
-| 19/12 22:25 | 19/12 23:45 | IT - Sky Sport Legend | Buffa Racconta - Stag. 1 Ep. 37 - Buffa Racconta Gigi Riva 2a Parte 20/12/19 | unknown |  |
-| 19/12 22:45 | 20/12 00:00 | IT - Sky Sport 4K | Sky Saturday Night | live | serie-a |
-| 19/12 22:45 | 20/12 00:00 | IT - Sky Sport Calcio | Sky Saturday Night | live | serie-a |
 | 19/12 23:00 | 20/12 00:50 | IT - Sky Sport Arena | Roma - Juventus | unknown |  |
 | 19/12 23:00 | 20/12 00:30 | IT - ZONA DAZN | 13a g | unknown | serie-a |
 | 19/12 23:30 | 20/12 03:30 | IT - Sky Sport 257 | Signing Off | live |  |

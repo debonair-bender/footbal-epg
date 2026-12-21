@@ -1,132 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:11:04.230977Z",
+  "updatedAt": "2026-12-21T08:59:20.020411Z",
   "timezone": "Europe/Rome",
   "programmes": [
-    {
-      "id": "ba2dc31eb63e0b32ec1c6bcd",
-      "channelId": "ZONADAZN.it",
-      "source": "it",
-      "startUtc": "2026-12-20T18:30:00Z",
-      "endUtc": "2026-12-20T23:30:00Z",
-      "title": "Atalanta - Napoli",
-      "subtitle": "",
-      "description": "S2026 E151\nSerie A - 16a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "af9146a212bade4a73fb559e",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-20T20:00:00Z",
-      "endUtc": "2026-12-21T00:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "8ca9cf88b0be03d9c97ad9c8",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-20T20:00:00Z",
-      "endUtc": "2026-12-21T00:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d8926097e965bdfe2340a9ab",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-20T20:15:00Z",
-      "endUtc": "2026-12-21T00:15:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d663561b5cec845cf95b5ed6",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-12-20T21:25:00Z",
-      "endUtc": "2026-12-20T23:10:00Z",
-      "title": "Roma - Juventus",
-      "subtitle": "",
-      "description": "S2026 E155\nGiallorossi reduci da 2 ko, Bologna e Lazio. La Juve viene dal ko con il Monza, il 2^ in 3 giornate. Una vittoria a testa e 4 pari nelle ultime 6 all'Olimpico. TC: Zancan-Montolivo.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b6333f46053579371005a042",
-      "channelId": "SkySportF1.it",
-      "source": "it",
-      "startUtc": "2026-12-20T22:10:00Z",
-      "endUtc": "2026-12-20T23:10:00Z",
-      "title": "Enzo Ferrari",
-      "subtitle": "",
-      "description": "S3 E6\nL'Uomo, la Rossa, il Mito. Giorgio Porra' racconta Enzo Ferrari: trionfi in pista, dolori privati e la storia di un visionario che ha reso Ferrari sinonimo di velocita' ed eccellenza.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "84dc603aa37e6443b8ddec3c",
-      "channelId": "SkySportLegend.it",
-      "source": "it",
-      "startUtc": "2026-12-20T22:30:00Z",
-      "endUtc": "2026-12-20T23:15:00Z",
-      "title": "Ep.3",
-      "subtitle": "",
-      "description": "S2026 E3\nLo Scudetto per gli Immortali - L'apoteosi finale con immagini inedite davanti ai 70mila del Comunale. L'omaggio al Grande Torino e la salita a Superga per lo scudetto.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
     {
       "id": "428e341c2a4634aecbfb6c32",
       "channelId": "SkySport24.it",
@@ -138,132 +14,6 @@
       "description": "",
       "categories": [
         "Sport",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "f31d673de59ea81364384e94",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2026-12-20T23:00:00Z",
-      "endUtc": "2026-12-20T23:30:00Z",
-      "title": "Sky Calcio Club Senza Giacca",
-      "subtitle": "",
-      "description": "... Giacca (Diretta). - Il fatto del giorno o della settimana affrontato con la consueta competenza insieme alle anticipazioni sulle coppe europee rendono imperdibili gli ultimi 30 minuti del Club, da vivere senza giacca.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
-      "id": "d35171f33746d4798f688ad3",
-      "channelId": "ZONADAZN2.it",
-      "source": "it",
-      "startUtc": "2026-12-20T23:00:00Z",
-      "endUtc": "2026-12-21T05:00:00Z",
-      "title": "Nessun evento in onda",
-      "subtitle": "",
-      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
-      "categories": [
-        "Altri Programmi",
-        "Altri Canali"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "19f677efa018ad069ab544df",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-12-20T23:10:00Z",
-      "endUtc": "2026-12-21T01:10:00Z",
-      "title": "Frosinone - Lazio",
-      "subtitle": "",
-      "description": "S2026 E151\nCiociari sesti con 7 punti nelle ultime 3. Lazio sempre in vetta e imbattuta. + 5 su Inter e Milan. Non ha mai perso a Frosinone, 2 vittorie e un pareggio. TC: Gentile-Marchegiani.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "37f6b421ee940b787eb06a02",
-      "channelId": "SkySportLegend.it",
-      "source": "it",
-      "startUtc": "2026-12-20T23:15:00Z",
-      "endUtc": "2026-12-20T23:30:00Z",
-      "title": "Kakà: tutti i gol in Champions League",
-      "subtitle": "",
-      "description": "La magia col Celtic, la storica doppietta di Old Trafford fino all'ultima perla contro l'Atletico: riviviamo tutti i gol di Kaka' in Champions League con le maglie di Milan e Real Madrid.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2b9399a70951b6e402c2f4f2",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-21T00:00:00Z",
-      "endUtc": "2026-12-21T04:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "cbbe4c1f085f8aeabb7299f3",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-21T00:00:00Z",
-      "endUtc": "2026-12-21T04:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a2ff54b54df092f6e359fe99",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-21T00:15:00Z",
-      "endUtc": "2026-12-21T04:15:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -305,6 +55,60 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6ee78275584abb4dafe20543",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-21T01:00:00Z",
+      "endUtc": "2026-12-21T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "906f73fa9f612f54abab3b43",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-21T01:00:00Z",
+      "endUtc": "2026-12-21T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "67794f3f5d6391856347176e",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-21T01:00:00Z",
+      "endUtc": "2026-12-21T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -491,42 +295,6 @@
       "matchEligible": true
     },
     {
-      "id": "f98b0b3b86826323960736ba",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-21T04:00:00Z",
-      "endUtc": "2026-12-21T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "afe867bc74cc0c28a5ed0393",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-21T04:00:00Z",
-      "endUtc": "2026-12-21T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "2381dbd96890cb27cf653180",
       "channelId": "SkySportF1.it",
       "source": "it",
@@ -538,24 +306,6 @@
       "categories": [
         "Sports",
         "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7174be9951d23b40f944db21",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-21T04:15:00Z",
-      "endUtc": "2026-12-21T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -596,6 +346,60 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b296246c757a090932350084",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-21T05:00:00Z",
+      "endUtc": "2026-12-21T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4022a59cf569363572d10338",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-21T05:00:00Z",
+      "endUtc": "2026-12-21T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ac10ca9e8472940932fe0c14",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-21T05:00:00Z",
+      "endUtc": "2026-12-21T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -795,6 +599,25 @@
       "matchEligible": true
     },
     {
+      "id": "be6289caf97902d5d19c4623",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2026-12-21T07:35:00Z",
+      "endUtc": "2026-12-21T07:55:00Z",
+      "title": "Spielberg",
+      "subtitle": "",
+      "description": "S8 E8\nScopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "489112976a33af6a63d47f8d",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -812,25 +635,6 @@
       "matchEligible": true
     },
     {
-      "id": "ae856fa7312aab30e71affb4",
-      "channelId": "SkySportF1.it",
-      "source": "it",
-      "startUtc": "2026-12-21T07:45:00Z",
-      "endUtc": "2026-12-21T08:00:00Z",
-      "title": "Spielberg",
-      "subtitle": "",
-      "description": "S8 E8\nScopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
-      "categories": [
-        "Sports",
-        "Motori"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "d18ba98d046af17d6df2caa8",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -842,60 +646,6 @@
       "categories": [
         "Sports",
         "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "78902e3ad98833901b66110d",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-21T08:00:00Z",
-      "endUtc": "2026-12-21T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "01c61b0a56548d4b44f083c6",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-21T08:00:00Z",
-      "endUtc": "2026-12-21T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7d50b230f8135fdc07498ef4",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-21T08:00:00Z",
-      "endUtc": "2026-12-21T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -955,6 +705,60 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c44bac67bccea9fd6e8f863a",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-21T09:00:00Z",
+      "endUtc": "2026-12-21T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "266def2fe9c65975f4d62ee0",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-21T09:00:00Z",
+      "endUtc": "2026-12-21T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "198bb9a2bd279000923de363",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-21T09:00:00Z",
+      "endUtc": "2026-12-21T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -1141,60 +945,6 @@
       "matchEligible": true
     },
     {
-      "id": "5e40879d3e044a55319d9027",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-21T12:00:00Z",
-      "endUtc": "2026-12-21T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "44da90c832fc0836dd4bee92",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-21T12:00:00Z",
-      "endUtc": "2026-12-21T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "39aff1ed3309aa9ce6c2bd08",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-21T12:00:00Z",
-      "endUtc": "2026-12-21T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "e1236f4a9270fbfddae567ff",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -1265,6 +1015,60 @@
       "matchEligible": true
     },
     {
+      "id": "17c02fce1baf577d269e5049",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-21T13:00:00Z",
+      "endUtc": "2026-12-21T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cfe5beb697cc8511c182ea96",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-21T13:00:00Z",
+      "endUtc": "2026-12-21T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1d1b0de20b82277abeb9a008",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-21T13:00:00Z",
+      "endUtc": "2026-12-21T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "20554b07357be3c10544fa4f",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -1282,11 +1086,11 @@
       "matchEligible": true
     },
     {
-      "id": "a024ac3f029aa68c6818677c",
+      "id": "e5a2ce0268d68e5c577193e8",
       "channelId": "SkySportF1.it",
       "source": "it",
-      "startUtc": "2026-12-21T13:45:00Z",
-      "endUtc": "2026-12-21T14:00:00Z",
+      "startUtc": "2026-12-21T13:40:00Z",
+      "endUtc": "2026-12-21T13:55:00Z",
       "title": "Spielberg",
       "subtitle": "",
       "description": "S8 E8\nScopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
@@ -1428,54 +1232,17 @@
       "matchEligible": true
     },
     {
-      "id": "e196c99b6229d9a8178d92b1",
-      "channelId": "SkySport251.it",
+      "id": "1042b0dd227ddd63e35c418b",
+      "channelId": "SkySportF1.it",
       "source": "it",
       "startUtc": "2026-12-21T16:00:00Z",
-      "endUtc": "2026-12-21T20:00:00Z",
-      "title": "No Game Today",
+      "endUtc": "2026-12-21T17:00:00Z",
+      "title": "Enzo Ferrari",
       "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "description": "S3 E6\nL'Uomo, la Rossa, il Mito. Giorgio Porra' racconta Enzo Ferrari: trionfi in pista, dolori privati e la storia di un visionario che ha reso Ferrari sinonimo di velocita' ed eccellenza.",
       "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "bb5e7092fa35d613c5bd7132",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-21T16:00:00Z",
-      "endUtc": "2026-12-21T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "06387c23b7fc8909edcbd803",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-21T16:00:00Z",
-      "endUtc": "2026-12-21T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
+        "Sports",
+        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -1507,23 +1274,6 @@
       "title": "Milan - Inter",
       "subtitle": "",
       "description": "S2026 E93\nMilan a -7 dopo il primo ko, 2-4 contro il Bologna. Inter in vetta e ancora imbattuta. I nerazzurri non vincono in assoluto da 7 derby, 5 sconfitte e 2 pari. TC: Borghi-Marchegiani.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "69829c8398aed1c2e0c312fa",
-      "channelId": "SkySportF1.it",
-      "source": "it",
-      "startUtc": "2026-12-21T16:05:00Z",
-      "endUtc": "2026-12-21T17:05:00Z",
-      "title": "Enzo Ferrari",
-      "subtitle": "",
-      "description": "S3 E6\nL'Uomo, la Rossa, il Mito. Giorgio Porra' racconta Enzo Ferrari: trionfi in pista, dolori privati e la storia di un visionario che ha reso Ferrari sinonimo di velocita' ed eccellenza.",
       "categories": [
         "Sports",
         "Calcio"
@@ -1584,6 +1334,60 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6e72a11e9a4011fb5014f854",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-21T17:00:00Z",
+      "endUtc": "2026-12-21T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bc183e2b0a9fb229c5dbf9c1",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-21T17:00:00Z",
+      "endUtc": "2026-12-21T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9148a4cf76b5b519519b71df",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-21T17:00:00Z",
+      "endUtc": "2026-12-21T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -1819,11 +1623,11 @@
       "matchEligible": true
     },
     {
-      "id": "8fc3ede6b496443f9e4b53f3",
+      "id": "6fdfe9e72d2c47813ba7689f",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-21T20:00:00Z",
-      "endUtc": "2026-12-22T00:00:00Z",
+      "startUtc": "2026-12-21T21:00:00Z",
+      "endUtc": "2026-12-22T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -1837,11 +1641,11 @@
       "matchEligible": true
     },
     {
-      "id": "cc2ff95cffe7aee35c8455f7",
+      "id": "a7e9cecd3e0add9f894284a1",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-21T20:00:00Z",
-      "endUtc": "2026-12-22T00:00:00Z",
+      "startUtc": "2026-12-21T21:00:00Z",
+      "endUtc": "2026-12-22T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -1855,11 +1659,11 @@
       "matchEligible": true
     },
     {
-      "id": "0bdebd698dcc07ab3a2a1ee8",
+      "id": "0384d67f5c8d165cb20f4496",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-21T20:00:00Z",
-      "endUtc": "2026-12-22T00:00:00Z",
+      "startUtc": "2026-12-21T21:00:00Z",
+      "endUtc": "2026-12-22T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -1962,14 +1766,14 @@
       "matchEligible": true
     },
     {
-      "id": "b41662a5b8c0b2187520ec8e",
+      "id": "e510f609668ae1bc22a12c19",
       "channelId": "SkySportTennis.it",
       "source": "it",
       "startUtc": "2026-12-21T23:10:00Z",
       "endUtc": "2026-12-22T00:15:00Z",
-      "title": "",
+      "title": "L'uomo della Domenica: Roger Federer",
       "subtitle": "",
-      "description": "E70 — L'uomo della Domenica: Roger Federer\nGiorgio Porra' racconta Roger Federer, il piu' grande tennista di sempre. Con le voci di Sandro Veronesi, Panatta, Bertolucci, Zugarelli e Ljubicic.",
+      "description": "E70\nGiorgio Porra' racconta Roger Federer, il piu' grande tennista di sempre. Con le voci di Sandro Veronesi, Panatta, Bertolucci, Zugarelli e Ljubicic.",
       "categories": [
         "Sports",
         "Calcio"
@@ -1990,60 +1794,6 @@
       "categories": [
         "Sports",
         "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3c1b59d5dba1de80022942b6",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-22T00:00:00Z",
-      "endUtc": "2026-12-22T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a35319ae4134ee80ca38f4dc",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-22T00:00:00Z",
-      "endUtc": "2026-12-22T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "23127a3d3ee9ebc51deaec3c",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-22T00:00:00Z",
-      "endUtc": "2026-12-22T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -2097,6 +1847,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "097cee81d026cfc32a77823e",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-22T01:00:00Z",
+      "endUtc": "2026-12-22T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "acba53c3ee298c383875260f",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-22T01:00:00Z",
+      "endUtc": "2026-12-22T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0130f0237979f8e56e9d818d",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-22T01:00:00Z",
+      "endUtc": "2026-12-22T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -2245,60 +2049,6 @@
       "matchEligible": true
     },
     {
-      "id": "45832f6ff38ac82b6f6200b1",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-22T04:00:00Z",
-      "endUtc": "2026-12-22T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3ee7f995df23c5615f90e395",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-22T04:00:00Z",
-      "endUtc": "2026-12-22T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "83221faae873eab98f7d7220",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-22T04:00:00Z",
-      "endUtc": "2026-12-22T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "acbecd4cc89d412a98461435",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -2327,6 +2077,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f457db94910e3616880a0380",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-22T05:00:00Z",
+      "endUtc": "2026-12-22T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "84dab6127f887bc6e53e64f3",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-22T05:00:00Z",
+      "endUtc": "2026-12-22T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "379d180cb582138948734dd6",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-22T05:00:00Z",
+      "endUtc": "2026-12-22T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -2534,60 +2338,6 @@
       "matchEligible": true
     },
     {
-      "id": "63735c2e0e7979522f59d827",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-22T08:00:00Z",
-      "endUtc": "2026-12-22T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "32741354c98b07bc785154df",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-22T08:00:00Z",
-      "endUtc": "2026-12-22T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "dbfab932e1bac0ba13f8cd95",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-22T08:00:00Z",
-      "endUtc": "2026-12-22T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "bea406dde56cdc03cc90965a",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -2620,6 +2370,60 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "af1dfa0e9c7911705a9aa0de",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-22T09:00:00Z",
+      "endUtc": "2026-12-22T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c03984e10b0dcccfd4fb57a8",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-22T09:00:00Z",
+      "endUtc": "2026-12-22T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f8166899e64eed68a65bbf56",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-22T09:00:00Z",
+      "endUtc": "2026-12-22T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -2787,60 +2591,6 @@
       "matchEligible": true
     },
     {
-      "id": "d23beb35879f7d9d7e1784f3",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-22T12:00:00Z",
-      "endUtc": "2026-12-22T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3efd78532ae04d70e90e2358",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-22T12:00:00Z",
-      "endUtc": "2026-12-22T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d0163b3ca15ec96d2f1a1011",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-22T12:00:00Z",
-      "endUtc": "2026-12-22T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "6565bfe0c9c6bc8c33de700b",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -2868,6 +2618,78 @@
       "description": "",
       "categories": [
         "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c0c6e1fdb4a859984b4a403d",
+      "channelId": "Rai2.it",
+      "source": "it",
+      "startUtc": "2026-12-22T13:00:00Z",
+      "endUtc": "2026-12-22T14:30:00Z",
+      "title": "Natale a Notting Hill",
+      "subtitle": "",
+      "description": "Graham Savoy, celebre stella del calcio, ha sempre messo lo sport al primo posto, trascurando l'amore. Tuttavia, durante le vacanze di Natale, il suo ritorno a casa a Notting Hill lo porta a cambiare prospettiva, soprattutto dopo aver incontrato l’unica persona che non ha la minima idea di chi lui sia.",
+      "categories": [
+        "Film",
+        "Commedia",
+        "Romance"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "dd5321c468698515019564d3",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-22T13:00:00Z",
+      "endUtc": "2026-12-22T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bc7682594d40cd916a517bd4",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-22T13:00:00Z",
+      "endUtc": "2026-12-22T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6dcd468f4dd4ecca92653c72",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-22T13:00:00Z",
+      "endUtc": "2026-12-22T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -2964,11 +2786,11 @@
       "matchEligible": true
     },
     {
-      "id": "97a3402dcfdfb28bc5598db8",
+      "id": "60f482eca0990cd7ee21d65f",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-22T16:00:00Z",
-      "endUtc": "2026-12-22T20:00:00Z",
+      "startUtc": "2026-12-22T17:00:00Z",
+      "endUtc": "2026-12-22T21:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -2982,11 +2804,11 @@
       "matchEligible": true
     },
     {
-      "id": "7b5c98073141785c239361f4",
+      "id": "e663021c6683ab773287d339",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-22T16:00:00Z",
-      "endUtc": "2026-12-22T20:00:00Z",
+      "startUtc": "2026-12-22T17:00:00Z",
+      "endUtc": "2026-12-22T21:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -3000,11 +2822,11 @@
       "matchEligible": true
     },
     {
-      "id": "be41e33e16bfffe031bb2a89",
+      "id": "21337b4d97bebd6b715b275d",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-22T16:00:00Z",
-      "endUtc": "2026-12-22T20:00:00Z",
+      "startUtc": "2026-12-22T17:00:00Z",
+      "endUtc": "2026-12-22T21:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -3158,60 +2980,6 @@
       "matchEligible": true
     },
     {
-      "id": "d51d616eb8430fc2a27203ea",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-22T20:00:00Z",
-      "endUtc": "2026-12-23T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "167ec5d5edc27d51d64e5ce7",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-22T20:00:00Z",
-      "endUtc": "2026-12-23T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9cf9a54dc1d013dc8a35faa2",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-22T20:00:00Z",
-      "endUtc": "2026-12-23T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "355ea32c8f1a5acb3f314921",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -3227,6 +2995,60 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8a99f9aaa5fa4796555aba0f",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-22T21:00:00Z",
+      "endUtc": "2026-12-23T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5e4b355f8c6a8eb6c597df31",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-22T21:00:00Z",
+      "endUtc": "2026-12-23T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b9e5fc183737f9c45ff2b323",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-22T21:00:00Z",
+      "endUtc": "2026-12-23T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -3354,11 +3176,28 @@
       "matchEligible": true
     },
     {
-      "id": "4461438c1fd3b21a95555dad",
-      "channelId": "SkySport251.it",
+      "id": "0c3a9f983252e4cf8a7b97a1",
+      "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2026-12-23T00:00:00Z",
-      "endUtc": "2026-12-23T04:00:00Z",
+      "endUtc": "2026-12-23T01:00:00Z",
+      "title": "Premier League Review",
+      "subtitle": "",
+      "description": "Si e' conclusa la giornata di Premier League. Riviviamo insieme emozioni e sorprese attraverso i gol e i protagonisti.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1e2334e36698ebea839d0009",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-23T01:00:00Z",
+      "endUtc": "2026-12-23T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -3372,11 +3211,11 @@
       "matchEligible": true
     },
     {
-      "id": "b884cca0942d7f181251b606",
+      "id": "2e18036a01ae0231e4deb7ff",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-23T00:00:00Z",
-      "endUtc": "2026-12-23T04:00:00Z",
+      "startUtc": "2026-12-23T01:00:00Z",
+      "endUtc": "2026-12-23T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -3390,11 +3229,11 @@
       "matchEligible": true
     },
     {
-      "id": "e9ccca21c2d9d2ea15b05836",
+      "id": "fb24086e60106e3b8e3ad541",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-23T00:00:00Z",
-      "endUtc": "2026-12-23T04:00:00Z",
+      "startUtc": "2026-12-23T01:00:00Z",
+      "endUtc": "2026-12-23T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -3402,23 +3241,6 @@
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "0c3a9f983252e4cf8a7b97a1",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2026-12-23T00:00:00Z",
-      "endUtc": "2026-12-23T01:00:00Z",
-      "title": "Premier League Review",
-      "subtitle": "",
-      "description": "Si e' conclusa la giornata di Premier League. Riviviamo insieme emozioni e sorprese attraverso i gol e i protagonisti.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -3537,11 +3359,11 @@
       "matchEligible": true
     },
     {
-      "id": "aeb3293d68a73906b8e868f1",
+      "id": "cfc470349b898a07a356ef29",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-23T04:00:00Z",
-      "endUtc": "2026-12-23T08:00:00Z",
+      "startUtc": "2026-12-23T05:00:00Z",
+      "endUtc": "2026-12-23T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -3555,11 +3377,11 @@
       "matchEligible": true
     },
     {
-      "id": "cbfcad677159808b1a426bcd",
+      "id": "d43fa6934325b8c910048b42",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-23T04:00:00Z",
-      "endUtc": "2026-12-23T08:00:00Z",
+      "startUtc": "2026-12-23T05:00:00Z",
+      "endUtc": "2026-12-23T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -3573,11 +3395,11 @@
       "matchEligible": true
     },
     {
-      "id": "bc9074db6e708265efe36e74",
+      "id": "135350c8600e8831a92a4441",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-23T04:00:00Z",
-      "endUtc": "2026-12-23T08:00:00Z",
+      "startUtc": "2026-12-23T05:00:00Z",
+      "endUtc": "2026-12-23T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -3735,11 +3557,30 @@
       "matchEligible": true
     },
     {
-      "id": "e5ae76064ce2c27a75066b82",
+      "id": "163bec3eff8021ce299fd271",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-23T08:30:00Z",
+      "endUtc": "2026-12-23T10:15:00Z",
+      "title": "Frosinone - Lazio Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ae797d686aa5559b7696a44c",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-23T08:00:00Z",
-      "endUtc": "2026-12-23T12:00:00Z",
+      "startUtc": "2026-12-23T09:00:00Z",
+      "endUtc": "2026-12-23T13:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -3753,11 +3594,11 @@
       "matchEligible": true
     },
     {
-      "id": "9c3c4fbdcd49e0414bd062ff",
+      "id": "9a43cd7cf37ac2cd37152bd4",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-23T08:00:00Z",
-      "endUtc": "2026-12-23T12:00:00Z",
+      "startUtc": "2026-12-23T09:00:00Z",
+      "endUtc": "2026-12-23T13:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -3771,11 +3612,11 @@
       "matchEligible": true
     },
     {
-      "id": "c6bd60e8c309828ed3a006d3",
+      "id": "2ba9bf64a4d6506807d6646e",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-23T08:00:00Z",
-      "endUtc": "2026-12-23T12:00:00Z",
+      "startUtc": "2026-12-23T09:00:00Z",
+      "endUtc": "2026-12-23T13:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -3836,6 +3677,25 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "abd52227e6bceabe8543e91f",
+      "channelId": "SkySportNBA.it",
+      "source": "it",
+      "startUtc": "2026-12-23T09:45:00Z",
+      "endUtc": "2026-12-23T10:15:00Z",
+      "title": "Ep.13 Basket Room Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
       ],
       "competitions": [
         "serie-a"
@@ -3933,53 +3793,16 @@
       "matchEligible": true
     },
     {
-      "id": "11067e578ccc84b20841e993",
-      "channelId": "SkySport251.it",
+      "id": "423dc21bd189b411f3ddcd4b",
+      "channelId": "SkySport24.it",
       "source": "it",
       "startUtc": "2026-12-23T12:00:00Z",
-      "endUtc": "2026-12-23T16:00:00Z",
-      "title": "No Game Today",
+      "endUtc": "2026-12-23T12:30:00Z",
+      "title": "Il Calcio e' Servito",
       "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "description": "",
       "categories": [
         "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "e757bfdcd7e7b3bd0b3cd37a",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-23T12:00:00Z",
-      "endUtc": "2026-12-23T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d9104b1d31c0ee663d7d0e5a",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-23T12:00:00Z",
-      "endUtc": "2026-12-23T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -4004,18 +3827,71 @@
       "matchEligible": true
     },
     {
-      "id": "1ba6e795c6aca33fccff8c79",
-      "channelId": "Rai2.it",
+      "id": "cc7004d78c1b61a4d52a661d",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-23T12:30:00Z",
+      "endUtc": "2026-12-23T13:00:00Z",
+      "title": "Il calcio e' servito calciomercato",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d9520f63de4bb2165a4e3161",
+      "channelId": "SkySport251.it",
       "source": "it",
       "startUtc": "2026-12-23T13:00:00Z",
-      "endUtc": "2026-12-23T14:30:00Z",
-      "title": "Natale a Notting Hill",
+      "endUtc": "2026-12-23T17:00:00Z",
+      "title": "No Game Today",
       "subtitle": "",
-      "description": "Graham Savoy, celebre stella del calcio, ha sempre messo lo sport al primo posto, trascurando l'amore. Tuttavia, durante le vacanze di Natale, il suo ritorno a casa a Notting Hill lo porta a cambiare prospettiva, soprattutto dopo aver incontrato l’unica persona che non ha la minima idea di chi lui sia.",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
       "categories": [
-        "Film",
-        "Commedia",
-        "Romance"
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c64305e361de786c556cb0b4",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-23T13:00:00Z",
+      "endUtc": "2026-12-23T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1193da9d35d4ae155dbc2ae6",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-23T13:00:00Z",
+      "endUtc": "2026-12-23T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -4092,56 +3968,21 @@
       "matchEligible": false
     },
     {
-      "id": "ca06d101e707a6e67a10b447",
-      "channelId": "SkySport251.it",
+      "id": "eca55d2d506cf1b8250b96eb",
+      "channelId": "SkySportMax.it",
       "source": "it",
-      "startUtc": "2026-12-23T16:00:00Z",
-      "endUtc": "2026-12-23T20:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2026-12-23T15:30:00Z",
+      "endUtc": "2026-12-23T17:30:00Z",
+      "title": "Genoa - Udinese Serie A",
       "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "description": "",
       "categories": [
         "Sport",
-        "Calcio",
         "Sports"
       ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b51b2be92ac282a3f79c1fdc",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-23T16:00:00Z",
-      "endUtc": "2026-12-23T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
+      "competitions": [
+        "serie-a"
       ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "850fb1d48f1adeaf1550c0a7",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-23T16:00:00Z",
-      "endUtc": "2026-12-23T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -4178,6 +4019,60 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ca46592925d6415882caab59",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-23T17:00:00Z",
+      "endUtc": "2026-12-23T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b7d892a254ee1a0084886cdf",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-23T17:00:00Z",
+      "endUtc": "2026-12-23T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0074f53097a08706bd2b995c",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-23T17:00:00Z",
+      "endUtc": "2026-12-23T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -4341,60 +4236,6 @@
       "matchEligible": true
     },
     {
-      "id": "c8658437ae98ddfa6d926775",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-23T20:00:00Z",
-      "endUtc": "2026-12-24T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "e9631ae065d345aae7b90454",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-23T20:00:00Z",
-      "endUtc": "2026-12-24T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2e474da184dbbfd59d9982b6",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-23T20:00:00Z",
-      "endUtc": "2026-12-24T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "a9f23c318bcedcea802f36ee",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -4410,6 +4251,60 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4f8300d146ba118d02ee2df8",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-23T21:00:00Z",
+      "endUtc": "2026-12-24T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1c88a2d8449b640f95951ed8",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-23T21:00:00Z",
+      "endUtc": "2026-12-24T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "57b2e7664e7cda9ff36d0fc0",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-23T21:00:00Z",
+      "endUtc": "2026-12-24T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -4556,11 +4451,30 @@
       "matchEligible": true
     },
     {
-      "id": "30fe6f900fe1bf707afeed57",
-      "channelId": "SkySport251.it",
+      "id": "41b1ac246f379be7dce413d7",
+      "channelId": "SkySportNBA.it",
       "source": "it",
       "startUtc": "2026-12-24T00:00:00Z",
-      "endUtc": "2026-12-24T04:00:00Z",
+      "endUtc": "2026-12-24T00:30:00Z",
+      "title": "Ep.13 Basket Room Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2ce685b6e2b2ad9aea584e8b",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-24T01:00:00Z",
+      "endUtc": "2026-12-24T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -4574,11 +4488,11 @@
       "matchEligible": true
     },
     {
-      "id": "5fb935bcdd722c60fc86d568",
+      "id": "26d997c559e522cd686dd1b5",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-24T00:00:00Z",
-      "endUtc": "2026-12-24T04:00:00Z",
+      "startUtc": "2026-12-24T01:00:00Z",
+      "endUtc": "2026-12-24T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -4592,11 +4506,11 @@
       "matchEligible": true
     },
     {
-      "id": "18428929ce603b4a31c7167c",
+      "id": "d299fa5dcd6069aa7b7e9487",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-24T00:00:00Z",
-      "endUtc": "2026-12-24T04:00:00Z",
+      "startUtc": "2026-12-24T01:00:00Z",
+      "endUtc": "2026-12-24T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -4623,6 +4537,25 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "983c3a19008b699f2e9709b6",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-24T01:00:00Z",
+      "endUtc": "2026-12-24T03:00:00Z",
+      "title": "Inter - VfB Stoccarda UEFA Champions League",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -4767,11 +4700,11 @@
       "matchEligible": true
     },
     {
-      "id": "f34d1eed9868a00a34fb9b32",
+      "id": "0d35504e99aaae68f64a33a9",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-24T04:00:00Z",
-      "endUtc": "2026-12-24T08:00:00Z",
+      "startUtc": "2026-12-24T05:00:00Z",
+      "endUtc": "2026-12-24T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -4785,11 +4718,11 @@
       "matchEligible": true
     },
     {
-      "id": "35ac1d2c09506e3aa7b16981",
+      "id": "ec5a234b05b8e933fbaf1d35",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-24T04:00:00Z",
-      "endUtc": "2026-12-24T08:00:00Z",
+      "startUtc": "2026-12-24T05:00:00Z",
+      "endUtc": "2026-12-24T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -4803,11 +4736,11 @@
       "matchEligible": true
     },
     {
-      "id": "8d8d66da16207d1fdd23da96",
+      "id": "9c4cdda3c9497494e1938679",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-24T04:00:00Z",
-      "endUtc": "2026-12-24T08:00:00Z",
+      "startUtc": "2026-12-24T05:00:00Z",
+      "endUtc": "2026-12-24T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -4942,60 +4875,6 @@
       "matchEligible": true
     },
     {
-      "id": "9fbd02078d33993109b5b096",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-24T08:00:00Z",
-      "endUtc": "2026-12-24T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "020421edf9d410fb52439278",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-24T08:00:00Z",
-      "endUtc": "2026-12-24T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2a6327c081d4072d470cd1db",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-24T08:00:00Z",
-      "endUtc": "2026-12-24T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "667903466e45480270cc5089",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -5026,6 +4905,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f6b2ddb0f7470bd02016c5ff",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-24T09:00:00Z",
+      "endUtc": "2026-12-24T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "48c40e98949c47959ba3a92c",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-24T09:00:00Z",
+      "endUtc": "2026-12-24T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "88c808e555f0cf36b5a31db3",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-24T09:00:00Z",
+      "endUtc": "2026-12-24T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -5189,60 +5122,6 @@
       "matchEligible": true
     },
     {
-      "id": "c9fc0e6c46dfdf20971750c0",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-24T12:00:00Z",
-      "endUtc": "2026-12-24T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "77dfbcaadf1cb873ee94d84a",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-24T12:00:00Z",
-      "endUtc": "2026-12-24T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "8fd3ebee0e609c63d423a500",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-24T12:00:00Z",
-      "endUtc": "2026-12-24T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "11cd635fb134239406e8f19c",
       "channelId": "SkySportArena.it",
       "source": "it",
@@ -5288,6 +5167,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "18c822228920b3a3f9070f40",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-24T13:00:00Z",
+      "endUtc": "2026-12-24T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "014ef4946cef6f4cf47ffd12",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-24T13:00:00Z",
+      "endUtc": "2026-12-24T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4f617fd6f75913d0f349589f",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-24T13:00:00Z",
+      "endUtc": "2026-12-24T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -5487,60 +5420,6 @@
       "matchEligible": true
     },
     {
-      "id": "421ab8afb127a14787f35f12",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-24T16:00:00Z",
-      "endUtc": "2026-12-24T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "86988786f9c236e2f5e2a069",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-24T16:00:00Z",
-      "endUtc": "2026-12-24T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7dbe5a727a533639dd4519f3",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-24T16:00:00Z",
-      "endUtc": "2026-12-24T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "2801349b5da7039cf9f0468e",
       "channelId": "ZONADAZN.it",
       "source": "it",
@@ -5569,6 +5448,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e2146d79734ad4ca3ccd2aa5",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-24T17:00:00Z",
+      "endUtc": "2026-12-24T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a1c4cb1fb8f9c27bc533623d",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-24T17:00:00Z",
+      "endUtc": "2026-12-24T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "aa842cedb80a7c80bc34a1f3",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-24T17:00:00Z",
+      "endUtc": "2026-12-24T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -5734,60 +5667,6 @@
       "matchEligible": true
     },
     {
-      "id": "f84757e8bf999a397cd61c5b",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-24T20:00:00Z",
-      "endUtc": "2026-12-25T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "927b9bc0c826cffe092e6065",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-24T20:00:00Z",
-      "endUtc": "2026-12-25T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2c82e64329ea34e6d2eb9b41",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-24T20:00:00Z",
-      "endUtc": "2026-12-25T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "4506366fbbbcb1821cacf0f5",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -5835,6 +5714,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7d26018756c779cd1b2d49dd",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-24T21:00:00Z",
+      "endUtc": "2026-12-25T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5407e270e5eb9678ef8c08b6",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-24T21:00:00Z",
+      "endUtc": "2026-12-25T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "25f1873f48f9a18613f3f75c",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-24T21:00:00Z",
+      "endUtc": "2026-12-25T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -5983,11 +5916,28 @@
       "matchEligible": true
     },
     {
-      "id": "58dc16bab02808f44bbb1cb0",
+      "id": "a15df7b88f09a9096ade006f",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-25T00:30:00Z",
+      "endUtc": "2026-12-25T01:00:00Z",
+      "title": "Ep.30",
+      "subtitle": "",
+      "description": "S2026 E30\n... Ep.30 24/12/2026 Premier League Stories. - Premier League Stories.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cb1853b3554c37483b93cc30",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-25T00:00:00Z",
-      "endUtc": "2026-12-25T04:00:00Z",
+      "startUtc": "2026-12-25T01:00:00Z",
+      "endUtc": "2026-12-25T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -6001,11 +5951,11 @@
       "matchEligible": true
     },
     {
-      "id": "d0df122c2721fd5351e68595",
+      "id": "29237e20d0ca3e286d80f7af",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-25T00:00:00Z",
-      "endUtc": "2026-12-25T04:00:00Z",
+      "startUtc": "2026-12-25T01:00:00Z",
+      "endUtc": "2026-12-25T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -6019,11 +5969,11 @@
       "matchEligible": true
     },
     {
-      "id": "a2336977a01cec9859a4552a",
+      "id": "865ec18bc34b9dddc4b901c6",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-25T00:00:00Z",
-      "endUtc": "2026-12-25T04:00:00Z",
+      "startUtc": "2026-12-25T01:00:00Z",
+      "endUtc": "2026-12-25T05:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -6031,23 +5981,6 @@
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a15df7b88f09a9096ade006f",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2026-12-25T00:30:00Z",
-      "endUtc": "2026-12-25T01:00:00Z",
-      "title": "Ep.30",
-      "subtitle": "",
-      "description": "S2026 E30\n... Ep.30 24/12/2026 Premier League Stories. - Premier League Stories.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -6128,11 +6061,11 @@
       "matchEligible": true
     },
     {
-      "id": "9b252216b9e1e9bf6e3e8e8c",
+      "id": "7e599bfda3a067529918c7d9",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-25T04:00:00Z",
-      "endUtc": "2026-12-25T08:00:00Z",
+      "startUtc": "2026-12-25T05:00:00Z",
+      "endUtc": "2026-12-25T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -6146,11 +6079,11 @@
       "matchEligible": true
     },
     {
-      "id": "6ee11ced40d232f2449f4688",
+      "id": "32b40e4325556d6e3f262e1e",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-25T04:00:00Z",
-      "endUtc": "2026-12-25T08:00:00Z",
+      "startUtc": "2026-12-25T05:00:00Z",
+      "endUtc": "2026-12-25T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -6164,11 +6097,11 @@
       "matchEligible": true
     },
     {
-      "id": "8fd2a8b1344241e1e1b67a59",
+      "id": "ea6b3661bd82216ee51e978a",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-25T04:00:00Z",
-      "endUtc": "2026-12-25T08:00:00Z",
+      "startUtc": "2026-12-25T05:00:00Z",
+      "endUtc": "2026-12-25T09:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -6368,11 +6301,28 @@
       "matchEligible": true
     },
     {
-      "id": "492a63152f764ea03f211562",
+      "id": "46746124746c30459b28b6e5",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-25T08:45:00Z",
+      "endUtc": "2026-12-25T09:45:00Z",
+      "title": "Pistole e Palloni",
+      "subtitle": "",
+      "description": "S1 E2\n... e maledetta. - La storia di un gruppo stravagante, che giocava a calcio e con le pistole nel contesto di forti contrasti sociali della Roma violenta degli anni '70.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b4747e69846fff3dede8a632",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-25T08:00:00Z",
-      "endUtc": "2026-12-25T12:00:00Z",
+      "startUtc": "2026-12-25T09:00:00Z",
+      "endUtc": "2026-12-25T13:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
@@ -6386,11 +6336,11 @@
       "matchEligible": true
     },
     {
-      "id": "55b1eae757fda134adcd9a90",
+      "id": "f6b37de4c3781c7853262723",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-25T08:00:00Z",
-      "endUtc": "2026-12-25T12:00:00Z",
+      "startUtc": "2026-12-25T09:00:00Z",
+      "endUtc": "2026-12-25T13:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
@@ -6404,11 +6354,11 @@
       "matchEligible": true
     },
     {
-      "id": "711247e2dbdc105cd016fe25",
+      "id": "ce64b51fceb74564256466dd",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-25T08:00:00Z",
-      "endUtc": "2026-12-25T12:00:00Z",
+      "startUtc": "2026-12-25T09:00:00Z",
+      "endUtc": "2026-12-25T13:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
@@ -6416,23 +6366,6 @@
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "46746124746c30459b28b6e5",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2026-12-25T08:45:00Z",
-      "endUtc": "2026-12-25T09:45:00Z",
-      "title": "Pistole e Palloni",
-      "subtitle": "",
-      "description": "S1 E2\n... e maledetta. - La storia di un gruppo stravagante, che giocava a calcio e con le pistole nel contesto di forti contrasti sociali della Roma violenta degli anni '70.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -6566,60 +6499,6 @@
       "matchEligible": true
     },
     {
-      "id": "81cd112f409824bbecd655cb",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-25T12:00:00Z",
-      "endUtc": "2026-12-25T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b3aa45ffe4c6b592dd57b2bb",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-25T12:00:00Z",
-      "endUtc": "2026-12-25T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "242bcb916c77b41801493bb2",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-25T12:00:00Z",
-      "endUtc": "2026-12-25T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "c4dc598e21ca6c39c1bd28a5",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -6652,6 +6531,60 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b77e982b410d20a6b953ccd5",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-25T13:00:00Z",
+      "endUtc": "2026-12-25T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fe04a33d08500b97c70a3bb3",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-25T13:00:00Z",
+      "endUtc": "2026-12-25T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bc82c2b93c8fabb65fc4ec75",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-25T13:00:00Z",
+      "endUtc": "2026-12-25T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -6728,60 +6661,6 @@
       "matchEligible": true
     },
     {
-      "id": "769580744d0d2d4aefababe4",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-25T16:00:00Z",
-      "endUtc": "2026-12-25T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "1e1beeae7fa8abe60fda0f5f",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-25T16:00:00Z",
-      "endUtc": "2026-12-25T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9c87c6204306f51e93fdd44f",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-25T16:00:00Z",
-      "endUtc": "2026-12-25T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "356ca24b16bfc07f787e4f74",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -6812,6 +6691,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f53c50bd1261229865158302",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-25T17:00:00Z",
+      "endUtc": "2026-12-25T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ec4ff95002c0e7a90ce62bb0",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-25T17:00:00Z",
+      "endUtc": "2026-12-25T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "73e8257700f3d72b7ed7db6c",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-25T17:00:00Z",
+      "endUtc": "2026-12-25T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -6998,60 +6931,6 @@
       "matchEligible": true
     },
     {
-      "id": "bc3b6005eb5d61503e7807c6",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-25T20:00:00Z",
-      "endUtc": "2026-12-26T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "6d864b19b3b8e4543e9f1668",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-25T20:00:00Z",
-      "endUtc": "2026-12-26T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "19de758c6b91447a25c72f24",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-25T20:00:00Z",
-      "endUtc": "2026-12-26T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "b5bab37b65ce1d386948631e",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -7084,6 +6963,60 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9d9571cae8237b5b89940b77",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-25T21:00:00Z",
+      "endUtc": "2026-12-26T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "886605252fc5d2d27dff40cf",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-25T21:00:00Z",
+      "endUtc": "2026-12-26T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "132e61b99a74d3431de52def",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-25T21:00:00Z",
+      "endUtc": "2026-12-26T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -7196,60 +7129,6 @@
       "matchEligible": true
     },
     {
-      "id": "04b8fbf8708da921067b7adb",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-26T00:00:00Z",
-      "endUtc": "2026-12-26T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3bb5cf64d827f3dcf57d3b11",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-26T00:00:00Z",
-      "endUtc": "2026-12-26T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2caef258c91d7f3b6d9978a6",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-26T00:00:00Z",
-      "endUtc": "2026-12-26T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "398b10627f4bbfaa3a9ec2dd",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -7278,6 +7157,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ca5e4e69fa076e6f4d2f8b74",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-26T01:00:00Z",
+      "endUtc": "2026-12-26T05:00:00Z",
+      "title": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fe887028f0130c8d60e0a27b",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-26T01:00:00Z",
+      "endUtc": "2026-12-26T05:00:00Z",
+      "title": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "008114b31d0a87d9a005b5e6",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-26T01:00:00Z",
+      "endUtc": "2026-12-26T05:00:00Z",
+      "title": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -7390,12 +7323,12 @@
       "matchEligible": true
     },
     {
-      "id": "340839e9a2c028592ee94c79",
+      "id": "54c8b29840e33d3a417ef727",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2026-12-26T04:00:00Z",
-      "endUtc": "2026-12-26T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2026-12-26T05:00:00Z",
+      "endUtc": "2026-12-26T09:00:00Z",
+      "title": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
       "subtitle": "",
       "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
       "categories": [
@@ -7408,12 +7341,12 @@
       "matchEligible": true
     },
     {
-      "id": "5fae69c96011a133abd3225a",
+      "id": "af2366802b26fa4d1291f074",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2026-12-26T04:00:00Z",
-      "endUtc": "2026-12-26T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2026-12-26T05:00:00Z",
+      "endUtc": "2026-12-26T09:00:00Z",
+      "title": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
       "subtitle": "",
       "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
       "categories": [
@@ -7426,12 +7359,12 @@
       "matchEligible": true
     },
     {
-      "id": "de62ae2997a470c8638b8e81",
+      "id": "b284cbe7d2a7658324de9121",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2026-12-26T04:00:00Z",
-      "endUtc": "2026-12-26T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2026-12-26T05:00:00Z",
+      "endUtc": "2026-12-26T09:00:00Z",
+      "title": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
       "subtitle": "",
       "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
       "categories": [
@@ -7516,60 +7449,6 @@
       "matchEligible": true
     },
     {
-      "id": "6511b7d1684fa842a77c3868",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-26T08:00:00Z",
-      "endUtc": "2026-12-26T12:00:00Z",
-      "title": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5de195b248b72f5e6fe0b703",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-26T08:00:00Z",
-      "endUtc": "2026-12-26T12:00:00Z",
-      "title": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "ebe44f14d40013c86de0c3fd",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-26T08:00:00Z",
-      "endUtc": "2026-12-26T12:00:00Z",
-      "title": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "b7bd07779bdd1ce0197364ef",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -7598,6 +7477,60 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b5a39761a79a425435b601c7",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-26T09:00:00Z",
+      "endUtc": "2026-12-26T13:00:00Z",
+      "title": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f1d084d8afdaf75573730523",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-26T09:00:00Z",
+      "endUtc": "2026-12-26T13:00:00Z",
+      "title": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "afb1332c08b04cc0baa24ef9",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-26T09:00:00Z",
+      "endUtc": "2026-12-26T13:00:00Z",
+      "title": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -7676,60 +7609,6 @@
       "matchEligible": true
     },
     {
-      "id": "9901a79fc77a2e37333d5361",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-26T12:00:00Z",
-      "endUtc": "2026-12-26T14:30:00Z",
-      "title": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2bb7aea1693bc8da0cf1a7b5",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-26T12:00:00Z",
-      "endUtc": "2026-12-26T14:30:00Z",
-      "title": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "8f307146de31261d4a09f7be",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-26T12:00:00Z",
-      "endUtc": "2026-12-26T14:30:00Z",
-      "title": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "a8ec8ee6c599d48518016b54",
       "channelId": "ZONADAZN.it",
       "source": "it",
@@ -7780,6 +7659,60 @@
       ],
       "competitions": [],
       "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "eca671501a8bb620041b067e",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-26T13:00:00Z",
+      "endUtc": "2026-12-26T14:30:00Z",
+      "title": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b23b28d5012e8d3f583c10d7",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-26T13:00:00Z",
+      "endUtc": "2026-12-26T14:30:00Z",
+      "title": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0e6b68113564083ef6c9f721",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-26T13:00:00Z",
+      "endUtc": "2026-12-26T14:30:00Z",
+      "title": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
       "matchEligible": true
     },
     {
@@ -8282,6 +8215,958 @@
       "title": "Ep.3",
       "subtitle": "",
       "description": "S2026 E3\nLo Scudetto per gli Immortali - L'apoteosi finale con immagini inedite davanti ai 70mila del Comunale. L'omaggio al Grande Torino e la salita a Superga per lo scudetto.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e73d36347bd96108e0cc1fe8",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T00:00:00Z",
+      "endUtc": "2026-12-27T01:45:00Z",
+      "title": "Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026",
+      "subtitle": "",
+      "description": "S2026 E48 — Genoa - Udinese\nEntrambe reduci da un ko rispettivamente contro Atalanta e Frosinone. Udinese sempre ultima con un solo successo nelle ultime 5 sfide a Genova, 2 ko e 2 pari. TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0404fa427a4fc179203970c8",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T00:15:00Z",
+      "endUtc": "2026-12-27T00:30:00Z",
+      "title": "La dinastia di Sir Alex",
+      "subtitle": "",
+      "description": "S2022 E1\nSir Alex Ferguson e' l'uomo che ha rivoluzionato la storia del Manchester Utd e della Premier League. Ma tutto e' iniziato con una rimonta leggendaria contro lo Sheffield Wednesday.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a600eacee23ce2a41082cf97",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T00:45:00Z",
+      "endUtc": "2026-12-27T01:15:00Z",
+      "title": "Liverpool, Football and Music",
+      "subtitle": "",
+      "description": "S2026 E2\n... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b4a4bbfa4ea84332bc178a6e",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T01:15:00Z",
+      "endUtc": "2026-12-27T01:30:00Z",
+      "title": "Tutti I Gol Di Shevchenko In Champions League",
+      "subtitle": "",
+      "description": "E91\n... Champions League. - Tutti i gol di Andriy Shevchenko in Champions League con le 3 maglie di club con cui ha giocato: Dinamo Kiev, Milan e Chelsea. Il Pallone d'oro 2004 ha alzato la coppa nel 2003.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "93a82d930f4a42054c9a5b36",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T01:30:00Z",
+      "endUtc": "2026-12-27T02:30:00Z",
+      "title": "Ep.8",
+      "subtitle": "",
+      "description": "S2026 E8\n... Magazine. - Notizie, interviste e analisi delle squadre di Europa League e Conference League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "416566a559771c73e014e77a",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T02:30:00Z",
+      "endUtc": "2026-12-27T04:30:00Z",
+      "title": "Tottenham - Bournemouth",
+      "subtitle": "",
+      "description": "S2026 E164\nDal Tottenham Hotspur Stadium di Londra, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "87310567e85858a39aad5ae6",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T03:30:00Z",
+      "endUtc": "2026-12-27T04:30:00Z",
+      "title": "Il processo di Biscardi del 27 Febbraio 1995",
+      "subtitle": "",
+      "description": "S1 E1 — Il Processo del 27 Febbraio 1995\n... processo di Biscardi. - In questa puntata del celebre programma di Aldo Biscardi, Maurizio Mosca, Vittorio Sgarbi e Pasquale Squitieri diedero vita ad uno dei momenti 'legend' piu' divertenti di sempre in tv...",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1850af8362b83179885a9064",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T04:30:00Z",
+      "endUtc": "2026-12-27T04:45:00Z",
+      "title": "Kakà: tutti i gol in Champions League",
+      "subtitle": "",
+      "description": "La magia col Celtic, la storica doppietta di Old Trafford fino all'ultima perla contro l'Atletico: riviviamo tutti i gol di Kaka' in Champions League con le maglie di Milan e Real Madrid.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e1524cb43dcdff1f361e15ee",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T04:30:00Z",
+      "endUtc": "2026-12-27T05:00:00Z",
+      "title": "Lo sbarco del fenomeno: Ronnie e l'Inter",
+      "subtitle": "",
+      "description": "S1 E8\n... l'Inter 90/10. - Dal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "262e7d87bf210679b7f04492",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T04:45:00Z",
+      "endUtc": "2026-12-27T05:00:00Z",
+      "title": "Tutti i gol di Del Piero in Champions",
+      "subtitle": "",
+      "description": "Una compilation di gol indimenticabili: riviviamo insieme le 42 reti che la bandiera della Juventus Alessandro Del Piero ha segnato in Champions League nel corso della sua carriera.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9c61915ba6020a652083b0ac",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T05:00:00Z",
+      "endUtc": "2026-12-27T06:45:00Z",
+      "title": "Milan - Inter",
+      "subtitle": "",
+      "description": "S2026 E93\nMilan a -7 dopo il primo ko, 2-4 contro il Bologna. Inter in vetta e ancora imbattuta. I nerazzurri non vincono in assoluto da 7 derby, 5 sconfitte e 2 pari. TC: Borghi-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6339236b66421cef3d3a2462",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T05:00:00Z",
+      "endUtc": "2026-12-27T07:00:00Z",
+      "title": "Aston Villa - Leeds United",
+      "subtitle": "",
+      "description": "S2026 E163\n... League. - Dal Villa Park di Birmingham, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8c31666cfd72d8a701cd1213",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T05:00:00Z",
+      "endUtc": "2026-12-27T07:00:00Z",
+      "title": "Roma - Feyenoord",
+      "subtitle": "",
+      "description": "S2021\nUltima finale dei giallorossi nel 1991 in coppa UEFA, persa contro l'Inter. Roma imbattuta nei 2 precedenti di Europa League del 2015, 1 vittoria e 1 pari. TC: Gentile-Bergomi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b01350e088f4c919693cb042",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-27T05:00:00Z",
+      "endUtc": "2026-12-27T11:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "de666d7df5d93521994b1d74",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T06:45:00Z",
+      "endUtc": "2026-12-27T08:30:00Z",
+      "title": "Roma - Juventus",
+      "subtitle": "",
+      "description": "S2026 E155\nGiallorossi reduci da 2 ko, Bologna e Lazio. La Juve viene dal ko con il Monza, il 2^ in 3 giornate. Una vittoria a testa e 4 pari nelle ultime 6 all'Olimpico. TC: Zancan-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5cccc917c8e4c55bef113766",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T07:00:00Z",
+      "endUtc": "2026-12-27T07:30:00Z",
+      "title": "Liverpool, Football and Music",
+      "subtitle": "",
+      "description": "S2026 E2\n... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3a502936328d9359cf036c77",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T07:00:00Z",
+      "endUtc": "2026-12-27T07:30:00Z",
+      "title": "Milito",
+      "subtitle": "",
+      "description": "S2 E1\nDal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0b284188e59c30a67d6e4685",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-27T07:00:00Z",
+      "endUtc": "2026-12-27T09:30:00Z",
+      "title": "Fiorentina - Bologna",
+      "subtitle": "",
+      "description": "S2026 E152\nSerie A - 16a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "307c96416698dedc92c5bf00",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T07:30:00Z",
+      "endUtc": "2026-12-27T07:45:00Z",
+      "title": "Tutti i gol di Del Piero in Champions",
+      "subtitle": "",
+      "description": "Una compilation di gol indimenticabili: riviviamo insieme le 42 reti che la bandiera della Juventus Alessandro Del Piero ha segnato in Champions League nel corso della sua carriera.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8592129409a99d7a4cbfcc13",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T08:15:00Z",
+      "endUtc": "2026-12-27T08:45:00Z",
+      "title": "Noir Marsigliese",
+      "subtitle": "",
+      "description": "S2 E5\nDal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0b325500f0b55156cf173e8f",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T08:30:00Z",
+      "endUtc": "2026-12-27T10:15:00Z",
+      "title": "Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026",
+      "subtitle": "",
+      "description": "S2026 E48 — Genoa - Udinese\nEntrambe reduci da un ko rispettivamente contro Atalanta e Frosinone. Udinese sempre ultima con un solo successo nelle ultime 5 sfide a Genova, 2 ko e 2 pari. TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "445bd893ba6c48917b744905",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T08:45:00Z",
+      "endUtc": "2026-12-27T10:30:00Z",
+      "title": "Tottenham - Bournemouth",
+      "subtitle": "",
+      "description": "S2026 E164\nDal Tottenham Hotspur Stadium di Londra, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5482a051e6c3ec8b851cb88c",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-27T09:30:00Z",
+      "endUtc": "2026-12-27T11:50:00Z",
+      "title": "Lecce - Inter - Stag. 2026 Ep. 16a g. - Lecce - Inter",
+      "subtitle": "",
+      "description": "S2026 — Bologna - Lazio\nSerie A - 16a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6d8166d374560a9c5a5fb309",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T10:15:00Z",
+      "endUtc": "2026-12-27T12:00:00Z",
+      "title": "Frosinone - Lazio",
+      "subtitle": "",
+      "description": "S2026 E151\nCiociari sesti con 7 punti nelle ultime 3. Lazio sempre in vetta e imbattuta. + 5 su Inter e Milan. Non ha mai perso a Frosinone, 2 vittorie e un pareggio. TC: Gentile-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3f76dc4d8b7144f3801ecdfd",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T10:30:00Z",
+      "endUtc": "2026-12-27T12:30:00Z",
+      "title": "Newcastle - Manchester City",
+      "subtitle": "",
+      "description": "S2026 E169\n... League. - Dal St. James' Park a Newcastle upon Tyne, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8cdcbf38a18f4065a983cd49",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-27T11:00:00Z",
+      "endUtc": "2026-12-27T17:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ee6e32823f35fdbfcc8a01ac",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T12:15:00Z",
+      "endUtc": "2026-12-27T12:30:00Z",
+      "title": "Gli invincibili",
+      "subtitle": "",
+      "description": "S2022 E3\n2003/2004: l'Arsenal e' la prima squadra a concludere da imbattuta una stagione di Premier League. Gli uomini di Wenger diventano gli \"Invincibili\".",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "50f391a76a27d4cbc9a4546e",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T12:30:00Z",
+      "endUtc": "2026-12-27T13:00:00Z",
+      "title": "Liverpool, Football and Music",
+      "subtitle": "",
+      "description": "S2026 E2\n... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fd3db234d346fe3f4f5e279d",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T12:30:00Z",
+      "endUtc": "2026-12-27T13:00:00Z",
+      "title": "Batistuta",
+      "subtitle": "",
+      "description": "S2 E4\nDal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "696daf3a2d2c5c14786b215b",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T14:00:00Z",
+      "endUtc": "2026-12-27T16:00:00Z",
+      "title": "Coventry City - Chelsea",
+      "subtitle": "",
+      "description": "S2026 E170\n... Premier League. - Dalla Coventry Building Society Arena di Coventry, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "866fb16b21b8fa39f002174c",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T14:00:00Z",
+      "endUtc": "2026-12-27T16:00:00Z",
+      "title": "Coventry City - Chelsea",
+      "subtitle": "",
+      "description": "S2026 E170\n... Premier League. - Dalla Coventry Building Society Arena di Coventry, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "8ed20a8f0a708b9c107d06ad",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T16:00:00Z",
+      "endUtc": "2026-12-27T16:30:00Z",
+      "title": "Hapoel Beer Sheva - Juventus",
+      "subtitle": "",
+      "description": "S2026 E46\n... Europa League. - Nessun precedente. Hapoel Beer Sheva con un solo punto, 0-0 con la Dinamo Zagabria. Juventus seconda a quota 13 ancora imbattuta con 4 vittorie e un pareggio. TC: Borghi-Serena.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a8b166d13e2fa841018a53fe",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T16:00:00Z",
+      "endUtc": "2026-12-27T16:30:00Z",
+      "title": "",
+      "subtitle": "",
+      "description": "E105 — Speciale Uel: Cammino  Milan\nDopo le difficolta' iniziali il Milan ha ingranato anche in Europa League: tante le emozioni regalate dalla squadra di Amorim da rivivere in queste immagini.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "abbc2e949a6bdb6440632932",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T16:30:00Z",
+      "endUtc": "2026-12-27T18:30:00Z",
+      "title": "Manchester United - Nottingham Forest",
+      "subtitle": "",
+      "description": "S2026 E171\n... Nottingham Forest Premier League. - Dall'Old Trafford di Manchester, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "f5e7ce3b5beeba249d2fa6c1",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T16:30:00Z",
+      "endUtc": "2026-12-27T18:30:00Z",
+      "title": "Manchester United - Nottingham Forest",
+      "subtitle": "",
+      "description": "S2026 E171\n... Nottingham Forest Premier League. - Dall'Old Trafford di Manchester, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "56f37a3db812d4af092cc0fc",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T16:30:00Z",
+      "endUtc": "2026-12-27T17:15:00Z",
+      "title": "Forti come un leone",
+      "subtitle": "",
+      "description": "S2026 E1 — Ep.1\nForti come un leone - Le origini del Toro di Radice e Pianelli: una squadra-famiglia che conquista il campionato con un calcio rivoluzionario e anima operaia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "082efb92339a6e83f03034a4",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-27T17:00:00Z",
+      "endUtc": "2026-12-27T23:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f6e731e6886e85c748a056cb",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T17:15:00Z",
+      "endUtc": "2026-12-27T18:00:00Z",
+      "title": "Ep.2",
+      "subtitle": "",
+      "description": "S2026 E2\nGemelli del gol, fratelli granata - Il Torino sogna il sorpasso alla Juve con i 36 gol di Pulici e Graziani, trascinati dagli assist di Claudio Sala, il \"Poeta del gol\".",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0280c47bf9c14b41cd2d001b",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2026-12-27T17:30:00Z",
+      "endUtc": "2026-12-27T19:00:00Z",
+      "title": "Atalanta - Napoli",
+      "subtitle": "",
+      "description": "S2026 E151\nSerie A - 16a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "100768556325ea83cfef880e",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T18:00:00Z",
+      "endUtc": "2026-12-27T18:45:00Z",
+      "title": "Ep.3",
+      "subtitle": "",
+      "description": "S2026 E3\nLo Scudetto per gli Immortali - L'apoteosi finale con immagini inedite davanti ai 70mila del Comunale. L'omaggio al Grande Torino e la salita a Superga per lo scudetto.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2069b8988a804970c417b7b2",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T18:30:00Z",
+      "endUtc": "2026-12-27T19:00:00Z",
+      "title": "Borussia Dortmund - Inter",
+      "subtitle": "",
+      "description": "S2026 E8\n... Champions League. - Tedeschi a quota 10 dopo l'1-1 con l'Arsenal. Inter con 9 punti dopo le 3 vittorie con Shakhtar, Feyenoord e Stoccarda. In vantaggio 4 a 2 in 7 sfide, un pari. TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0ec64665cc33627c24e30843",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T18:30:00Z",
+      "endUtc": "2026-12-27T19:00:00Z",
+      "title": "Liverpool, Football and Music",
+      "subtitle": "",
+      "description": "S2026 E2\n... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7dc412183f943e2341f43ac7",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T18:45:00Z",
+      "endUtc": "2026-12-27T19:15:00Z",
+      "title": "Vialli",
+      "subtitle": "",
+      "description": "S2 E3\nDal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b1e7b0321a9e2e611e160296",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T19:00:00Z",
+      "endUtc": "2026-12-27T21:00:00Z",
+      "title": "Crystal Palace - Arsenal",
+      "subtitle": "",
+      "description": "S2026 E172\n... Premier League. - Dal Selhurst Park di Londra, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "55bbe7178fdbbcf12a7852b7",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T19:00:00Z",
+      "endUtc": "2026-12-27T21:00:00Z",
+      "title": "Crystal Palace - Arsenal",
+      "subtitle": "",
+      "description": "S2026 E172\n... Premier League. - Dal Selhurst Park di Londra, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
+      "id": "f5948c777f2dfc64fc91360c",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2026-12-27T19:15:00Z",
+      "endUtc": "2026-12-27T19:45:00Z",
+      "title": "Milito",
+      "subtitle": "",
+      "description": "S2 E1\nDal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "da3a27f5bdc25b5a7c705b18",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T21:00:00Z",
+      "endUtc": "2026-12-27T21:30:00Z",
+      "title": "Napoli - Club Bruges",
+      "subtitle": "",
+      "description": "S2026 E106\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c1730551f0b05c3a49abff6e",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T21:00:00Z",
+      "endUtc": "2026-12-27T21:30:00Z",
+      "title": "Liverpool, Football and Music",
+      "subtitle": "",
+      "description": "S2026 E2\n... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d430e4d43ee3cccbdef41d7a",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T21:30:00Z",
+      "endUtc": "2026-12-27T23:15:00Z",
+      "title": "Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026",
+      "subtitle": "",
+      "description": "S2026 E48 — Genoa - Udinese\nEntrambe reduci da un ko rispettivamente contro Atalanta e Frosinone. Udinese sempre ultima con un solo successo nelle ultime 5 sfide a Genova, 2 ko e 2 pari. TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a7c8d0fbde9f7f78f02ff5dc",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T21:30:00Z",
+      "endUtc": "2026-12-27T22:00:00Z",
+      "title": "Champions League: Messi tutti i gol",
+      "subtitle": "",
+      "description": "Tutti i gol in Champions League di Leo Messi. Dal primo, segnato contro il Panathinaikos il 2 novembre 2005, il fenomeno del Barcellona non si e' piu' fermato, superando quota 100.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "659d27d3e419711966b231af",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T22:00:00Z",
+      "endUtc": "2026-12-27T23:45:00Z",
+      "title": "Coventry City - Chelsea",
+      "subtitle": "",
+      "description": "S2026 E170\nDalla Coventry Building Society Arena di Coventry, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e8b730491398b1836fa26867",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2026-12-27T23:00:00Z",
+      "endUtc": "2026-12-28T05:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "881542751903007be626d787",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2026-12-27T23:15:00Z",
+      "endUtc": "2026-12-28T01:15:00Z",
+      "title": "Roma - Sporting Lisbona",
+      "subtitle": "",
+      "description": "S2026 E102\n... Champions League. - Giallorossi al 25esimo posto con 5 punti dopo il 2-2 con il PSG. Sporting nono a quota 10 con un solo ko. Non ha mai vinto nei 2 precedenti, un pari e un ko. TC: Caressa-Bergomi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "99c59002a27967aeafc19f87",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2026-12-27T23:45:00Z",
+      "endUtc": "2026-12-28T00:15:00Z",
+      "title": "Liverpool, Football and Music",
+      "subtitle": "",
+      "description": "S2026 E2\n... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
       "categories": [
         "Sports",
         "Calcio"

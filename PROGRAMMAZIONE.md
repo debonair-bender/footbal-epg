@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-20T22:27:41.763594Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-21T02:11:04.230977Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,117 +21,11 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 20/12 01:45 | 20/12 03:30 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 251 | Next Game: Catania - Foggia on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 252 | Next Game: Union Brescia - Lumezzane on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 253 | Next Game: Perugia - Atalanta on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 254 | Next Game: Pro Vercelli - Albinoleffe on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 255 | Next Game: Giana Erminio - Arzignano V. on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 256 | Next Game: F. Caratese - Ospitaletto F. on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 257 | Next Game: Inter U23 - Casarano (diretta) on 2026-12-20 at 06:00AM EST | live |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 258 | Next Game: Desenzano - Cittadella on 2026-12-20 at 06:00AM EST | unknown |  |
-| 20/12 02:00 | 20/12 06:00 | IT - Sky Sport 259 | Next Game: Dolomiti B. - Pergolettese (diretta) on 2026-12-20 at 06:00AM EST | live |  |
-| 20/12 02:00 | 20/12 04:00 | IT - Sky Sport Max | FC Bayern Monaco - Werder Brema Bundesliga | unknown |  |
-| 20/12 02:25 | 20/12 03:10 | IT - Sky Sport Legend | Batistuta | unknown |  |
-| 20/12 02:45 | 20/12 04:30 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 20/12 03:30 | 20/12 05:15 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 20/12 04:30 | 20/12 05:25 | IT - Sky Sport Calcio | Ep. 2 | unknown | champions-league |
-| 20/12 05:15 | 20/12 05:40 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 20/12 05:25 | 20/12 05:40 | IT - Sky Sport Calcio | Tutti i gol di Van Nistelrooy in Champions League | unknown | champions-league |
-| 20/12 05:40 | 20/12 06:00 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 20/12 05:40 | 20/12 06:00 | IT - Sky Sport Calcio | Tutti i gol di Henry nelle Coppe Europee | unknown |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 251 | Next Game: Catania - Foggia on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 252 | Next Game: Union Brescia - Lumezzane on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 253 | Next Game: Perugia - Atalanta on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 254 | Next Game: Pro Vercelli - Albinoleffe on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 255 | Next Game: Giana Erminio - Arzignano V. on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 256 | Next Game: F. Caratese - Ospitaletto F. on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 257 | Next Game: Inter U23 - Casarano (diretta) on 2026-12-20 at 06:00AM EST | live |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 258 | Next Game: Desenzano - Cittadella on 2026-12-20 at 06:00AM EST | unknown |  |
-| 20/12 06:00 | 20/12 10:00 | IT - Sky Sport 259 | Next Game: Dolomiti B. - Pergolettese (diretta) on 2026-12-20 at 06:00AM EST | live |  |
-| 20/12 06:00 | 20/12 07:50 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 20/12 06:00 | 20/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 20/12 07:00 | 20/12 08:00 | IT - Sky Sport Legend | Lippi | unknown |  |
-| 20/12 07:50 | 20/12 09:45 | IT - Sky Sport Calcio | RB Lipsia - Borussia Dortmund | unknown |  |
-| 20/12 08:00 | 20/12 09:40 | IT - ZONA DAZN | Venezia - Fiorentina | unknown | serie-a |
-| 20/12 08:10 | 20/12 09:55 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
-| 20/12 09:40 | 20/12 11:25 | IT - ZONA DAZN | Napoli - Milan | unknown | serie-a |
-| 20/12 09:55 | 20/12 10:25 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 20/12 09:55 | 20/12 11:45 | IT - Sky Sport Max | Liverpool - Tottenham Premier League | unknown |  |
-| 20/12 10:00 | 20/12 14:00 | IT - Sky Sport 251 | Next Game: Catania - Foggia on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 10:00 | 20/12 14:00 | IT - Sky Sport 252 | Next Game: Union Brescia - Lumezzane on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 10:00 | 20/12 14:00 | IT - Sky Sport 253 | Next Game: Perugia - Atalanta on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 10:00 | 20/12 14:00 | IT - Sky Sport 254 | Next Game: Pro Vercelli - Albinoleffe on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 10:00 | 20/12 14:00 | IT - Sky Sport 255 | Next Game: Giana Erminio - Arzignano V. on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 10:00 | 20/12 14:00 | IT - Sky Sport 256 | Next Game: F. Caratese - Ospitaletto F. on 2026-12-20 at 08:00AM EST | unknown |  |
-| 20/12 10:00 | 20/12 12:00 | IT - Sky Sport 257 | Next Game: Inter U23 - Casarano (diretta) on 2026-12-20 at 06:00AM EST | live |  |
-| 20/12 10:00 | 20/12 12:00 | IT - Sky Sport 258 | Next Game: Desenzano - Cittadella on 2026-12-20 at 06:00AM EST | unknown |  |
-| 20/12 10:00 | 20/12 12:00 | IT - Sky Sport 259 | Next Game: Dolomiti B. - Pergolettese (diretta) on 2026-12-20 at 06:00AM EST | live |  |
-| 20/12 10:00 | 20/12 11:45 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 20/12 11:20 | 20/12 13:10 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
-| 20/12 11:25 | 20/12 12:00 | IT - ZONA DAZN | Inedito: Mario Gila 2026 | unknown |  |
-| 20/12 11:45 | 20/12 12:05 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 20/12 12:00 | 20/12 16:00 | IT - Sky Sport | Desenzano - Cittadella | live |  |
-| 20/12 12:00 | 20/12 14:55 | IT - Sky Sport 257 | Inter U23 - Casarano (diretta) | live |  |
-| 20/12 12:00 | 20/12 16:00 | IT - Sky Sport 258 | Desenzano - Cittadella | live |  |
-| 20/12 12:00 | 20/12 16:00 | IT - Sky Sport 259 | Dolomiti B. - Pergolettese (diretta) | live |  |
-| 20/12 12:00 | 20/12 14:45 | IT - ZONA DAZN | Fiorentina - Bologna | live | serie-a |
-| 20/12 12:00 | 20/12 15:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 20/12 12:20 | 20/12 14:25 | IT - Sky Sport Arena | Dolomiti B. - Pergolettese | live |  |
-| 20/12 12:20 | 20/12 14:25 | IT - Sky Sport Calcio | Desenzano - Cittadella | live |  |
-| 20/12 13:10 | 20/12 14:55 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 20/12 13:30 | 20/12 14:30 | IT - Sky Sport Legend | Gattuso | unknown |  |
-| 20/12 14:00 | 20/12 17:00 | IT - Sky Sport 251 | Catania - Foggia | live |  |
-| 20/12 14:00 | 20/12 17:25 | IT - Sky Sport 252 | Union Brescia - Lumezzane | live |  |
-| 20/12 14:00 | 20/12 17:25 | IT - Sky Sport 253 | Perugia - Atalanta | live |  |
-| 20/12 14:00 | 20/12 17:25 | IT - Sky Sport 254 | Pro Vercelli - Albinoleffe | live |  |
-| 20/12 14:00 | 20/12 17:25 | IT - Sky Sport 255 | Giana Erminio - Arzignano V. | live |  |
-| 20/12 14:00 | 20/12 17:25 | IT - Sky Sport 256 | F. Caratese - Ospitaletto F. | live |  |
-| 20/12 14:25 | 20/12 14:40 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 20/12 14:30 | 20/12 16:15 | IT - Sky Sport Legend | Milan - Barcellona 1994 | unknown | champions-league |
-| 20/12 14:40 | 20/12 14:55 | IT - Sky Sport Calcio | Programmazione non disponibile | unknown |  |
-| 20/12 14:45 | 20/12 17:00 | IT - RAI Sport | Rugby: Serie A Elite maschile | unknown | serie-a |
-| 20/12 14:45 | 20/12 17:00 | IT - Rai Sport 1 | Rugby: Serie A Elite maschile | unknown | serie-a |
-| 20/12 14:45 | 20/12 16:55 | IT - ZONA DAZN | Torino - Cagliari | live | serie-a |
-| 20/12 14:55 | 20/12 15:30 | IT - Sky Sport24 | La Casa Dello Sport... (Diretta) Prepartita Serie A | live | serie-a |
-| 20/12 14:55 | 20/12 18:30 | IT - Sky Sport 257 | Sunderland - Crystal P. | live |  |
-| 20/12 14:55 | 20/12 17:00 | IT - Sky Sport 4K | Nottingham Forest - Everton | live |  |
-| 20/12 14:55 | 20/12 16:50 | IT - Sky Sport Arena | Nottingham Forest - Everton | live |  |
-| 20/12 14:55 | 20/12 17:00 | IT - Sky Sport Calcio | Brighton - Ipswich Town | live |  |
-| 20/12 15:00 | 20/12 17:00 | IT - ZONA DAZN 2 | Venezia - Monza | unknown | serie-a |
-| 20/12 16:15 | 20/12 19:15 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
-| 20/12 17:00 | 20/12 21:15 | IT - Sky Sport 251 | Genoa - Udinese | live | serie-a |
-| 20/12 17:00 | 20/12 17:55 | IT - Sky Sport 4K | Sky Sunday Football Prepartita | live | serie-a |
-| 20/12 17:00 | 20/12 17:55 | IT - Sky Sport Calcio | Sky Sunday Football Prepartita | live | serie-a |
-| 20/12 17:00 | 20/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 20/12 17:20 | 20/12 19:25 | IT - Sky Sport Arena | Guidonia Montecelio - Ravenna | live |  |
-| 20/12 17:25 | 20/12 21:00 | IT - Sky Sport 252 | Guidonia Montecelio - Ravenna | live |  |
-| 20/12 17:25 | 20/12 21:00 | IT - Sky Sport 253 | Lecco - Renate | live |  |
-| 20/12 17:25 | 20/12 21:00 | IT - Sky Sport 254 | Treviso - Carpi | live |  |
-| 20/12 17:25 | 20/12 21:00 | IT - Sky Sport 255 | Giugliano - Cavese | live |  |
-| 20/12 17:25 | 20/12 21:00 | IT - Sky Sport 256 | Union - Hoffenheim | live |  |
-| 20/12 17:50 | 20/12 20:30 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 20/12 17:50 | 20/12 20:30 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 20/12 17:55 | 20/12 20:00 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | live | serie-a |
-| 20/12 17:55 | 20/12 20:00 | IT - Sky Sport Calcio | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | live | serie-a |
-| 20/12 18:00 | 21/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 20/12 18:30 | 20/12 19:00 | IT - Sky Sport 257 | Next Game: Schalke 04 - Borussia Moenchengladbach on 2026-12-20 at 01:00PM EST | unknown |  |
-| 20/12 19:00 | 20/12 23:00 | IT - Sky Sport 257 | Schalke 04 - Borussia Moenchengladbach | live |  |
-| 20/12 19:25 | 20/12 21:30 | IT - Sky Sport Arena | Schalke 04 - Borussia Moenchengladbach | live |  |
 | 20/12 19:30 | 21/12 00:30 | IT - ZONA DAZN | Atalanta - Napoli | live | serie-a |
-| 20/12 20:00 | 20/12 20:40 | IT - Sky Sport24 | Anteprima Sky Calcio Club Anteprima Sky Calcio Club | unknown |  |
-| 20/12 20:00 | 20/12 20:40 | IT - Sky Sport 4K | Ep.99 | live |  |
-| 20/12 20:00 | 20/12 21:05 | IT - Sky Sport Calcio | Ep.99 | live |  |
-| 20/12 20:40 | 20/12 22:25 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 20/12 20:45 | 20/12 21:00 | IT - Sky Sport F1 | Spielberg | unknown | serie-a |
 | 20/12 21:00 | 21/12 01:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 20/12 21:00 | 21/12 01:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
 | 20/12 21:15 | 21/12 01:15 | IT - Sky Sport 251 | Signing Off | unknown |  |
-| 20/12 21:55 | 20/12 22:45 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
 | 20/12 22:25 | 21/12 00:10 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 20/12 22:45 | 21/12 00:00 | IT - Sky Sport24 | Sky Calcio Club | unknown |  |
-| 20/12 22:45 | 21/12 00:00 | IT - Sky Sport Calcio | Sky Calcio Club | live | serie-a |
-| 20/12 22:45 | 20/12 23:30 | IT - Sky Sport Legend | Ep.2 | unknown |  |
 | 20/12 23:10 | 21/12 00:10 | IT - Sky Sport F1 | Enzo Ferrari | unknown |  |
 | 20/12 23:30 | 21/12 00:15 | IT - Sky Sport Legend | Ep.3 | unknown |  |
 | 21/12 00:00 | 21/12 00:30 | IT - Sky Sport24 | Sky Calcio Club Senza Giacca | unknown |  |

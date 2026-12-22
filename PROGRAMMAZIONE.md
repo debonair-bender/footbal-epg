@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-21T19:02:26.439273Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-22T01:29:30.671384Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,101 +21,9 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 21/12 00:00 | 21/12 00:30 | IT - Sky Sport24 | Sky Calcio Club Senza Giacca | unknown |  |
-| 21/12 01:30 | 21/12 04:15 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 21/12 01:30 | 21/12 04:15 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 21/12 02:00 | 21/12 06:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 21/12 02:00 | 21/12 06:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 21/12 02:00 | 21/12 06:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 21/12 02:00 | 21/12 04:00 | IT - Sky Sport Max | Roma - Juventus Serie A | unknown | serie-a |
-| 21/12 02:10 | 21/12 04:10 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 21/12 02:40 | 21/12 03:15 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 21/12 02:45 | 21/12 03:00 | IT - Sky Sport F1 | Spielberg | unknown | serie-a |
-| 21/12 02:45 | 21/12 04:30 | IT - Sky Sport Legend | Bayern M. - Milan 11/04/07 | unknown | champions-league |
-| 21/12 03:15 | 21/12 03:30 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 21/12 03:30 | 21/12 05:15 | IT - Sky Sport Calcio | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 21/12 04:10 | 21/12 06:00 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 21/12 04:30 | 21/12 04:45 | IT - Sky Sport Legend | Kakà: tutti i gol in Champions League | unknown | champions-league |
-| 21/12 04:45 | 21/12 05:40 | IT - Sky Sport Legend | Gattuso | unknown |  |
-| 21/12 05:00 | 21/12 06:05 | IT - Sky Sport F1 | Enzo Ferrari | unknown |  |
-| 21/12 05:15 | 21/12 05:30 | IT - Sky Sport Calcio | Tutti I Gol Di Shevchenko In Champions League | unknown | champions-league |
-| 21/12 05:30 | 21/12 06:00 | IT - Sky Sport Calcio | Ep. 1 | unknown | champions-league |
-| 21/12 06:00 | 21/12 10:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 21/12 06:00 | 21/12 10:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 21/12 06:00 | 21/12 10:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 21/12 06:00 | 21/12 07:55 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 21/12 06:00 | 21/12 08:00 | IT - Sky Sport Calcio | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 21/12 06:00 | 21/12 06:45 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
-| 21/12 06:00 | 21/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 21/12 06:05 | 21/12 08:05 | IT - Sky Sport NBA | Reggio Emilia - Virtus Bologna Serie Basket Serie A | unknown | serie-a |
-| 21/12 06:45 | 21/12 07:30 | IT - Sky Sport Legend | Ep.2 | unknown |  |
-| 21/12 07:30 | 21/12 08:10 | IT - Sky Sport Legend | Ep.3 | unknown |  |
-| 21/12 07:55 | 21/12 09:35 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
-| 21/12 08:00 | 21/12 08:25 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 21/12 08:00 | 21/12 09:50 | IT - ZONA DAZN | Lecce - Inter - Stag. 2026 Ep. 16a g. - Lecce - Inter | unknown | serie-a |
-| 21/12 08:10 | 21/12 08:40 | IT - Sky Sport Legend | Totti | unknown |  |
-| 21/12 08:35 | 21/12 08:55 | IT - Sky Sport F1 | Spielberg | unknown | serie-a |
-| 21/12 08:40 | 21/12 09:40 | IT - Sky Sport Legend | Ep. 1 | unknown |  |
-| 21/12 08:55 | 21/12 10:45 | IT - Sky Sport Calcio | Schalke 04 - Borussia Moenchengladbach | unknown |  |
-| 21/12 09:25 | 21/12 11:15 | IT - Sky Sport Max | Roma - Juventus Serie A | unknown | serie-a |
-| 21/12 09:40 | 21/12 12:10 | IT - Sky Sport Legend | Bayern M. - Chelsea 2012 | unknown | champions-league |
-| 21/12 09:50 | 21/12 11:45 | IT - ZONA DAZN | Sassuolo - Parma | unknown | serie-a |
-| 21/12 10:00 | 21/12 14:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 21/12 10:00 | 21/12 14:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 21/12 10:00 | 21/12 14:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 21/12 10:20 | 21/12 12:25 | IT - RAI Sport | Rugby: Serie A Elite maschile | unknown | serie-a |
-| 21/12 10:20 | 21/12 12:25 | IT - Rai Sport 1 | Rugby: Serie A Elite maschile | unknown | serie-a |
-| 21/12 10:45 | 21/12 12:30 | IT - Sky Sport Calcio | Arsenal - Manchester United | unknown |  |
-| 21/12 11:00 | 21/12 12:00 | IT - Sky Sport F1 | Enzo Ferrari | unknown |  |
-| 21/12 11:35 | 21/12 13:20 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 21/12 11:45 | 21/12 12:35 | IT - ZONA DAZN | 12a g | unknown | serie-a |
-| 21/12 12:00 | 21/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 21/12 12:30 | 21/12 13:25 | IT - Sky Sport Calcio | Ep.18 | unknown | serie-a |
-| 21/12 12:35 | 21/12 13:30 | IT - ZONA DAZN | 13a g | unknown | serie-a |
-| 21/12 13:00 | 21/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 21/12 13:20 | 21/12 15:10 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 21/12 13:30 | 21/12 14:00 | IT - Sky Sport24 | Il calcio e' servito calciomercato | unknown |  |
-| 21/12 13:30 | 21/12 14:30 | IT - Sky Sport Tennis |  | unknown |  |
-| 21/12 13:55 | 21/12 16:00 | IT - Sky Sport Calcio | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 21/12 14:00 | 21/12 18:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 21/12 14:00 | 21/12 18:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 21/12 14:00 | 21/12 18:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 21/12 14:25 | 21/12 15:00 | IT - Sky Sport Legend | Milito | unknown |  |
-| 21/12 14:40 | 21/12 14:55 | IT - Sky Sport F1 | Spielberg | unknown | serie-a |
-| 21/12 15:10 | 21/12 17:05 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 21/12 15:55 | 21/12 17:50 | IT - Sky Sport NBA | Reggio Emilia - Virtus Bologna Serie Basket Serie A | unknown | serie-a |
-| 21/12 16:00 | 21/12 16:30 | IT - Sky Sport Calcio | Il Toro Di Mondonico | unknown |  |
-| 21/12 16:30 | 21/12 16:45 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 21/12 16:30 | 21/12 18:30 | IT - Sky Sport Max | Frosinone - Lazio Serie A | unknown | serie-a |
-| 21/12 16:45 | 21/12 17:05 | IT - Sky Sport Calcio | Tutti I Gol Di Shevchenko In Champions League | unknown | champions-league |
-| 21/12 16:55 | 21/12 17:20 | IT - Sky Sport Legend | Totti | unknown |  |
-| 21/12 17:00 | 21/12 18:00 | IT - Sky Sport F1 | Enzo Ferrari | unknown |  |
-| 21/12 17:00 | 21/12 17:20 | IT - ZONA DAZN | Bordocam Juventus - Napoli 2026/27 | unknown |  |
-| 21/12 17:05 | 21/12 18:50 | IT - Sky Sport 4K | Milan - Inter | unknown |  |
-| 21/12 17:20 | 21/12 19:05 | IT - Sky Sport Legend | Bayern M. - Inter 2010 | unknown | champions-league |
-| 21/12 17:20 | 21/12 17:40 | IT - ZONA DAZN | Bordocam Milan - Inter 2026/27 | unknown |  |
-| 21/12 17:40 | 21/12 19:30 | IT - ZONA DAZN | Milan - Como | unknown | serie-a |
-| 21/12 18:00 | 21/12 22:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 21/12 18:00 | 21/12 22:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 21/12 18:00 | 21/12 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 21/12 18:00 | 22/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 21/12 18:50 | 21/12 19:10 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 21/12 19:05 | 21/12 19:20 | IT - Sky Sport Legend | La dinastia di Sir Alex | unknown |  |
-| 21/12 19:10 | 21/12 20:55 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 21/12 19:20 | 21/12 20:55 | IT - Sky Sport Legend | Il Processo del 10 Gennaio 1994 | unknown |  |
-| 21/12 19:25 | 21/12 20:25 | IT - Sky Sport Calcio | Ep.18 | unknown | serie-a |
-| 21/12 19:30 | 21/12 20:30 | IT - RAI Sport | Serie B | unknown | serie-b |
-| 21/12 19:30 | 21/12 20:30 | IT - Rai Sport 1 | Serie B | unknown | serie-b |
-| 21/12 19:30 | 21/12 20:30 | IT - ZONA DAZN | Serie A 2026/27 Matchday Highlights 2026 14a g | unknown | serie-a |
-| 21/12 20:30 | 21/12 20:45 | IT - ZONA DAZN | Bordocam Como - Juventus 2026/27 2026 | unknown |  |
-| 21/12 20:45 | 21/12 23:00 | IT - ZONA DAZN | Athletic Bilbao - Real Betis | live |  |
-| 21/12 20:55 | 21/12 22:55 | IT - Sky Sport 4K | Chelsea - Aston Villa | live |  |
-| 21/12 20:55 | 21/12 23:00 | IT - Sky Sport Calcio | Chelsea - Aston Villa | live |  |
 | 21/12 22:00 | 22/12 02:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 21/12 22:00 | 22/12 02:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
 | 21/12 22:00 | 22/12 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 21/12 22:55 | 21/12 23:25 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 21/12 23:00 | 22/12 00:00 | IT - Sky Sport24 | Sky Calcio - L'originale | unknown |  |
 | 21/12 23:00 | 22/12 00:30 | IT - ZONA DAZN | Chivu: La migliore versione di Noi | unknown |  |
 | 21/12 23:25 | 22/12 01:20 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
 | 22/12 00:00 | 22/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |

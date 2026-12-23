@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T02:26:31.098320Z",
+  "checkedAt": "2026-12-23T10:11:10.255710Z",
   "state": "ok",
   "sources": [
     {
       "id": "it",
       "url": "https://iptv-epg.org/files/epg-it.xml",
-      "lastModified": "Tue, 22 Dec 2026 23:15:40 GMT",
-      "sha256": "5095d882274606c8b0aa641a6ff69d6a94a4b8d5fed54151ca5296849dfd8456",
-      "channels": 145,
-      "programmes": 408,
-      "invalidProgrammes": 17
+      "lastModified": "Wed, 23 Dec 2026 08:39:57 GMT",
+      "sha256": "84df78880349d3080e497fabb6608e82cb550fbd4193cf3cf8d8654119412f86",
+      "channels": 139,
+      "programmes": 483,
+      "invalidProgrammes": 0
     }
   ],
   "errors": [],

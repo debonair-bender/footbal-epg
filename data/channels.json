@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T02:26:31.098320Z",
+  "updatedAt": "2026-12-23T10:11:10.255710Z",
   "timezone": "Europe/Rome",
   "channels": [
     {
@@ -904,15 +904,6 @@
       "aliases": []
     },
     {
-      "id": "Dazn1Linear.it",
-      "names": [
-        "IT - Dazn 1 - Linear"
-      ],
-      "family": "dazn",
-      "source": "it",
-      "aliases": []
-    },
-    {
       "id": "RAISport.it",
       "names": [
         "IT - RAI Sport"
@@ -1037,15 +1028,6 @@
         "IT - Rai Yoyo"
       ],
       "family": "rai",
-      "source": "it",
-      "aliases": []
-    },
-    {
-      "id": "SkySport.it",
-      "names": [
-        "IT - Sky Sport"
-      ],
-      "family": "sky-sport",
       "source": "it",
       "aliases": []
     },
@@ -1253,18 +1235,6 @@
       "aliases": []
     },
     {
-      "id": "SkySportUno.it",
-      "names": [
-        "IT - Sky Sport Uno"
-      ],
-      "family": "sky-sport",
-      "source": "it",
-      "aliases": [
-        "Sky Sport Uno",
-        "Sky Sport 1"
-      ]
-    },
-    {
       "id": "TV8.it",
       "names": [
         "IT - TV8"
@@ -1292,33 +1262,6 @@
       "id": "ZONADAZN2.it",
       "names": [
         "IT - ZONA DAZN 2"
-      ],
-      "family": "dazn",
-      "source": "it",
-      "aliases": []
-    },
-    {
-      "id": "ZONADAZN3.it",
-      "names": [
-        "IT - ZONA DAZN 3"
-      ],
-      "family": "dazn",
-      "source": "it",
-      "aliases": []
-    },
-    {
-      "id": "ZONADAZN4.it",
-      "names": [
-        "IT - ZONA DAZN 4"
-      ],
-      "family": "dazn",
-      "source": "it",
-      "aliases": []
-    },
-    {
-      "id": "ZONADAZN5.it",
-      "names": [
-        "IT - ZONA DAZN 5"
       ],
       "family": "dazn",
       "source": "it",

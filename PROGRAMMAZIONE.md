@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-22T22:01:33.645918Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-23T02:26:31.098320Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,78 +21,10 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 22/12 01:05 | 22/12 03:45 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
-| 22/12 01:20 | 22/12 03:20 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 22/12 01:45 | 22/12 02:50 | IT - Sky Sport Calcio | Ep.8 | unknown |  |
-| 22/12 02:00 | 22/12 06:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 22/12 02:00 | 22/12 06:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 22/12 02:00 | 22/12 06:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 22/12 02:00 | 22/12 04:00 | IT - Sky Sport Max | Arsenal - Real Madrid UEFA Champions League | unknown | champions-league |
-| 22/12 02:50 | 22/12 03:10 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 22/12 03:10 | 22/12 04:15 | IT - Sky Sport Calcio | Ep.14 | unknown |  |
-| 22/12 03:20 | 22/12 05:05 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 22/12 03:45 | 22/12 04:45 | IT - Sky Sport Legend | Ep. 3 | unknown |  |
-| 22/12 04:00 | 22/12 06:00 | IT - Sky Sport Arena | Reggio Emilia - Virtus Bologna | unknown | serie-a |
-| 22/12 04:15 | 22/12 06:00 | IT - Sky Sport Calcio | B. Dortmund. - Bayern M. 2013 | unknown | champions-league |
-| 22/12 04:45 | 22/12 05:00 | IT - Sky Sport Legend | Tutti i gol di Henry nelle Coppe Europee | unknown |  |
-| 22/12 05:05 | 22/12 05:40 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |
-| 22/12 05:40 | 22/12 06:00 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 22/12 06:00 | 22/12 10:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 22/12 06:00 | 22/12 10:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 22/12 06:00 | 22/12 10:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 22/12 06:00 | 22/12 07:45 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
-| 22/12 06:00 | 22/12 07:45 | IT - Sky Sport Calcio | Frosinone - Lazio | unknown |  |
-| 22/12 06:00 | 22/12 07:00 | IT - Sky Sport Max | Ep.8 UEFA Europa e Conference League Magazine | unknown |  |
-| 22/12 06:00 | 22/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 22/12 07:00 | 22/12 08:45 | IT - Sky Sport Legend | Milan - Barcellona 1994 | unknown | champions-league |
-| 22/12 07:45 | 22/12 09:30 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 22/12 07:45 | 22/12 09:45 | IT - Sky Sport Arena | Umana Reyer Venezia - Armani Olimpia Milano | unknown | serie-a |
-| 22/12 07:45 | 22/12 08:40 | IT - Sky Sport Calcio | Ep.18 | unknown | serie-a |
-| 22/12 08:00 | 22/12 10:30 | IT - ZONA DAZN | Sassuolo - Parma | unknown | serie-a |
-| 22/12 08:10 | 22/12 10:15 | IT - Sky Sport NBA | Reggio Emilia - Virtus Bologna Serie Basket Serie A | unknown | serie-a |
-| 22/12 08:40 | 22/12 10:30 | IT - Sky Sport Calcio | FC Bayern Monaco - Werder Brema | unknown |  |
-| 22/12 09:30 | 22/12 11:15 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 22/12 09:40 | 22/12 11:30 | IT - Sky Sport Max | Genoa - Udinese Serie A | unknown | serie-a |
-| 22/12 10:00 | 22/12 14:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 22/12 10:00 | 22/12 14:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 22/12 10:00 | 22/12 14:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 22/12 10:30 | 22/12 12:20 | IT - Sky Sport Calcio | Brighton - Ipswich Town | unknown |  |
-| 22/12 10:30 | 22/12 12:50 | IT - ZONA DAZN | Lecce - Inter - Stag. 2026 Ep. 16a g. - Lecce - Inter | unknown | serie-a |
-| 22/12 11:00 | 22/12 13:45 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
-| 22/12 11:00 | 22/12 12:00 | IT - Sky Sport Tennis |  | unknown |  |
-| 22/12 11:55 | 22/12 13:40 | IT - Sky Sport Arena | Savino Del Bene Scandicci - Turan Tovuz | unknown | champions-league |
-| 22/12 12:00 | 22/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 22/12 12:20 | 22/12 14:15 | IT - Sky Sport Calcio | Chelsea - Aston Villa | unknown |  |
-| 22/12 12:50 | 22/12 13:30 | IT - ZONA DAZN | 13a g | unknown | serie-a |
-| 22/12 13:00 | 22/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 22/12 13:15 | 22/12 15:00 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 22/12 13:30 | 22/12 14:00 | IT - Sky Sport24 | Il calcio e' servito calciomercato | unknown |  |
-| 22/12 14:00 | 22/12 15:30 | IT - Rai 2 | Natale a Notting Hill | unknown |  |
-| 22/12 14:00 | 22/12 18:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 22/12 14:00 | 22/12 18:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 22/12 14:00 | 22/12 18:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 22/12 14:00 | 22/12 14:30 | IT - Sky Sport Legend | Vialli | unknown |  |
-| 22/12 15:30 | 22/12 16:35 | IT - RAI Sport | Serie B | unknown | serie-b |
-| 22/12 15:30 | 22/12 16:35 | IT - Rai Sport 1 | Serie B | unknown | serie-b |
-| 22/12 16:15 | 22/12 18:05 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 22/12 16:30 | 22/12 18:20 | IT - Sky Sport Max | FC Bayern Monaco - Werder Brema Bundesliga | unknown |  |
-| 22/12 18:00 | 22/12 22:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 22/12 18:00 | 22/12 22:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 22/12 18:00 | 22/12 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 22/12 18:00 | 23/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 22/12 18:05 | 22/12 19:55 | IT - Sky Sport Calcio | Chelsea - Aston Villa | unknown |  |
-| 22/12 18:30 | 22/12 19:30 | IT - ZONA DAZN | Milan - Como | unknown | serie-a |
-| 22/12 18:45 | 22/12 19:15 | IT - Sky Sport Legend | Batistuta | unknown |  |
-| 22/12 19:15 | 22/12 21:00 | IT - Sky Sport Legend | Inter - Lazio 1998 | unknown |  |
-| 22/12 19:30 | 22/12 21:15 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
-| 22/12 19:30 | 22/12 19:45 | IT - ZONA DAZN | Bordocam Juventus - Lazio 2026/27 | unknown |  |
-| 22/12 19:45 | 22/12 20:00 | IT - ZONA DAZN | Bordocam Como - Roma 2026/27 | unknown |  |
-| 22/12 21:15 | 22/12 23:00 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
 | 22/12 22:00 | 23/12 02:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 22/12 22:00 | 23/12 02:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
 | 22/12 22:00 | 23/12 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
 | 22/12 23:00 | 23/12 00:45 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 22/12 23:00 | 22/12 23:15 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
 | 22/12 23:00 | 23/12 01:00 | IT - Sky Sport Legend | Roma - Feyenoord | unknown |  |
 | 22/12 23:15 | 23/12 01:05 | IT - Sky Sport Calcio | Arsenal - Manchester United | unknown |  |
 | 23/12 00:00 | 23/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |

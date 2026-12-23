@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-23T17:22:54.775325Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-23T23:01:45.464318Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,73 +21,10 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 23/12 00:40 | 23/12 01:10 | IT - Sky Sport NBA | Ep.13 Basket Room Serie A | unknown | serie-a |
-| 23/12 01:05 | 23/12 02:00 | IT - Sky Sport Calcio | Premier League Review | unknown |  |
-| 23/12 02:00 | 23/12 06:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 23/12 02:00 | 23/12 06:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 23/12 02:00 | 23/12 06:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 23/12 02:00 | 23/12 04:00 | IT - Sky Sport Calcio | Paris Saint-Germain - Roma | unknown | champions-league |
-| 23/12 02:00 | 23/12 03:45 | IT - Sky Sport Legend | Milan - Barcellona 1994 | unknown | champions-league |
-| 23/12 02:00 | 23/12 04:00 | IT - Sky Sport Max | Frosinone - Lazio Serie A | unknown | serie-a |
-| 23/12 03:15 | 23/12 03:30 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 23/12 03:50 | 23/12 06:00 | IT - Sky Sport Arena | Umana Reyer Venezia - Armani Olimpia Milano | unknown | serie-a |
-| 23/12 04:00 | 23/12 06:00 | IT - Sky Sport Calcio | Real Madrid - Atletico M. 2014 | unknown | champions-league |
-| 23/12 06:00 | 23/12 10:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 23/12 06:00 | 23/12 10:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 23/12 06:00 | 23/12 10:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 23/12 06:00 | 23/12 07:45 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 23/12 06:00 | 23/12 07:45 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 23/12 06:00 | 23/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 23/12 07:45 | 23/12 08:40 | IT - Sky Sport Calcio | Ep.8 | unknown |  |
-| 23/12 07:55 | 23/12 10:00 | IT - Sky Sport Arena | Reggio Emilia - Virtus Bologna | unknown | serie-a |
-| 23/12 08:00 | 23/12 10:30 | IT - ZONA DAZN | Fiorentina - Bologna | unknown | serie-a |
-| 23/12 08:30 | 23/12 09:30 | IT - Sky Sport Tennis |  | unknown |  |
-| 23/12 08:40 | 23/12 10:30 | IT - Sky Sport Calcio | Bayer Leverkusen - Eintracht Francoforte | unknown |  |
-| 23/12 09:50 | 23/12 11:35 | IT - Sky Sport Max | Frosinone - Lazio Serie A | unknown | serie-a |
-| 23/12 10:00 | 23/12 14:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 23/12 10:00 | 23/12 14:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 23/12 10:00 | 23/12 14:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 23/12 10:15 | 23/12 12:00 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
-| 23/12 10:30 | 23/12 12:15 | IT - Sky Sport Calcio | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 23/12 10:30 | 23/12 11:10 | IT - Sky Sport NBA | Ep.13 Basket Room Serie A | unknown | serie-a |
-| 23/12 10:30 | 23/12 12:50 | IT - ZONA DAZN | Milan - Como | unknown | serie-a |
-| 23/12 12:00 | 23/12 14:00 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 23/12 12:00 | 23/12 13:40 | IT - Sky Sport Arena | Milano - Levalloois Paris | unknown | champions-league |
-| 23/12 12:00 | 23/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 23/12 12:15 | 23/12 14:05 | IT - Sky Sport Calcio | FC Bayern Monaco - Werder Brema | unknown |  |
-| 23/12 12:50 | 23/12 13:10 | IT - ZONA DAZN | Bordocam Milan - Inter 2026/27 | unknown |  |
-| 23/12 13:00 | 23/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 23/12 13:10 | 23/12 13:30 | IT - ZONA DAZN | Bordocam Juventus - Napoli 2026/27 | unknown |  |
-| 23/12 13:30 | 23/12 14:00 | IT - Sky Sport24 | Il calcio e' servito calciomercato | unknown |  |
-| 23/12 14:00 | 23/12 18:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 23/12 14:00 | 23/12 18:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 23/12 14:00 | 23/12 18:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 23/12 14:05 | 23/12 14:20 | IT - Sky Sport Calcio | Tutti I Gol Di Shevchenko In Champions League | unknown | champions-league |
-| 23/12 14:20 | 23/12 16:15 | IT - Sky Sport Calcio | Manchester City - Hull City | unknown |  |
-| 23/12 14:55 | 23/12 16:45 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 23/12 16:15 | 23/12 17:10 | IT - Sky Sport Calcio | Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026 | unknown |  |
-| 23/12 16:40 | 23/12 18:40 | IT - Sky Sport Max | Genoa - Udinese Serie A | unknown | serie-a |
-| 23/12 17:10 | 23/12 17:40 | IT - Sky Sport Calcio | Il Toro Di Mondonico | unknown |  |
-| 23/12 17:40 | 23/12 18:10 | IT - Sky Sport Calcio | Ajax - Juventus 1996 | unknown | champions-league |
-| 23/12 18:00 | 23/12 22:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 23/12 18:00 | 23/12 22:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 23/12 18:00 | 23/12 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 23/12 18:00 | 24/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 23/12 18:30 | 23/12 19:30 | IT - ZONA DAZN | Lecce - Inter - Stag. 2026 Ep. 16a g. - Lecce - Inter | unknown | serie-a |
-| 23/12 18:45 | 23/12 20:30 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 23/12 19:30 | 23/12 20:30 | IT - ZONA DAZN | Uno, nessuno, Manenti | unknown |  |
-| 23/12 19:40 | 23/12 20:05 | IT - Sky Sport Legend | Noir Marsigliese | unknown |  |
-| 23/12 20:05 | 23/12 20:35 | IT - Sky Sport Calcio | Speciale Uel: Cammino Juventus | unknown |  |
-| 23/12 20:05 | 23/12 21:00 | IT - Sky Sport Legend | Ep. 2 | unknown |  |
-| 23/12 20:30 | 23/12 22:15 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 23/12 20:30 | 23/12 22:55 | IT - ZONA DAZN | Coppa Italia A1 F 2026 Vallefoglia - Scandicci | live |  |
-| 23/12 21:05 | 23/12 23:00 | IT - Sky Sport Calcio | Milan - Barcellona 1994 | unknown | champions-league |
 | 23/12 22:00 | 24/12 02:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 23/12 22:00 | 24/12 02:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
 | 23/12 22:00 | 24/12 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 23/12 22:15 | 24/12 00:00 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
 | 23/12 22:55 | 24/12 00:30 | IT - ZONA DAZN | Chivu: La migliore versione di Noi | unknown |  |
-| 23/12 23:00 | 23/12 23:30 | IT - Sky Sport Calcio |  | unknown |  |
 | 23/12 23:00 | 24/12 00:45 | IT - Sky Sport Legend | Bayern M. - Inter 2010 | unknown | champions-league |
 | 23/12 23:30 | 24/12 00:30 | IT - Sky Sport Calcio | Ep.8 | unknown |  |
 | 24/12 00:00 | 24/12 02:00 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |

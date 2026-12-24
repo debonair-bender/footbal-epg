@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-24T18:48:28.557588Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-24T23:29:18.946705Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,104 +21,11 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 24/12 01:00 | 24/12 01:30 | IT - Sky Sport NBA | Ep.13 Basket Room Serie A | unknown | serie-a |
-| 24/12 02:00 | 24/12 06:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 24/12 02:00 | 24/12 06:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 24/12 02:00 | 24/12 06:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 24/12 02:00 | 24/12 06:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 24/12 02:00 | 24/12 06:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 24/12 02:00 | 24/12 04:00 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 24/12 02:10 | 24/12 03:50 | IT - Sky Sport Max | Inter - VfB Stoccarda UEFA Champions League | unknown | champions-league |
-| 24/12 02:15 | 24/12 02:30 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
-| 24/12 02:30 | 24/12 03:30 | IT - Sky Sport Calcio | Ep.13 | unknown |  |
-| 24/12 02:30 | 24/12 03:15 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
-| 24/12 03:15 | 24/12 04:00 | IT - Sky Sport Legend | Ep.2 | unknown |  |
-| 24/12 03:30 | 24/12 04:00 | IT - Sky Sport Calcio | Paolo Maldini | unknown | champions-league |
-| 24/12 04:00 | 24/12 06:00 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
-| 24/12 04:00 | 24/12 06:00 | IT - Sky Sport Calcio | Juventus - Barcellona 24/05/15 | unknown | champions-league |
-| 24/12 04:00 | 24/12 04:45 | IT - Sky Sport Legend | Ep.3 | unknown |  |
-| 24/12 06:00 | 24/12 10:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 24/12 06:00 | 24/12 10:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 24/12 06:00 | 24/12 10:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 24/12 06:00 | 24/12 10:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 24/12 06:00 | 24/12 10:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 24/12 06:00 | 24/12 07:50 | IT - Sky Sport Calcio | Brighton - Ipswich Town | unknown |  |
-| 24/12 06:00 | 24/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 24/12 07:50 | 24/12 08:15 | IT - Sky Sport Calcio | Frosinone - Lazio | unknown |  |
-| 24/12 07:55 | 24/12 08:45 | IT - Sky Sport Legend | Parte 1 | unknown |  |
-| 24/12 08:00 | 24/12 08:30 | IT - Sky Sport NBA | Ep.13 Basket Room Serie A | unknown | serie-a |
-| 24/12 08:00 | 24/12 09:51 | IT - ZONA DAZN | Barcellona - Real Sociedad | unknown |  |
-| 24/12 08:45 | 24/12 10:35 | IT - Sky Sport Calcio | Roma - Juventus | unknown |  |
-| 24/12 08:45 | 24/12 09:30 | IT - Sky Sport Legend | Tokyo | unknown |  |
-| 24/12 09:30 | 24/12 09:50 | IT - Sky Sport Legend | Tutti i gol di Del Piero in Champions | unknown | champions-league |
-| 24/12 09:50 | 24/12 10:05 | IT - Sky Sport Legend | Gli invincibili | unknown |  |
-| 24/12 09:51 | 24/12 11:35 | IT - ZONA DAZN | Celta Vigo - Atlético Madrid | unknown |  |
-| 24/12 10:00 | 24/12 14:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 24/12 10:00 | 24/12 14:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 24/12 10:00 | 24/12 14:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 24/12 10:00 | 24/12 14:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 24/12 10:00 | 24/12 14:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 24/12 10:05 | 24/12 10:50 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
-| 24/12 10:35 | 24/12 12:25 | IT - Sky Sport Calcio | Arsenal - Manchester United | unknown |  |
-| 24/12 10:50 | 24/12 11:35 | IT - Sky Sport Legend | Ep.2 | unknown |  |
-| 24/12 11:35 | 24/12 12:15 | IT - Sky Sport Legend | Ep.3 | unknown |  |
-| 24/12 11:35 | 24/12 13:22 | IT - ZONA DAZN | Deportivo La Coruna - Real Madrid | unknown |  |
-| 24/12 12:00 | 24/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 24/12 12:15 | 24/12 14:00 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 24/12 12:15 | 24/12 12:45 | IT - Sky Sport Legend | Vialli | unknown |  |
-| 24/12 12:45 | 24/12 13:35 | IT - Sky Sport Legend | Parte 1 | unknown |  |
-| 24/12 13:00 | 24/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 24/12 13:22 | 24/12 14:45 | IT - ZONA DAZN | Bostik: La Bodega de D10S | unknown |  |
-| 24/12 13:30 | 24/12 14:00 | IT - Sky Sport24 | Il calcio e' servito calciomercato | unknown |  |
-| 24/12 13:35 | 24/12 14:20 | IT - Sky Sport Legend | Tokyo | unknown |  |
-| 24/12 14:00 | 24/12 18:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 24/12 14:00 | 24/12 18:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 24/12 14:00 | 24/12 18:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 24/12 14:00 | 24/12 18:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 24/12 14:00 | 24/12 18:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 24/12 14:00 | 24/12 14:30 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 24/12 14:20 | 24/12 14:35 | IT - Sky Sport Legend | Tutti i gol di Del Piero in Champions | unknown | champions-league |
-| 24/12 14:30 | 24/12 16:30 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 24/12 14:35 | 24/12 16:30 | IT - Sky Sport Legend | Milan - Liverpool 2007 | unknown | champions-league |
-| 24/12 14:45 | 24/12 15:23 | IT - ZONA DAZN | Ezequiel Lavezzi | unknown |  |
-| 24/12 14:50 | 24/12 15:45 | IT - Sky Sport Calcio | Ep.8 | unknown |  |
-| 24/12 15:23 | 24/12 16:20 | IT - ZONA DAZN | Chivu: La migliore versione di Noi | unknown |  |
-| 24/12 15:45 | 24/12 16:10 | IT - Sky Sport Calcio | Lo sbarco del fenomeno: Ronnie e l'Inter | unknown |  |
-| 24/12 16:10 | 24/12 18:05 | IT - Sky Sport Calcio | RB Lipsia - Borussia Dortmund | unknown |  |
-| 24/12 16:20 | 24/12 18:03 | IT - ZONA DAZN | Lecce - Inter - Stag. 2026 Ep. 16a g. - Lecce - Inter | unknown | serie-a |
-| 24/12 16:30 | 24/12 16:45 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 24/12 16:45 | 24/12 18:35 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 24/12 17:25 | 24/12 18:15 | IT - Sky Sport Legend | Parte 1 | unknown |  |
-| 24/12 17:25 | 24/12 17:55 | IT - Sky Sport NBA | Ep.13 Basket Room Serie A | unknown | serie-a |
-| 24/12 18:00 | 24/12 22:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 24/12 18:00 | 24/12 22:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 24/12 18:00 | 24/12 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 24/12 18:00 | 24/12 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 24/12 18:00 | 24/12 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 24/12 18:00 | 25/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 24/12 18:03 | 24/12 19:47 | IT - ZONA DAZN | Igor - L'eroe romantico del calcio | unknown |  |
-| 24/12 18:15 | 24/12 19:00 | IT - Sky Sport Legend | Tokyo | unknown |  |
-| 24/12 18:35 | 24/12 20:30 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 24/12 19:47 | 24/12 21:03 | IT - ZONA DAZN | Uno, nessuno, Manenti | unknown |  |
-| 24/12 20:00 | 24/12 20:30 | IT - Sky Sport Calcio | Ep.30 | unknown |  |
-| 24/12 20:00 | 24/12 21:00 | IT - Sky Sport Legend |  | unknown |  |
-| 24/12 20:30 | 24/12 22:30 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
-| 24/12 20:30 | 24/12 21:00 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Inter 23/12/2026 | unknown | champions-league |
-| 24/12 21:00 | 24/12 21:30 | IT - Sky Sport Calcio |  | unknown |  |
-| 24/12 21:00 | 24/12 22:00 | IT - Sky Sport Legend | 1a parte | unknown | serie-b |
-| 24/12 21:03 | 24/12 21:52 | IT - ZONA DAZN | 13a g | unknown | serie-a |
-| 24/12 21:30 | 24/12 22:00 | IT - Sky Sport Calcio | Speciale Uel: Cammino Juventus | unknown |  |
-| 24/12 21:52 | 24/12 22:52 | IT - ZONA DAZN | 14a g | unknown | serie-a |
 | 24/12 22:00 | 25/12 02:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 24/12 22:00 | 25/12 02:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
 | 24/12 22:00 | 25/12 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
 | 24/12 22:00 | 25/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 24/12 22:00 | 25/12 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 24/12 22:00 | 24/12 22:30 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Como 23/12/2026 | unknown | champions-league |
-| 24/12 22:30 | 24/12 23:00 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Roma 23/12/2026 | unknown | champions-league |
-| 24/12 22:52 | 24/12 23:32 | IT - ZONA DAZN | Here We Go: Storia di Fabrizio Romano | unknown |  |
-| 24/12 22:55 | 24/12 23:45 | IT - Sky Sport Legend | Parte 1 | unknown |  |
-| 24/12 23:32 | 24/12 23:48 | IT - ZONA DAZN | Bordocam Juventus - Lazio 2026/27 | unknown |  |
 | 24/12 23:45 | 25/12 00:30 | IT - Sky Sport Legend | Tokyo | unknown |  |
 | 24/12 23:48 | 25/12 00:30 | IT - ZONA DAZN | Bordocam Como - Roma 2026/27 | unknown |  |
 | 25/12 00:00 | 25/12 02:23 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
@@ -196,6 +103,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 25/12 18:30 | 25/12 19:00 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Roma 23/12/2026 | unknown | champions-league |
 | 25/12 18:35 | 25/12 19:05 | IT - Sky Sport Legend | Vialli | unknown |  |
 | 25/12 19:15 | 25/12 20:58 | IT - ZONA DAZN | Lecce - Inter - Stag. 2026 Ep. 16a g. - Lecce - Inter | unknown | serie-a |
+| 25/12 19:30 | 25/12 20:00 | IT - Sky Sport Mix | Il Toro Di Mondonico | unknown |  |
 | 25/12 19:55 | 25/12 20:25 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
 | 25/12 20:15 | 25/12 20:45 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
 | 25/12 20:25 | 25/12 21:00 | IT - Sky Sport Calcio | Champions League: Messi tutti i gol | unknown | champions-league |
@@ -217,6 +125,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 25/12 23:30 | 25/12 23:55 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
 | 25/12 23:47 | 26/12 00:30 | IT - ZONA DAZN | Bordocam Napoli - Como 2026/27 | unknown |  |
 | 26/12 00:00 | 26/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 26/12 00:25 | 26/12 01:25 | IT - Sky Sport Mix | Lippi | unknown |  |
 | 26/12 00:30 | 26/12 02:15 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
 | 26/12 00:55 | 26/12 01:45 | IT - Sky Sport Calcio | Forti come un leone | unknown |  |
 | 26/12 01:45 | 26/12 02:30 | IT - Sky Sport Calcio | Ep.2 | unknown |  |
@@ -254,8 +163,8 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 26/12 11:40 | 26/12 13:25 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
 | 26/12 12:00 | 26/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 26/12 13:23 | 26/12 14:20 | IT - ZONA DAZN | 14a g | unknown | serie-a |
-| 26/12 13:25 | 26/12 15:25 | IT - Sky Sport 4K | Aston Villa - Leeds United | live |  |
-| 26/12 13:25 | 26/12 15:30 | IT - Sky Sport Calcio | Aston Villa - Leeds United | live |  |
+| 26/12 13:25 | 26/12 15:25 | IT - Sky Sport 4K | Aston Villa - Leeds United | unknown |  |
+| 26/12 13:25 | 26/12 15:30 | IT - Sky Sport Calcio | Aston Villa - Leeds United | unknown |  |
 | 26/12 14:00 | 26/12 15:30 | IT - Sky Sport 251 | Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST | unknown |  |
 | 26/12 14:00 | 26/12 15:30 | IT - Sky Sport 252 | Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST | unknown |  |
 | 26/12 14:00 | 26/12 15:30 | IT - Sky Sport 253 | Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST | unknown |  |
@@ -265,34 +174,37 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 26/12 14:50 | 26/12 15:12 | IT - ZONA DAZN | Bordocam Roma - Inter 2026/27 | unknown |  |
 | 26/12 15:12 | 26/12 15:33 | IT - ZONA DAZN | Davide Frattesi | unknown |  |
 | 26/12 15:25 | 26/12 15:55 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 26/12 15:30 | 26/12 19:30 | IT - Sky Sport 251 | Fulham - Brighton | live |  |
-| 26/12 15:30 | 26/12 19:30 | IT - Sky Sport 252 | Ipswich - Brentford | live |  |
-| 26/12 15:30 | 26/12 19:30 | IT - Sky Sport 253 | Everton - Sunderland | live |  |
+| 26/12 15:30 | 26/12 19:30 | IT - Sky Sport 251 | Fulham - Brighton | unknown |  |
+| 26/12 15:30 | 26/12 19:30 | IT - Sky Sport 252 | Ipswich - Brentford | unknown |  |
+| 26/12 15:30 | 26/12 19:30 | IT - Sky Sport 253 | Everton - Sunderland | unknown |  |
 | 26/12 15:30 | 26/12 15:55 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
 | 26/12 15:33 | 26/12 15:54 | IT - ZONA DAZN | Bordocam Napoli - Roma  2026/27 | unknown |  |
 | 26/12 15:50 | 26/12 18:30 | IT - RAI Sport | Pallavolo: Serie A Femminile | unknown | serie-a |
 | 26/12 15:50 | 26/12 18:30 | IT - Rai Sport 1 | Pallavolo: Serie A Femminile | unknown | serie-a |
 | 26/12 15:54 | 26/12 16:14 | IT - ZONA DAZN | Bordocam Milan - Inter 2026/27 | unknown |  |
-| 26/12 15:55 | 26/12 17:55 | IT - Sky Sport 4K | Tottenham - Bournemouth | live |  |
-| 26/12 15:55 | 26/12 17:55 | IT - Sky Sport Calcio | Tottenham - Bournemouth | live |  |
+| 26/12 15:55 | 26/12 17:55 | IT - Sky Sport 4K | Tottenham - Bournemouth | unknown |  |
+| 26/12 15:55 | 26/12 17:55 | IT - Sky Sport Calcio | Tottenham - Bournemouth | unknown |  |
 | 26/12 16:14 | 26/12 16:34 | IT - ZONA DAZN | Jean Butez | unknown | serie-a |
 | 26/12 16:34 | 26/12 16:50 | IT - ZONA DAZN | Bordocam Milan - Parma 2026/27 | unknown |  |
 | 26/12 17:55 | 26/12 18:25 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
 | 26/12 18:00 | 26/12 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 26/12 18:00 | 26/12 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
+| 26/12 18:00 | 26/12 18:30 | IT - Sky Sport Mix | Il Toro Di Mondonico | unknown |  |
 | 26/12 18:00 | 27/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 26/12 18:10 | 26/12 18:25 | IT - Sky Sport Calcio | Programmazione non disponibile | unknown |  |
-| 26/12 18:25 | 26/12 20:25 | IT - Sky Sport 4K | Hull City - Liverpool | live |  |
-| 26/12 18:25 | 26/12 20:30 | IT - Sky Sport Calcio | Hull City - Liverpool | live |  |
+| 26/12 18:25 | 26/12 20:25 | IT - Sky Sport 4K | Hull City - Liverpool | unknown |  |
+| 26/12 18:25 | 26/12 20:30 | IT - Sky Sport Calcio | Hull City - Liverpool | unknown |  |
 | 26/12 18:30 | 26/12 21:00 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 26/12 18:30 | 26/12 21:00 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 26/12 18:30 | 26/12 20:15 | IT - Sky Sport Legend | Inter - Lazio 1998 | unknown |  |
+| 26/12 18:45 | 26/12 19:00 | IT - Sky Sport Mix | Ep.32 | unknown |  |
+| 26/12 19:00 | 26/12 20:00 | IT - Sky Sport Mix | Lippi | unknown |  |
 | 26/12 19:30 | 26/12 23:30 | IT - Sky Sport 251 | Signing Off | unknown |  |
 | 26/12 20:25 | 26/12 20:55 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |
 | 26/12 20:30 | 26/12 20:55 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
 | 26/12 20:30 | 26/12 21:05 | IT - Sky Sport Legend | Batistuta | unknown |  |
-| 26/12 20:55 | 26/12 23:00 | IT - Sky Sport 4K | Newcastle - Manchester City | live |  |
-| 26/12 20:55 | 26/12 23:00 | IT - Sky Sport Calcio | Newcastle - Manchester City | live |  |
+| 26/12 20:55 | 26/12 23:00 | IT - Sky Sport 4K | Newcastle - Manchester City | unknown |  |
+| 26/12 20:55 | 26/12 23:00 | IT - Sky Sport Calcio | Newcastle - Manchester City | unknown |  |
 | 26/12 21:05 | 26/12 21:50 | IT - Sky Sport Legend | La maledizione | unknown |  |
 | 26/12 22:00 | 27/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 26/12 22:00 | 27/12 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
@@ -352,14 +264,14 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 27/12 13:30 | 27/12 14:00 | IT - Sky Sport Legend | Batistuta | unknown |  |
 | 27/12 14:00 | 27/12 18:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 27/12 14:00 | 27/12 18:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 27/12 15:00 | 27/12 17:00 | IT - Sky Sport 4K | Coventry City - Chelsea | live |  |
-| 27/12 15:00 | 27/12 17:00 | IT - Sky Sport Calcio | Coventry City - Chelsea | live |  |
+| 27/12 15:00 | 27/12 17:00 | IT - Sky Sport 4K | Coventry City - Chelsea | unknown |  |
+| 27/12 15:00 | 27/12 17:00 | IT - Sky Sport Calcio | Coventry City - Chelsea | unknown |  |
 | 27/12 17:00 | 27/12 21:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 27/12 17:00 | 27/12 17:30 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |
 | 27/12 17:00 | 27/12 17:30 | IT - Sky Sport Calcio |  | unknown |  |
 | 27/12 17:03 | 27/12 18:52 | IT - ZONA DAZN | Atalanta - Napoli | unknown | serie-a |
-| 27/12 17:30 | 27/12 19:30 | IT - Sky Sport 4K | Manchester United - Nottingham Forest | live |  |
-| 27/12 17:30 | 27/12 19:30 | IT - Sky Sport Calcio | Manchester United - Nottingham Forest | live |  |
+| 27/12 17:30 | 27/12 19:30 | IT - Sky Sport 4K | Manchester United - Nottingham Forest | unknown |  |
+| 27/12 17:30 | 27/12 19:30 | IT - Sky Sport Calcio | Manchester United - Nottingham Forest | unknown |  |
 | 27/12 17:30 | 27/12 18:15 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
 | 27/12 18:00 | 27/12 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 27/12 18:00 | 27/12 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
@@ -370,8 +282,8 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 27/12 19:30 | 27/12 20:00 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
 | 27/12 19:41 | 27/12 20:00 | IT - ZONA DAZN | La visione di Spalletti | unknown |  |
 | 27/12 19:45 | 27/12 20:15 | IT - Sky Sport Legend | Vialli | unknown |  |
-| 27/12 20:00 | 27/12 22:00 | IT - Sky Sport 4K | Crystal Palace - Arsenal | live |  |
-| 27/12 20:00 | 27/12 22:00 | IT - Sky Sport Calcio | Crystal Palace - Arsenal | live |  |
+| 27/12 20:00 | 27/12 22:00 | IT - Sky Sport 4K | Crystal Palace - Arsenal | unknown |  |
+| 27/12 20:00 | 27/12 22:00 | IT - Sky Sport Calcio | Crystal Palace - Arsenal | unknown |  |
 | 27/12 20:15 | 27/12 20:45 | IT - Sky Sport Legend | Milito | unknown |  |
 | 27/12 21:00 | 28/12 01:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 27/12 22:00 | 28/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
@@ -389,6 +301,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 28/12 01:15 | 28/12 03:15 | IT - Sky Sport Calcio | Manchester United - Nottingham Forest | unknown |  |
 | 28/12 02:00 | 28/12 06:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 28/12 02:00 | 28/12 06:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
+| 28/12 02:00 | 28/12 03:00 | IT - Sky Sport Mix | Lippi | unknown |  |
 | 28/12 02:15 | 28/12 04:00 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
 | 28/12 02:30 | 28/12 04:30 | IT - Sky Sport Legend | Roma - Feyenoord | unknown |  |
 | 28/12 03:15 | 28/12 03:30 | IT - Sky Sport Calcio | Tutti i gol di Del Piero in Champions | unknown | champions-league |
@@ -428,6 +341,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 28/12 14:00 | 28/12 18:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 28/12 14:00 | 28/12 15:45 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
 | 28/12 14:00 | 28/12 16:00 | IT - Sky Sport Calcio | Coventry City - Chelsea | unknown |  |
+| 28/12 14:30 | 28/12 15:30 | IT - Sky Sport Mix | Lippi | unknown |  |
 | 28/12 15:45 | 28/12 16:00 | IT - Sky Sport Legend | Gli invincibili | unknown |  |
 | 28/12 16:00 | 28/12 18:00 | IT - Sky Sport Calcio | Manchester United - Nottingham Forest | unknown |  |
 | 28/12 17:00 | 28/12 21:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
@@ -517,12 +431,13 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 29/12 19:00 | 29/12 19:30 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
 | 29/12 19:21 | 29/12 19:36 | IT - ZONA DAZN | Bordocam Lazio - Milan 2026/27 | unknown |  |
 | 29/12 19:30 | 29/12 21:15 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
+| 29/12 19:30 | 29/12 20:00 | IT - Sky Sport Mix | Il Toro Di Mondonico | unknown |  |
 | 29/12 19:36 | 29/12 20:00 | IT - ZONA DAZN | Bordocam Roma - Inter 2026/27 | unknown |  |
-| 29/12 20:00 | 30/12 00:00 | IT - Sky Sport 251 | Hull City - Leeds United | live |  |
+| 29/12 20:00 | 30/12 00:00 | IT - Sky Sport 251 | Hull City - Leeds United | unknown |  |
 | 29/12 20:00 | 29/12 20:30 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
-| 29/12 20:30 | 29/12 22:30 | IT - Sky Sport Calcio | Tottenham - Brighton | live |  |
+| 29/12 20:30 | 29/12 22:30 | IT - Sky Sport Calcio | Tottenham - Brighton | unknown |  |
 | 29/12 20:30 | 29/12 21:00 | IT - Sky Sport Legend | Lo sbarco del fenomeno: Ronnie e l'Inter | unknown |  |
-| 29/12 21:15 | 29/12 23:15 | IT - Sky Sport 4K | Everton - Manchester City | live |  |
+| 29/12 21:15 | 29/12 23:15 | IT - Sky Sport 4K | Everton - Manchester City | unknown |  |
 | 29/12 22:00 | 30/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 29/12 22:00 | 30/12 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 29/12 22:30 | 30/12 02:30 | IT - Sky Sport 254 | Signing Off | unknown |  |
@@ -537,6 +452,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 30/12 00:00 | 30/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 30/12 00:15 | 30/12 01:00 | IT - Sky Sport Calcio | Tokyo | unknown |  |
 | 30/12 00:30 | 30/12 04:30 | IT - Sky Sport 253 | Signing Off | unknown |  |
+| 30/12 00:30 | 30/12 01:30 | IT - Sky Sport Mix | Lippi | unknown |  |
 | 30/12 01:00 | 30/12 02:00 | IT - Sky Sport Calcio | Premier League Review | unknown |  |
 | 30/12 01:45 | 30/12 02:00 | IT - Sky Sport 4K | Betis - Como | unknown |  |
 | 30/12 02:00 | 30/12 06:00 | IT - Sky Sport 255 | Next Game: Crystal P. - Bournemouth on 2026-12-30 at 02:00PM EST | unknown |  |
@@ -586,6 +502,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 30/12 14:00 | 30/12 18:00 | IT - Sky Sport 255 | Next Game: Crystal P. - Bournemouth on 2026-12-30 at 02:00PM EST | unknown |  |
 | 30/12 14:00 | 30/12 18:00 | IT - Sky Sport 256 | Next Game: Ipswich - Chelsea on 2026-12-30 at 03:00PM EST | unknown |  |
 | 30/12 14:00 | 30/12 15:30 | IT - Sky Sport Legend | Aldair: Cuore giallorosso | unknown |  |
+| 30/12 14:00 | 30/12 15:00 | IT - Sky Sport Mix | Lippi | unknown |  |
 | 30/12 14:15 | 30/12 16:15 | IT - Sky Sport Calcio | Everton - Manchester City | unknown |  |
 | 30/12 15:15 | 30/12 17:15 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
 | 30/12 15:45 | 30/12 16:45 | IT - Sky Sport Legend | Parte 1 | unknown |  |
@@ -601,22 +518,24 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 30/12 18:00 | 30/12 20:00 | IT - Sky Sport 255 | Next Game: Crystal P. - Bournemouth on 2026-12-30 at 02:00PM EST | unknown |  |
 | 30/12 18:00 | 30/12 21:00 | IT - Sky Sport 256 | Next Game: Ipswich - Chelsea on 2026-12-30 at 03:00PM EST | unknown |  |
 | 30/12 18:00 | 30/12 20:00 | IT - Sky Sport Calcio | Tottenham - Brighton | unknown |  |
+| 30/12 18:00 | 30/12 18:30 | IT - Sky Sport Mix | Il Toro Di Mondonico | unknown |  |
 | 30/12 18:00 | 31/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 30/12 18:45 | 30/12 20:30 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
+| 30/12 18:45 | 30/12 19:00 | IT - Sky Sport Mix | Ep.32 | unknown |  |
 | 30/12 19:15 | 30/12 20:00 | IT - Sky Sport Legend | Parte 1 | unknown |  |
 | 30/12 19:28 | 30/12 19:44 | IT - ZONA DAZN | Bordocam Juventus - Lazio 2026/27 | unknown |  |
 | 30/12 19:44 | 30/12 20:00 | IT - ZONA DAZN | Diego Moreira | unknown |  |
-| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 251 | Fulham - Arsenal | live |  |
-| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 252 | Manchester Utd - Sunderland | live |  |
-| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 253 | Newcastle - Nottingham F. | live |  |
-| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 254 | Coventry - Brentford | live |  |
-| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 255 | Crystal P. - Bournemouth | live |  |
+| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 251 | Fulham - Arsenal | unknown |  |
+| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 252 | Manchester Utd - Sunderland | unknown |  |
+| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 253 | Newcastle - Nottingham F. | unknown |  |
+| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 254 | Coventry - Brentford | unknown |  |
+| 30/12 20:00 | 31/12 00:00 | IT - Sky Sport 255 | Crystal P. - Bournemouth | unknown |  |
 | 30/12 20:00 | 30/12 20:30 | IT - Sky Sport Calcio | Golden Boy 2026 | unknown |  |
 | 30/12 20:00 | 30/12 21:45 | IT - Sky Sport Legend | Quarti di finale di ritorno: Barcellona - Arsenal 06/04/10 | unknown | champions-league |
-| 30/12 20:30 | 30/12 22:30 | IT - Sky Sport 4K | Fulham - Arsenal | live |  |
+| 30/12 20:30 | 30/12 22:30 | IT - Sky Sport 4K | Fulham - Arsenal | unknown |  |
 | 30/12 20:30 | 30/12 23:15 | IT - Sky Sport Calcio | 18ga Diretta Gol | live |  |
-| 30/12 21:00 | 31/12 00:30 | IT - Sky Sport 256 | Ipswich - Chelsea | live |  |
-| 30/12 21:15 | 30/12 23:15 | IT - Sky Sport Arena | Aston Villa - Liverpool | live |  |
+| 30/12 21:00 | 31/12 00:30 | IT - Sky Sport 256 | Ipswich - Chelsea | unknown |  |
+| 30/12 21:15 | 30/12 23:15 | IT - Sky Sport Arena | Aston Villa - Liverpool | unknown |  |
 | 30/12 22:30 | 30/12 23:00 | IT - Sky Sport 4K | Olympiakos - Milan | unknown |  |
 | 30/12 23:00 | 31/12 00:45 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
 | 30/12 23:15 | 30/12 23:45 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T06:08:54.687304Z",
+  "updatedAt": "2026-12-25T13:54:06.399942Z",
   "timezone": "Europe/Rome",
   "programmes": [
     {
@@ -3038,6 +3038,44 @@
       "matchEligible": true
     },
     {
+      "id": "e379def027fa82059230b48e",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-26T18:30:00Z",
+      "endUtc": "2026-12-26T18:50:00Z",
+      "title": "Prepartita",
+      "subtitle": "",
+      "description": "... Serie A. - In attesa della sfida fra Virtus e Derthona, Giulia Cicchine' e Andrea Meneghin, con le interviste di Gaia Accoto, analizzano la tredicesima giornata di serie A.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": false
+    },
+    {
+      "id": "b49e233a4da854035195b011",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-26T18:50:00Z",
+      "endUtc": "2026-12-26T21:00:00Z",
+      "title": "Virtus Bologna -  Derthona Basket",
+      "subtitle": "",
+      "description": "... Basket Lega Basket Serie A. - La Virtus reduce da sette vittorie consecutive e prima in classifica in serie A ospita Tortona che si gioca le ultime speranze di qualificarsi per le Final 8 di coppa Italia. TC: Solaini-Macchi.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "e91b35553ba1763f77994d57",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -3174,6 +3212,25 @@
       "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
+    },
+    {
+      "id": "7c1ebabe66a29bebe33c24c9",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-26T21:00:00Z",
+      "endUtc": "2026-12-26T21:15:00Z",
+      "title": "Postpartita",
+      "subtitle": "",
+      "description": "... Serie A. - La partita fra Virtus e Derthona e' appena finita: tutti i commenti, gli approfondimenti nello studio di Giulia Cicchine' e Andrea Meneghin, con le interviste di Gaia Accoto.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": false
     },
     {
       "id": "53244253a1e49d422ab788b3",
@@ -3600,6 +3657,25 @@
       "categories": [
         "Sport",
         "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7a5051393d9b3d39c92eed45",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-27T03:00:00Z",
+      "endUtc": "2026-12-27T05:00:00Z",
+      "title": "Virtus Bologna -  Derthona Basket",
+      "subtitle": "",
+      "description": "... Lega Basket Serie A. - La Virtus reduce da sette vittorie consecutive e prima in classifica in serie A ospita Tortona che si gioca le ultime speranze di qualificarsi per le Final 8 di coppa Italia. TC: Solaini-Macchi.",
+      "categories": [
+        "Sport",
+        "Basket"
       ],
       "competitions": [
         "serie-a"
@@ -4106,6 +4182,25 @@
       "matchEligible": true
     },
     {
+      "id": "4422b2c54ff2b7059ba05877",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-27T10:15:00Z",
+      "endUtc": "2026-12-27T12:10:00Z",
+      "title": "Virtus Bologna -  Derthona Basket",
+      "subtitle": "",
+      "description": "... Lega Basket Serie A. - La Virtus reduce da sette vittorie consecutive e prima in classifica in serie A ospita Tortona che si gioca le ultime speranze di qualificarsi per le Final 8 di coppa Italia. TC: Solaini-Macchi.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "36fbfaff33a14841e48cf90c",
       "channelId": "SkySport24.it",
       "source": "it",
@@ -4336,6 +4431,44 @@
       "matchEligible": true
     },
     {
+      "id": "0f074462afd6c4b9b31a5e02",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-27T14:30:00Z",
+      "endUtc": "2026-12-27T14:50:00Z",
+      "title": "Prepartita",
+      "subtitle": "",
+      "description": "... Serie A. - In attesa della sfida fra Olimpia e Maxima, Giulia Cicchine' e Chicca Macchi, con le interviste di Gaia Accoto, analizzano la tredicesima giornata di serie A.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": false
+    },
+    {
+      "id": "b94e52f3590cd4f6c85bcde4",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-27T14:50:00Z",
+      "endUtc": "2026-12-27T17:00:00Z",
+      "title": "Olimpia Milano - Maxima Roma",
+      "subtitle": "",
+      "description": "... Roma Lega Basket Serie A. - From Unipol Forum in Milan, Italy.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "800c8532774d257f53c2d700",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -4551,6 +4684,25 @@
       "matchEligible": true
     },
     {
+      "id": "669c02e3fa33ff1637bedbcf",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-27T17:00:00Z",
+      "endUtc": "2026-12-27T17:15:00Z",
+      "title": "Postpartita",
+      "subtitle": "",
+      "description": "... Serie A. - La partita fra Olimpia e Maxima e' appena finita: tutti i commenti, gli approfondimenti nello studio di Giulia Cicchine' e Chicca Macchi, con le interviste di Gaia Accoto.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": false
+    },
+    {
       "id": "f6e731e6886e85c748a056cb",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -4735,6 +4887,25 @@
       "categories": [
         "Sport",
         "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6b7762b8a50df86c83ee07be",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-27T20:35:00Z",
+      "endUtc": "2026-12-27T22:25:00Z",
+      "title": "Olimpia Milano - Maxima Roma",
+      "subtitle": "",
+      "description": "... Basket Serie A. - From Unipol Forum in Milan, Italy.",
+      "categories": [
+        "Sport",
+        "Basket"
       ],
       "competitions": [
         "serie-a"
@@ -4934,6 +5105,25 @@
       "categories": [
         "Sport",
         "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b1754c1be31a88a404bc7f5f",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-27T22:55:00Z",
+      "endUtc": "2026-12-28T01:00:00Z",
+      "title": "Virtus Bologna -  Derthona Basket",
+      "subtitle": "",
+      "description": "... Lega Basket Serie A. - La Virtus reduce da sette vittorie consecutive e prima in classifica in serie A ospita Tortona che si gioca le ultime speranze di qualificarsi per le Final 8 di coppa Italia. TC: Solaini-Macchi.",
+      "categories": [
+        "Sport",
+        "Basket"
       ],
       "competitions": [
         "serie-a"
@@ -5212,6 +5402,25 @@
       "matchEligible": true
     },
     {
+      "id": "9b3aa09da36dc1538282786f",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-28T02:00:00Z",
+      "endUtc": "2026-12-28T04:00:00Z",
+      "title": "Olimpia Milano - Maxima Roma",
+      "subtitle": "",
+      "description": "... Basket Serie A. - From Unipol Forum in Milan, Italy.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "cbb65d0f61b10b7c0eb71356",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -5448,6 +5657,25 @@
       "matchEligible": true
     },
     {
+      "id": "064c9977b20abdca8343927e",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-28T05:00:00Z",
+      "endUtc": "2026-12-28T07:00:00Z",
+      "title": "Virtus Bologna -  Derthona Basket",
+      "subtitle": "",
+      "description": "... Lega Basket Serie A. - La Virtus reduce da sette vittorie consecutive e prima in classifica in serie A ospita Tortona che si gioca le ultime speranze di qualificarsi per le Final 8 di coppa Italia. TC: Solaini-Macchi.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "2e2c293ca3e394ddb604758e",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -5621,6 +5849,25 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cf723c9ac4edba706291f976",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-28T10:10:00Z",
+      "endUtc": "2026-12-28T12:10:00Z",
+      "title": "Olimpia Milano - Maxima Roma",
+      "subtitle": "",
+      "description": "... Basket Serie A. - From Unipol Forum in Milan, Italy.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -6121,6 +6368,25 @@
       "matchEligible": true
     },
     {
+      "id": "babba1268fdac974719d86d1",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-28T18:00:00Z",
+      "endUtc": "2026-12-28T19:50:00Z",
+      "title": "Virtus Bologna -  Derthona Basket",
+      "subtitle": "",
+      "description": "... Lega Basket Serie A. - La Virtus reduce da sette vittorie consecutive e prima in classifica in serie A ospita Tortona che si gioca le ultime speranze di qualificarsi per le Final 8 di coppa Italia. TC: Solaini-Macchi.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "890638bba550394168297ce1",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -6241,6 +6507,25 @@
         "Sports"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9b2ddbfe47a417b064df7a0a",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-28T20:10:00Z",
+      "endUtc": "2026-12-28T22:10:00Z",
+      "title": "Olimpia Milano - Maxima Roma",
+      "subtitle": "",
+      "description": "... Basket Serie A. - From Unipol Forum in Milan, Italy.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -7137,6 +7422,25 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "67a025c2201869e9ca967322",
+      "channelId": "skysportbasket.it",
+      "source": "it",
+      "startUtc": "2026-12-29T13:15:00Z",
+      "endUtc": "2026-12-29T15:15:00Z",
+      "title": "Olimpia Milano - Maxima Roma",
+      "subtitle": "",
+      "description": "... Basket Serie A. - From Unipol Forum in Milan, Italy.",
+      "categories": [
+        "Sport",
+        "Basket"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },

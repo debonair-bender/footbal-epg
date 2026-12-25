@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T06:08:54.687304Z",
+  "updatedAt": "2026-12-25T13:54:06.399942Z",
   "timezone": "Europe/Rome",
   "channels": [
     {
@@ -1273,6 +1273,33 @@
         "IT - ZONA DAZN 2"
       ],
       "family": "dazn",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "event-3946",
+      "names": [
+        "ZONA DAZN 2"
+      ],
+      "family": "dazn",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "rainews24.it",
+      "names": [
+        "Rai News 24"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "skysportbasket.it",
+      "names": [
+        "Sky Sport Basket"
+      ],
+      "family": "sky-sport",
       "source": "it",
       "aliases": []
     }

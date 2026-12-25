@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T13:54:06.399942Z",
+  "updatedAt": "2026-12-25T19:53:18.705960Z",
   "timezone": "Europe/Rome",
   "channels": [
     {
@@ -1277,7 +1277,7 @@
       "aliases": []
     },
     {
-      "id": "event-3946",
+      "id": "event-24220",
       "names": [
         "ZONA DAZN 2"
       ],
@@ -1286,9 +1286,117 @@
       "aliases": []
     },
     {
+      "id": "rai1101.it",
+      "names": [
+        "Rai 1 101"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "rai2102.it",
+      "names": [
+        "Rai 2 102"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "rai3103.it",
+      "names": [
+        "Rai 3 103"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "rai45021.it",
+      "names": [
+        "Rai 4 5021"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "rai55023.it",
+      "names": [
+        "Rai 5 5023"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "raigulp5042.it",
+      "names": [
+        "Rai Gulp 5042"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "raimovie5024.it",
+      "names": [
+        "Rai Movie 5024"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
       "id": "rainews24.it",
       "names": [
         "Rai News 24"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "rainews24508.it",
+      "names": [
+        "Rai News 24 508"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "raipremium5025.it",
+      "names": [
+        "Rai Premium 5025"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "raisport227.it",
+      "names": [
+        "RAI Sport 227"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "raistoria5054.it",
+      "names": [
+        "Rai Storia 5054"
+      ],
+      "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "raiyoyo5043.it",
+      "names": [
+        "Rai Yoyo 5043"
       ],
       "family": "rai",
       "source": "it",

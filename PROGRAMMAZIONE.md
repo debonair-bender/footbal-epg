@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-25T13:54:06.399942Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-25T19:53:18.705960Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -23,6 +23,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | --- | --- | --- | --- | --- | --- |
 | 25/12 00:00 | 25/12 02:23 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 25/12 00:00 | 25/12 02:23 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
+| 25/12 00:00 | 25/12 02:23 | RAI Sport 227 | Stag. 2026 - Pallavolo: Serie A Maschile | unknown | serie-a |
 | 25/12 01:25 | 25/12 01:55 | IT - Sky Sport Calcio | Ep.30 | unknown |  |
 | 25/12 01:55 | 25/12 04:00 | IT - Sky Sport Calcio | Manchester City - Napoli | unknown | champions-league |
 | 25/12 01:55 | 25/12 03:50 | IT - Sky Sport Max | Roma - Juventus Serie A | unknown | serie-a |
@@ -82,6 +83,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 25/12 16:40 | 25/12 17:40 | IT - Sky Sport Legend | Ep. 1 | unknown |  |
 | 25/12 17:00 | 25/12 17:30 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Como 23/12/2026 | unknown | champions-league |
 | 25/12 17:30 | 25/12 18:00 | IT - Sky Sport Calcio |  | unknown |  |
+| 25/12 17:32 | 25/12 18:29 | Rai 5 5023 | Lasciateci Perdere | unknown |  |
 | 25/12 18:00 | 25/12 22:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 25/12 18:00 | 25/12 22:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
 | 25/12 18:00 | 25/12 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
@@ -107,6 +109,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 25/12 22:00 | 26/12 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 25/12 22:34 | 25/12 22:50 | IT - ZONA DAZN | Bordocam Milan - Parma 2026/27 | unknown |  |
 | 25/12 22:45 | 26/12 00:30 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
+| 25/12 22:45 | 25/12 22:55 | Rai Yoyo 5043 | Carletto - Stag. 1 Ep. 14 - La zattera | unknown |  |
 | 25/12 22:50 | 26/12 00:40 | IT - Sky Sport Legend | Milan - Barcellona 1994 | unknown | champions-league |
 | 25/12 22:50 | 25/12 23:10 | IT - ZONA DAZN | Jean Butez | unknown | serie-a |
 | 25/12 23:00 | 25/12 23:30 | IT - Sky Sport Calcio | Speciale Uel: Cammino Juventus | unknown |  |
@@ -187,6 +190,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 26/12 18:30 | 26/12 21:00 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 26/12 18:30 | 26/12 21:00 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 26/12 18:30 | 26/12 20:15 | IT - Sky Sport Legend | Inter - Lazio 1998 | unknown |  |
+| 26/12 18:30 | 26/12 21:00 | RAI Sport 227 | Pallavolo: Serie A Maschile 2026 | unknown | serie-a |
 | 26/12 18:45 | 26/12 19:00 | IT - Sky Sport Mix | Ep.32 | unknown |  |
 | 26/12 19:00 | 26/12 20:00 | IT - Sky Sport Mix | Lippi | unknown |  |
 | 26/12 19:30 | 26/12 23:30 | IT - Sky Sport 251 | Signing Off | unknown |  |
@@ -201,6 +205,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 26/12 22:00 | 27/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 26/12 22:00 | 27/12 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 26/12 22:00 | 26/12 22:15 | Sky Sport Basket | Postpartita | unknown | serie-a |
+| 26/12 22:25 | 26/12 22:30 | Rai Yoyo 5043 | Carletto - Stag. 1 Ep. 16 - Il trasloco | unknown |  |
 | 26/12 22:27 | 27/12 00:30 | IT - ZONA DAZN | Milan - Como | unknown | serie-a |
 | 26/12 23:00 | 26/12 23:15 | IT - Sky Sport 4K | Betis - Como | unknown |  |
 | 26/12 23:00 | 26/12 23:45 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
@@ -222,6 +227,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 27/12 02:30 | 27/12 03:30 | IT - Sky Sport Calcio | Ep.8 | unknown |  |
 | 27/12 03:00 | 27/12 05:25 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 27/12 03:00 | 27/12 05:25 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
+| 27/12 03:00 | 27/12 05:25 | RAI Sport 227 | Pallavolo: Serie A Maschile 2026 | unknown | serie-a |
 | 27/12 03:30 | 27/12 07:30 | IT - Sky Sport 251 | Signing Off | unknown |  |
 | 27/12 03:30 | 27/12 05:30 | IT - Sky Sport Calcio | Tottenham - Bournemouth | unknown |  |
 | 27/12 04:00 | 27/12 06:00 | IT - Sky Sport NBA | Virtus Bologna -  Derthona Basket Lega Basket Serie A | unknown | serie-a |
@@ -279,6 +285,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 27/12 17:30 | 27/12 18:15 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
 | 27/12 17:55 | 27/12 20:30 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 27/12 17:55 | 27/12 20:30 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
+| 27/12 17:55 | 27/12 20:30 | RAI Sport 227 | Pallavolo: Serie A Maschile 2026 | unknown | serie-a |
 | 27/12 18:00 | 27/12 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 27/12 18:00 | 27/12 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
 | 27/12 18:00 | 28/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
@@ -304,6 +311,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 27/12 22:35 | 28/12 00:45 | IT - RAI Sport | Pallavolo: Serie A Femminile | unknown | serie-a |
 | 27/12 22:35 | 28/12 00:45 | IT - Rai Sport 1 | Pallavolo: Serie A Femminile | unknown | serie-a |
 | 27/12 23:00 | 28/12 00:45 | IT - Sky Sport Calcio | Coventry City - Chelsea | unknown |  |
+| 27/12 23:25 | 28/12 00:15 | Rai Storia 5054 | Storia POP - Stag. 2 Ep. 92 - Una vita da goal | unknown |  |
 | 27/12 23:36 | 28/12 00:30 | IT - ZONA DAZN | Bordocam Inter - Napoli 2026/27 | unknown |  |
 | 27/12 23:55 | 28/12 02:00 | IT - Sky Sport NBA | Virtus Bologna -  Derthona Basket Lega Basket Serie A | unknown | serie-a |
 | 27/12 23:55 | 28/12 02:00 | Sky Sport Basket | Virtus Bologna -  Derthona Basket | unknown | serie-a |
@@ -312,6 +320,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 28/12 00:45 | 28/12 03:00 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 28/12 00:45 | 28/12 03:00 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 28/12 00:45 | 28/12 01:15 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
+| 28/12 00:50 | 28/12 03:10 | RAI Sport 227 | Pallavolo: Serie A Maschile 2026 | unknown | serie-a |
 | 28/12 01:00 | 28/12 01:30 | IT - Sky Sport24 | Ep3 Premier League Remix | unknown |  |
 | 28/12 01:00 | 28/12 05:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 28/12 01:15 | 28/12 03:15 | IT - Sky Sport Calcio | Manchester United - Nottingham Forest | unknown |  |

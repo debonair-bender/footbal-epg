@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T13:54:06.399942Z",
+  "updatedAt": "2026-12-25T19:53:18.705960Z",
   "timezone": "Europe/Rome",
   "programmes": [
     {
@@ -34,6 +34,24 @@
       "categories": [
         "Sport",
         "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "92b3fc6accdb30b0f4e1a1a3",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-24T23:00:00Z",
+      "endUtc": "2026-12-25T01:23:00Z",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
+      "subtitle": "",
+      "description": "St2026 11a giornata: Modena - Milano - Nell'11 giornata della SuperLega Credem Banca 2026-2027, Valsa Group Modena e Allianz Milano si affrontano in una nuova sfida del massimo campionato italiano di pallavolo maschile.",
+      "categories": [
+        "Intrattenimento"
       ],
       "competitions": [
         "serie-a"
@@ -1112,6 +1130,23 @@
       "matchEligible": true
     },
     {
+      "id": "8d622638bf41bac1ab32fc94",
+      "channelId": "rai55023.it",
+      "source": "it",
+      "startUtc": "2026-12-25T16:32:00Z",
+      "endUtc": "2026-12-25T17:29:00Z",
+      "title": "Lasciateci Perdere",
+      "subtitle": "",
+      "description": "Undici ragazzi ciechi e una passione in comune: il calcio. Sono i giocatori della Nazionale italiana non vedenti che per la prima volta nella storia del nostro Paese partecipano ai mondiali in Ingh...",
+      "categories": [
+        "Mondo e Tendenze",
+        "Documentario"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "f53c50bd1261229865158302",
       "channelId": "SkySport251.it",
       "source": "it",
@@ -1557,6 +1592,23 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9da7c33b46f43bf6240ea765",
+      "channelId": "raiyoyo5043.it",
+      "source": "it",
+      "startUtc": "2026-12-25T21:45:00Z",
+      "endUtc": "2026-12-25T21:55:00Z",
+      "title": "Carletto - Stag. 1 Ep. 14 - La zattera",
+      "subtitle": "",
+      "description": "St1 Ep14 La zattera - La partita di calcio di Monica e Carletto prende una piega inaspettata quando la palla finisce nello stagno. I due amici provano a costruire una zattera, ma ogni idea sembra piu' buffa della preced...",
+      "categories": [
+        "Ragazzi e Musica",
+        "Cartoni Animati"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -2986,6 +3038,24 @@
       "matchEligible": true
     },
     {
+      "id": "b89ce56a36d3783216d7dc1f",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-26T17:30:00Z",
+      "endUtc": "2026-12-26T20:00:00Z",
+      "title": "Pallavolo: Serie A Maschile 2026",
+      "subtitle": "",
+      "description": "St2026 2a giornata: Civitanova - Verona - Nel tradizionale appuntamento di Santo Stefano, la Cucine Lube Civitanova ospita Rana Verona all'Eurosuole Forum per la 12 giornata, prima del girone di ritorno, della SuperLega Credem Banca 2026-...",
+      "categories": [
+        "Intrattenimento"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "0747568179434e5af5e5e60c",
       "channelId": "SkySportMix.it",
       "source": "it",
@@ -3231,6 +3301,23 @@
       ],
       "broadcastType": "unknown",
       "matchEligible": false
+    },
+    {
+      "id": "72df3929759a8b1cd664cbb8",
+      "channelId": "raiyoyo5043.it",
+      "source": "it",
+      "startUtc": "2026-12-26T21:25:00Z",
+      "endUtc": "2026-12-26T21:30:00Z",
+      "title": "Carletto - Stag. 1 Ep. 16 - Il trasloco",
+      "subtitle": "",
+      "description": "St1 Ep16 Il trasloco - Stanco delle regole di casa che gli impediscono di giocare a calcio e fare rumore, Carletto decide di traslocare nella casetta sull'albero insieme a Monica. Ma ben presto scopre che vivere li' sign...",
+      "categories": [
+        "Ragazzi e Musica",
+        "Cartoni Animati"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
     },
     {
       "id": "53244253a1e49d422ab788b3",
@@ -3603,6 +3690,24 @@
       "categories": [
         "Sport",
         "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ccafa882cdd8a5ab627fee7e",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-27T02:00:00Z",
+      "endUtc": "2026-12-27T04:25:00Z",
+      "title": "Pallavolo: Serie A Maschile 2026",
+      "subtitle": "",
+      "description": "St2026 2a giornata: Civitanova - Verona - Nel tradizionale appuntamento di Santo Stefano, la Cucine Lube Civitanova ospita Rana Verona all'Eurosuole Forum per la 12 giornata, prima del girone di ritorno, della SuperLega Credem Banca 2026-...",
+      "categories": [
+        "Intrattenimento"
       ],
       "competitions": [
         "serie-a"
@@ -4629,6 +4734,24 @@
       "matchEligible": true
     },
     {
+      "id": "06354b657f856372997bfa6f",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-27T16:55:00Z",
+      "endUtc": "2026-12-27T19:30:00Z",
+      "title": "Pallavolo: Serie A Maschile 2026",
+      "subtitle": "",
+      "description": "St2026 12a giornata: Milano - Monza - L'Allianz Cloud ospita il derby lombardo tra Allianz Milano e Vero Volley Monza, valido per la prima giornata del girone di ritorno della SuperLega Credem Banca 2026-2027. I padroni di casa cercano...",
+      "categories": [
+        "Intrattenimento"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "7d4051b000b2e3d452c4c785",
       "channelId": "SkySport255.it",
       "source": "it",
@@ -5077,6 +5200,23 @@
       "matchEligible": true
     },
     {
+      "id": "ca5f7dad7ef922f2ba766ae4",
+      "channelId": "raistoria5054.it",
+      "source": "it",
+      "startUtc": "2026-12-27T22:25:00Z",
+      "endUtc": "2026-12-27T23:15:00Z",
+      "title": "Storia POP - Stag. 2 Ep. 92 - Una vita da goal",
+      "subtitle": "",
+      "description": "St2 Ep92 Una vita da goal - Puo' il calcio diventare uno strumento di democrazia? Per So'crates, capitano del Brasile e anima della Democracia Corinthiana, la risposta e' si': dentro e fuori dal campo sfida l'autoritarismo e...",
+      "categories": [
+        "Mondo e Tendenze",
+        "Storia"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "46fcaedd953ae210eb1d9567",
       "channelId": "ZONADAZN.it",
       "source": "it",
@@ -5221,6 +5361,24 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b1778fdf016c53d1a33295b3",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-27T23:50:00Z",
+      "endUtc": "2026-12-28T02:10:00Z",
+      "title": "Pallavolo: Serie A Maschile 2026",
+      "subtitle": "",
+      "description": "St2026 12a giornata: Milano - Monza - L'Allianz Cloud ospita il derby lombardo tra Allianz Milano e Vero Volley Monza, valido per la prima giornata del girone di ritorno della SuperLega Credem Banca 2026-2027. I padroni di casa cercano...",
+      "categories": [
+        "Intrattenimento"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },

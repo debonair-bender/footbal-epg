@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T19:53:18.705960Z",
+  "updatedAt": "2026-12-26T00:04:54.333610Z",
   "timezone": "Europe/Rome",
   "channels": [
     {
@@ -1277,18 +1277,9 @@
       "aliases": []
     },
     {
-      "id": "event-24220",
-      "names": [
-        "ZONA DAZN 2"
-      ],
-      "family": "dazn",
-      "source": "it",
-      "aliases": []
-    },
-    {
       "id": "rai1101.it",
       "names": [
-        "Rai 1 101"
+        "IT - Rai 1 101"
       ],
       "family": "rai",
       "source": "it",
@@ -1297,7 +1288,7 @@
     {
       "id": "rai2102.it",
       "names": [
-        "Rai 2 102"
+        "IT - Rai 2 102"
       ],
       "family": "rai",
       "source": "it",
@@ -1306,7 +1297,7 @@
     {
       "id": "rai3103.it",
       "names": [
-        "Rai 3 103"
+        "IT - Rai 3 103"
       ],
       "family": "rai",
       "source": "it",
@@ -1315,7 +1306,7 @@
     {
       "id": "rai45021.it",
       "names": [
-        "Rai 4 5021"
+        "IT - Rai 4 5021"
       ],
       "family": "rai",
       "source": "it",
@@ -1324,7 +1315,7 @@
     {
       "id": "rai55023.it",
       "names": [
-        "Rai 5 5023"
+        "IT - Rai 5 5023"
       ],
       "family": "rai",
       "source": "it",
@@ -1333,7 +1324,7 @@
     {
       "id": "raigulp5042.it",
       "names": [
-        "Rai Gulp 5042"
+        "IT - Rai Gulp 5042"
       ],
       "family": "rai",
       "source": "it",
@@ -1342,7 +1333,7 @@
     {
       "id": "raimovie5024.it",
       "names": [
-        "Rai Movie 5024"
+        "IT - Rai Movie 5024"
       ],
       "family": "rai",
       "source": "it",
@@ -1351,7 +1342,7 @@
     {
       "id": "rainews24.it",
       "names": [
-        "Rai News 24"
+        "IT - Rai News 24"
       ],
       "family": "rai",
       "source": "it",
@@ -1360,7 +1351,7 @@
     {
       "id": "rainews24508.it",
       "names": [
-        "Rai News 24 508"
+        "IT - Rai News 24 508"
       ],
       "family": "rai",
       "source": "it",
@@ -1369,7 +1360,7 @@
     {
       "id": "raipremium5025.it",
       "names": [
-        "Rai Premium 5025"
+        "IT - Rai Premium 5025"
       ],
       "family": "rai",
       "source": "it",
@@ -1378,7 +1369,7 @@
     {
       "id": "raisport227.it",
       "names": [
-        "RAI Sport 227"
+        "IT - RAI Sport 227"
       ],
       "family": "rai",
       "source": "it",
@@ -1387,7 +1378,7 @@
     {
       "id": "raistoria5054.it",
       "names": [
-        "Rai Storia 5054"
+        "IT - Rai Storia 5054"
       ],
       "family": "rai",
       "source": "it",
@@ -1396,7 +1387,7 @@
     {
       "id": "raiyoyo5043.it",
       "names": [
-        "Rai Yoyo 5043"
+        "IT - Rai Yoyo 5043"
       ],
       "family": "rai",
       "source": "it",
@@ -1405,7 +1396,7 @@
     {
       "id": "skysportbasket.it",
       "names": [
-        "Sky Sport Basket"
+        "IT - Sky Sport Basket"
       ],
       "family": "sky-sport",
       "source": "it",

@@ -1,223 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T13:13:16.776984Z",
+  "updatedAt": "2026-12-26T18:09:25.633408Z",
   "timezone": "Europe/Rome",
   "programmes": [
-    {
-      "id": "9d9571cae8237b5b89940b77",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-25T21:00:00Z",
-      "endUtc": "2026-12-26T01:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Fulham - Brighton on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "886605252fc5d2d27dff40cf",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-25T21:00:00Z",
-      "endUtc": "2026-12-26T01:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Brentford on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "132e61b99a74d3431de52def",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-25T21:00:00Z",
-      "endUtc": "2026-12-26T01:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Everton - Sunderland on 2026-12-26 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9ee7188598748075d00a3ca3",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-25T21:00:00Z",
-      "endUtc": "2026-12-26T01:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Crystal P. - Bournemouth on 2026-12-30 at 02:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "813938ce4405ba3059ff7bd5",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-25T21:00:00Z",
-      "endUtc": "2026-12-26T01:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Ipswich - Chelsea on 2026-12-30 at 03:00PM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "83e29806ee7eabb0f03315ed",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-12-25T21:45:00Z",
-      "endUtc": "2026-12-25T23:30:00Z",
-      "title": "Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026",
-      "subtitle": "Genoa - Udinese",
-      "description": "Entrambe reduci da un ko rispettivamente contro Atalanta e Frosinone. Udinese sempre ultima con un solo successo nelle ultime 5 sfide a Genova, 2 ko e 2 pari. TC: Davide Polizzi.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "52c6fa1ef74e46303e686429",
-      "channelId": "SkySportLegend.it",
-      "source": "it",
-      "startUtc": "2026-12-25T21:50:00Z",
-      "endUtc": "2026-12-25T23:40:00Z",
-      "title": "Milan - Barcellona 1994",
-      "subtitle": "1994, Finale: Milan - Barcellona",
-      "description": "... UEFA Champions League Story. - Il 18 Maggio 1994 ad Atene il Milan allenato da Fabio Capello e' in finale contro il Barcellona allenato da Johan Cruijff. Riviviamo una delle finali piu' esaltanti della storia rossonera.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "champions-league"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "dd48ab983bfe0b0ec6d03dc2",
-      "channelId": "ZONADAZN.it",
-      "source": "it",
-      "startUtc": "2026-12-25T22:47:00Z",
-      "endUtc": "2026-12-25T23:30:00Z",
-      "title": "Bordocam Napoli - Como 2026/27",
-      "subtitle": "",
-      "description": "Al Maradona, Napoli e Como si sono affrontate nella prima grande sfida di questo campionato. Rivivi le immagini piu' curiose da una posizione privilegiata con il Bordocam di Davide Bernardi.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2f314a1b89f1262224658f58",
-      "channelId": "ZONADAZN2.it",
-      "source": "it",
-      "startUtc": "2026-12-25T23:00:00Z",
-      "endUtc": "2026-12-26T05:00:00Z",
-      "title": "Nessun evento in onda",
-      "subtitle": "",
-      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
-      "categories": [
-        "Altri Programmi",
-        "Altri Canali"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5639aed46fffdf60aa82c043",
-      "channelId": "SkySportMix.it",
-      "source": "it",
-      "startUtc": "2026-12-25T23:25:00Z",
-      "endUtc": "2026-12-26T00:25:00Z",
-      "title": "Lippi",
-      "subtitle": "",
-      "description": "Giorgio Porra' racconta Marcello Lippi: il suo mare, le sue radici, Vialli e la Juve che nel 1996 conquisto' la Champions, preludio al trionfo Mondiale del 2006.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "91e780aff0b0344eee4f7ac2",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-12-25T23:30:00Z",
-      "endUtc": "2026-12-26T01:15:00Z",
-      "title": "Frosinone - Lazio",
-      "subtitle": "",
-      "description": "Ciociari sesti con 7 punti nelle ultime 3. Lazio sempre in vetta e imbattuta. + 5 su Inter e Milan. Non ha mai perso a Frosinone, 2 vittorie e un pareggio. TC: Gentile-Marchegiani.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "e071fcea4403a4b8b43c85ac",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2026-12-25T23:55:00Z",
-      "endUtc": "2026-12-26T00:45:00Z",
-      "title": "Forti come un leone",
-      "subtitle": "Ep.1",
-      "description": "Forti come un leone - Le origini del Toro di Radice e Pianelli: una squadra-famiglia che conquista il campionato con un calcio rivoluzionario e anima operaia.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
     {
       "id": "5298c70f8a9bcb4d09ad17be",
       "channelId": "SkySportCalcio.it",
@@ -1451,12 +1236,12 @@
       "matchEligible": true
     },
     {
-      "id": "b89ce56a36d3783216d7dc1f",
+      "id": "e7d5cc5e1c05418042049a64",
       "channelId": "raisport227.it",
       "source": "it",
       "startUtc": "2026-12-26T17:30:00Z",
       "endUtc": "2026-12-26T20:00:00Z",
-      "title": "Pallavolo: Serie A Maschile 2026",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
       "subtitle": "",
       "description": "St2026 2a giornata: Civitanova - Verona - Nel tradizionale appuntamento di Santo Stefano, la Cucine Lube Civitanova ospita Rana Verona all'Eurosuole Forum per la 12 giornata, prima del girone di ritorno, della SuperLega Credem Banca 2026-...",
       "categories": [
@@ -2111,12 +1896,12 @@
       "matchEligible": true
     },
     {
-      "id": "ccafa882cdd8a5ab627fee7e",
+      "id": "d1940e1410cd771a4bb85c95",
       "channelId": "raisport227.it",
       "source": "it",
       "startUtc": "2026-12-27T02:00:00Z",
       "endUtc": "2026-12-27T04:25:00Z",
-      "title": "Pallavolo: Serie A Maschile 2026",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
       "subtitle": "",
       "description": "St2026 2a giornata: Civitanova - Verona - Nel tradizionale appuntamento di Santo Stefano, la Cucine Lube Civitanova ospita Rana Verona all'Eurosuole Forum per la 12 giornata, prima del girone di ritorno, della SuperLega Credem Banca 2026-...",
       "categories": [
@@ -3181,12 +2966,12 @@
       "matchEligible": true
     },
     {
-      "id": "06354b657f856372997bfa6f",
+      "id": "4da6a34dc2da26fafdd7c1da",
       "channelId": "raisport227.it",
       "source": "it",
       "startUtc": "2026-12-27T16:55:00Z",
       "endUtc": "2026-12-27T19:30:00Z",
-      "title": "Pallavolo: Serie A Maschile 2026",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
       "subtitle": "",
       "description": "St2026 12a giornata: Milano - Monza - L'Allianz Cloud ospita il derby lombardo tra Allianz Milano e Vero Volley Monza, valido per la prima giornata del girone di ritorno della SuperLega Credem Banca 2026-2027. I padroni di casa cercano...",
       "categories": [
@@ -3812,12 +3597,12 @@
       "matchEligible": true
     },
     {
-      "id": "b1778fdf016c53d1a33295b3",
+      "id": "7831492c69d4f01756051ee0",
       "channelId": "raisport227.it",
       "source": "it",
-      "startUtc": "2026-12-27T23:50:00Z",
-      "endUtc": "2026-12-28T02:10:00Z",
-      "title": "Pallavolo: Serie A Maschile 2026",
+      "startUtc": "2026-12-27T23:45:00Z",
+      "endUtc": "2026-12-28T02:00:00Z",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
       "subtitle": "",
       "description": "St2026 12a giornata: Milano - Monza - L'Allianz Cloud ospita il derby lombardo tra Allianz Milano e Vero Volley Monza, valido per la prima giornata del girone di ritorno della SuperLega Credem Banca 2026-2027. I padroni di casa cercano...",
       "categories": [
@@ -4171,6 +3956,44 @@
       "matchEligible": true
     },
     {
+      "id": "5998470082dc9f1301cd1b88",
+      "channelId": "RAISport.it",
+      "source": "it",
+      "startUtc": "2026-12-28T05:00:00Z",
+      "endUtc": "2026-12-28T07:35:00Z",
+      "title": "Pallavolo: Serie A Femminile",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fd690f69fe33edb82ebb18ea",
+      "channelId": "RaiSport1.it",
+      "source": "it",
+      "startUtc": "2026-12-28T05:00:00Z",
+      "endUtc": "2026-12-28T07:35:00Z",
+      "title": "Pallavolo: Serie A Femminile",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "8d67b91c4348cfe7cabc79a3",
       "channelId": "SkySport255.it",
       "source": "it",
@@ -4243,6 +4066,25 @@
       "matchEligible": true
     },
     {
+      "id": "761df5080b66ba6ed53c92eb",
+      "channelId": "SkySportNBA.it",
+      "source": "it",
+      "startUtc": "2026-12-28T05:00:00Z",
+      "endUtc": "2026-12-28T07:00:00Z",
+      "title": "Virtus Bologna -  Derthona Basket Lega Basket Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "d4292f556eccaf176cd52665",
       "channelId": "ZONADAZN2.it",
       "source": "it",
@@ -4254,6 +4096,24 @@
       "categories": [
         "Altri Programmi",
         "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9fae04d5ae5176a85ed5c79e",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-28T05:00:00Z",
+      "endUtc": "2026-12-28T07:35:00Z",
+      "title": "Pallavolo: Serie A Femminile",
+      "subtitle": "",
+      "description": "Pallavolo. Serie A1 Tigota': Busto Arsizio-Conegliano -1a g.ta.",
+      "categories": [
+        "Intrattenimento"
       ],
       "competitions": [
         "serie-a"
@@ -4317,6 +4177,40 @@
       "matchEligible": true
     },
     {
+      "id": "75b35bec3a115f6e3fde239d",
+      "channelId": "raistoria5054.it",
+      "source": "it",
+      "startUtc": "2026-12-28T07:05:00Z",
+      "endUtc": "2026-12-28T07:35:00Z",
+      "title": "La legge",
+      "subtitle": "",
+      "description": "Il programma segue la vita e la carriera di un grande artista del calcio, attraverso gli occhi delle Teche Rai. Riemergono, cosi' racconti di sport e di vita, ed interviste di Edson Arantes do Nasc...",
+      "categories": [
+        "Mondo e Tendenze",
+        "Documentario"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cd1330c1271a82e53486deca",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-28T07:30:00Z",
+      "endUtc": "2026-12-28T08:00:00Z",
+      "title": "Ep3 Premier League Remix",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "3005d5b0d8a6a96012436057",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -4363,6 +4257,23 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "80d38c4afc9252d6ce68a5a1",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-28T08:30:00Z",
+      "endUtc": "2026-12-28T10:20:00Z",
+      "title": "Crystal Palace - Arsenal Premier League",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -4441,6 +4352,23 @@
       "matchEligible": true
     },
     {
+      "id": "9536bd50cecee4f5e35914fd",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-28T09:30:00Z",
+      "endUtc": "2026-12-28T10:00:00Z",
+      "title": "Ep3 Premier League Remix",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "c3cd6c8f537648a8055fccd4",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -4454,6 +4382,25 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cb192280caf93057ea85ba6d",
+      "channelId": "SkySportNBA.it",
+      "source": "it",
+      "startUtc": "2026-12-28T10:10:00Z",
+      "endUtc": "2026-12-28T12:10:00Z",
+      "title": "Olimpia Milano - Maxima Roma Serie A Basket Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -4585,6 +4532,23 @@
       "matchEligible": true
     },
     {
+      "id": "2a6da878931337679fff0c10",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-28T12:00:00Z",
+      "endUtc": "2026-12-28T12:30:00Z",
+      "title": "Il Calcio e' Servito",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "15ec228595f63a678f3e7444",
       "channelId": "SkySport251.it",
       "source": "it",
@@ -4631,6 +4595,23 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2ccb840ea9087fd8028a771b",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-28T12:30:00Z",
+      "endUtc": "2026-12-28T13:00:00Z",
+      "title": "Il calcio e' servito calciomercato",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -4777,6 +4758,25 @@
       "matchEligible": true
     },
     {
+      "id": "cac55331f93e9b685c9071e2",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-28T15:30:00Z",
+      "endUtc": "2026-12-28T17:25:00Z",
+      "title": "Lens - Como UEFA Champions League",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "b9f3ec732bef906ee8b654ba",
       "channelId": "SkySport251.it",
       "source": "it",
@@ -4899,6 +4899,23 @@
       "matchEligible": true
     },
     {
+      "id": "e56df1f6dc8835273f1e54a6",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2026-12-28T17:00:00Z",
+      "endUtc": "2026-12-28T18:15:00Z",
+      "title": "Globe Soccer Awards... (Diretta)",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "live",
+      "matchEligible": true
+    },
+    {
       "id": "7709a81ec4a3a8538999e24c",
       "channelId": "SkySport255.it",
       "source": "it",
@@ -4968,6 +4985,25 @@
       ],
       "competitions": [
         "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a8819672a8b964c9bb0a9b2f",
+      "channelId": "SkySportNBA.it",
+      "source": "it",
+      "startUtc": "2026-12-28T18:00:00Z",
+      "endUtc": "2026-12-28T19:50:00Z",
+      "title": "Virtus Bologna -  Derthona Basket Lega Basket Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
       ],
       "broadcastType": "unknown",
       "matchEligible": true
@@ -5045,6 +5081,62 @@
       "matchEligible": true
     },
     {
+      "id": "ae477a2bf3cd444e19389ee6",
+      "channelId": "RAISport.it",
+      "source": "it",
+      "startUtc": "2026-12-28T18:25:00Z",
+      "endUtc": "2026-12-28T19:30:00Z",
+      "title": "Serie B",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-b"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "66e10e899bcfd4b3fb68faf2",
+      "channelId": "RaiSport1.it",
+      "source": "it",
+      "startUtc": "2026-12-28T18:25:00Z",
+      "endUtc": "2026-12-28T19:30:00Z",
+      "title": "Serie B",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-b"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bc22db2604706ec958248ef7",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-28T18:25:00Z",
+      "endUtc": "2026-12-28T19:30:00Z",
+      "title": "Serie B",
+      "subtitle": "",
+      "description": "BordoCampo - Settimanale dedicato interamente alla cadetteria: sintesi, gol, interviste e analisi approfondite sui protagonisti del torneo di Serie B.",
+      "categories": [
+        "Intrattenimento"
+      ],
+      "competitions": [
+        "serie-b"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "aed1e9ca2c63fce3f5d07cfc",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -5112,6 +5204,25 @@
         "Sports"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d66dd1b3e6e15876dfe02ded",
+      "channelId": "SkySportNBA.it",
+      "source": "it",
+      "startUtc": "2026-12-28T20:10:00Z",
+      "endUtc": "2026-12-28T22:10:00Z",
+      "title": "Olimpia Milano - Maxima Roma Serie A Basket Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -5205,6 +5316,23 @@
       "matchEligible": true
     },
     {
+      "id": "4835e39fcb68cac5751a807a",
+      "channelId": "raigulp5042.it",
+      "source": "it",
+      "startUtc": "2026-12-28T21:55:00Z",
+      "endUtc": "2026-12-28T22:20:00Z",
+      "title": "La Compagnia dei Celestini - Stag. 2 Ep. 5 - Un match per Machos",
+      "subtitle": "",
+      "description": "St2 Ep5 Un match per Machos - Manuela e Samira vogliono iscriversi ad un torneo di calcio di tre contro tre organizzata dai ragazzi del quartiere, ma saranno discriminate in quanto ritenute non idonee ad uno sport \"per uomini\"....",
+      "categories": [
+        "Ragazzi e Musica",
+        "Cartoni Animati"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "7611a1dd8ddc556320a8d04d",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -5222,6 +5350,44 @@
       "matchEligible": true
     },
     {
+      "id": "494460f10bc7b9392d43e86a",
+      "channelId": "RAISport.it",
+      "source": "it",
+      "startUtc": "2026-12-28T22:30:00Z",
+      "endUtc": "2026-12-29T00:10:00Z",
+      "title": "Pallavolo: Serie A Femminile",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d94a5bb15ca5f09e874b5d6d",
+      "channelId": "RaiSport1.it",
+      "source": "it",
+      "startUtc": "2026-12-28T22:30:00Z",
+      "endUtc": "2026-12-29T00:10:00Z",
+      "title": "Pallavolo: Serie A Femminile",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "b5e3faca05f225e4a3717a9e",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -5235,6 +5401,24 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "15a4b8c81af8857d68fc6802",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-28T22:30:00Z",
+      "endUtc": "2026-12-29T00:10:00Z",
+      "title": "Pallavolo: Serie A Femminile",
+      "subtitle": "",
+      "description": "Pallavolo. Serie A1 Tigota': Busto Arsizio-Conegliano -1a g.ta.",
+      "categories": [
+        "Intrattenimento"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -5329,6 +5513,44 @@
       "matchEligible": true
     },
     {
+      "id": "6317bb29b22d438d8b296407",
+      "channelId": "RAISport.it",
+      "source": "it",
+      "startUtc": "2026-12-29T00:10:00Z",
+      "endUtc": "2026-12-29T02:45:00Z",
+      "title": "Pallavolo: Serie A Maschile",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1d337eb07a05cc89e4ec9e15",
+      "channelId": "RaiSport1.it",
+      "source": "it",
+      "startUtc": "2026-12-29T00:10:00Z",
+      "endUtc": "2026-12-29T02:45:00Z",
+      "title": "Pallavolo: Serie A Maschile",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "d3f14bd17800b86d34c66cec",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -5342,6 +5564,24 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8e2388e2094e78db4084fe6a",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-29T00:10:00Z",
+      "endUtc": "2026-12-29T02:45:00Z",
+      "title": "Pallavolo: Serie A Maschile",
+      "subtitle": "",
+      "description": "Pallavolo. Super Lega Credem Banca: Cisterna-Trentino - 1a g.ta.",
+      "categories": [
+        "Intrattenimento"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -5378,6 +5618,25 @@
         "Sports"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d293391751898198ab999efb",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2026-12-29T01:00:00Z",
+      "endUtc": "2026-12-29T02:55:00Z",
+      "title": "Como - RB Lipsia UEFA Champions League",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -9484,6 +9743,1101 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c113fef5dc8996447822d7a4",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T00:15:00Z",
+      "endUtc": "2027-01-01T00:30:00Z",
+      "title": "Tutti i gol di Del Piero in Champions",
+      "subtitle": "",
+      "description": "Una compilation di gol indimenticabili: riviviamo insieme le 42 reti che la bandiera della Juventus Alessandro Del Piero ha segnato in Champions League nel corso della sua carriera.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "13ccf3dc866c73c2c6bf0df1",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T00:30:00Z",
+      "endUtc": "2027-01-01T02:30:00Z",
+      "title": "Milan - Juventus 2003",
+      "subtitle": "2003, Finale: Milan - Juventus",
+      "description": "... Champions League Story. - Tutte le emozioni della prima finale di Champions tra club italiani in cui il Milan sconfisse la Juventus per 3-2 dopo i calci di rigore.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bf21024aa010d23ca3197f2f",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-01T00:30:00Z",
+      "endUtc": "2027-01-01T01:30:00Z",
+      "title": "Ep. 2",
+      "subtitle": "",
+      "description": "Gli ospiti di Rino Tommasi e Gianpaolo Ormezzano si confrontano sul calciomercato e il ruolo del direttore sportivo: Luciano Moggi, Romeo Anconetani, Giancarlo Beltrami e Giancarlo Padovan.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4e22976ebda7d5f22b8792aa",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-01T01:30:00Z",
+      "endUtc": "2027-01-01T03:15:00Z",
+      "title": "Quarti di finale di ritorno: Barcellona - Arsenal 06/04/10",
+      "subtitle": "",
+      "description": "... Barcellona - Arsenal 06/04/10 UEFA Champions League Story. - Riviviamo le partite che hanno segnato la storia della UEFA Champions League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0af49a459c3140ace97a3419",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T02:30:00Z",
+      "endUtc": "2027-01-01T03:00:00Z",
+      "title": "Champions League: Messi tutti i gol",
+      "subtitle": "",
+      "description": "Tutti i gol in Champions League di Leo Messi. Dal primo, segnato contro il Panathinaikos il 2 novembre 2005, il fenomeno del Barcellona non si e' piu' fermato, superando quota 100.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "28b0385b30ed6fce610addb9",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T03:00:00Z",
+      "endUtc": "2027-01-01T05:00:00Z",
+      "title": "Roma - Barcellona 10/04/18",
+      "subtitle": "2018, Quarti di finale ritorno: Roma - Barcellona",
+      "description": "... - Barcellona UEFA Champions League Story. - Riviviamo i momenti piu' esaltanti di questa competizione attraverso le partite piu' interessanti. Buon divertimento!",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "dc68502a04907494a5c7915a",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2027-01-01T04:15:00Z",
+      "endUtc": "2027-01-01T04:30:00Z",
+      "title": "Ep.15",
+      "subtitle": "",
+      "description": "Scopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d6687dbc4801412043992f6e",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T06:45:00Z",
+      "title": "Milan - Inter",
+      "subtitle": "",
+      "description": "Milan a -7 dopo il primo ko, 2-4 contro il Bologna. Inter in vetta e ancora imbattuta. I nerazzurri non vincono in assoluto da 7 derby, 5 sconfitte e 2 pari. TC: Borghi-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "40f55f7ee7d242d42a0c91be",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T06:45:00Z",
+      "title": "Milan - Inter",
+      "subtitle": "",
+      "description": "Milan a -7 dopo il primo ko, 2-4 contro il Bologna. Inter in vetta e ancora imbattuta. I nerazzurri non vincono in assoluto da 7 derby, 5 sconfitte e 2 pari. TC: Borghi-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7fcaeca4eff2763406c976de",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T07:45:00Z",
+      "title": "Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale",
+      "subtitle": "Conegliano - Istanbul. Finale",
+      "description": "... Champions League F. - A Verona va in scena l'ultimo atto della Champions League femminile, le \"pantere\" di Conegliano sfidano le turche del Vakifbank Istanbul. TC: Prini-Mangifesta.",
+      "categories": [
+        "Sports",
+        "Volley"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "90b6a2c449c28ee040311dc8",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T11:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "890cfa55f884f953f4239d05",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T06:45:00Z",
+      "endUtc": "2027-01-01T07:00:00Z",
+      "title": "Betis - Como",
+      "subtitle": "",
+      "description": "Entrambe a quota 12 e con una sola sconfitta: Betis contro il Dortmund e Como contro il Feyenoord. I lariani hanno vinto 3-2 in un'amichevole del 2025. TC: Gentile-Minotti.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "de8e5f16108f669964f7a7c6",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T06:45:00Z",
+      "endUtc": "2027-01-01T07:15:00Z",
+      "title": "Speciale Uel: Cammino Juventus",
+      "subtitle": "",
+      "description": "... 23/12/2026. - Speciale Uel: Cammino Juventus...",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0cf606d297c5f49dc9982bb9",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T07:00:00Z",
+      "endUtc": "2027-01-01T08:49:00Z",
+      "title": "Torino - Cagliari",
+      "subtitle": "",
+      "description": "Serie A - 16a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9f5d57aed6706f562b6f2113",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T07:15:00Z",
+      "endUtc": "2027-01-01T07:45:00Z",
+      "title": "Speciale Ucl: Cammino Como 23/12/2026",
+      "subtitle": "",
+      "description": "Fabregas sogna un posto agli ottavi: aspettando le ultime due giornate di League Phase, riviviamo il cammino del Como in Champions League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "809e17fd680929025e9af504",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-01T07:45:00Z",
+      "endUtc": "2027-01-01T08:45:00Z",
+      "title": "Ep. 3",
+      "subtitle": "",
+      "description": "Gli ospiti di Rino Tommasi e Gianpaolo Ormezzano si confrontano su tifo e sport: Omar Sivori, Filippo Grassia, Gino Bacci e Fabio Bruno.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "92313070c091b941bdb9e29d",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T08:45:00Z",
+      "endUtc": "2027-01-01T09:15:00Z",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "subtitle": "",
+      "description": "Aurora Galli, Giulia Dragoni, Elena Linari e Rita Guarino ci hanno raccontato la loro vita in Inghilterra e l'orgoglio di essere protagoniste nella Women's Super League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "aae36bb7e32b37b25b2b2ce3",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T08:49:00Z",
+      "endUtc": "2027-01-01T09:11:00Z",
+      "title": "Davide Frattesi",
+      "subtitle": "",
+      "description": "Davide Frattesi - E' tornato My Skills, il format in cui scopriamo da vicino le abilita' dei migliori calciatori del nostro campionato. Il protagonista del primo episodio di questa stagione e' Davide Frattesi!",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ffe0d01d5d188fcd33407f31",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T09:15:00Z",
+      "endUtc": "2027-01-01T10:15:00Z",
+      "title": "Parte 1",
+      "subtitle": "",
+      "description": "... una squadra. - E' una stagione ricca di contraddizioni, quella che si prepara a vivere il Milan nel 1993-1994, diviso tra la rincorsa alla Champions e la campagna elettorale di Berlusconi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3b30b75c6d3be951eb598fc1",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T09:38:00Z",
+      "endUtc": "2027-01-01T11:23:00Z",
+      "title": "Venezia - Monza",
+      "subtitle": "",
+      "description": "Serie A - 16a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "15c8421785abdea4e20a4e26",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T10:15:00Z",
+      "endUtc": "2027-01-01T11:15:00Z",
+      "title": "Parte 2",
+      "subtitle": "",
+      "description": "... una squadra. - Dalla discesa in campo di Silvio Berlusconi al successo del Milan in Champions League, il racconto di una stagione memorabile attraverso le voci dei protagonisti e un ospite speciale.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5832e45c1c96c3a94f5af70c",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2027-01-01T10:15:00Z",
+      "endUtc": "2027-01-01T10:30:00Z",
+      "title": "Ep.15",
+      "subtitle": "",
+      "description": "Scopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e96d2972f8ecf2d2caed7a6a",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2027-01-01T11:00:00Z",
+      "endUtc": "2027-01-01T17:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4e9e08e7a7f07d68d7c9394f",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T11:15:00Z",
+      "endUtc": "2027-01-01T13:15:00Z",
+      "title": "Bayern M. - Inter 2010",
+      "subtitle": "2010, Finale: Bayern Monaco - Inter",
+      "description": "... UEFA Champions League Story. - 22 Maggio 2010, al Santiago Bernabeu di Madrid, Inter e Bayern Monaco si sfidano nella finale di Champions League. Per i nerazzurri sara' il terzo titolo della storia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "322e354b5aa31327c9025442",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T11:23:00Z",
+      "endUtc": "2027-01-01T12:30:00Z",
+      "title": "14a g",
+      "subtitle": "14a g",
+      "description": "14a g - Guarda tutte le azioni salienti della giornata di Serie A. Segui la Serie A Enilive su DAZN!",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fd21e724a57f03cc0af35db5",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T11:45:00Z",
+      "endUtc": "2027-01-01T13:45:00Z",
+      "title": "Atalanta - Mjällby",
+      "subtitle": "",
+      "description": "... League. - Nessun precedente. Atalanta sesta a quota 10 dopo 2 successi consecutivi. Svedesi del Mjaellby 20esimi con 7 punti dopo le 2 sconfitte nelle ultime 2 giornate. TC: Daniele Barone.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f5dbc9d4c85e2d4537de50de",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T13:15:00Z",
+      "endUtc": "2027-01-01T13:45:00Z",
+      "title": "Speciale Ucl: Cammino Napoli 23/12/2026",
+      "subtitle": "",
+      "description": "Speciale Ucl: Cammino Napoli 23/12/2026.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b083ebe46adcdac8a5feb037",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T13:45:00Z",
+      "endUtc": "2027-01-01T14:15:00Z",
+      "title": "Borussia Dortmund - Inter",
+      "subtitle": "",
+      "description": "... Champions League. - Tedeschi a quota 10 dopo l'1-1 con l'Arsenal. Inter con 9 punti dopo le 3 vittorie con Shakhtar, Feyenoord e Stoccarda. In vantaggio 4 a 2 in 7 sfide, un pari. TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "88b05be13592dd809592e036",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T13:45:00Z",
+      "endUtc": "2027-01-01T14:15:00Z",
+      "title": "Speciale Ucl: Cammino Inter 23/12/2026",
+      "subtitle": "",
+      "description": "Speciale Ucl: Cammino Inter 23/12/2026.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f6c688c6c192efe6c48ce908",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T14:15:00Z",
+      "endUtc": "2027-01-01T16:15:00Z",
+      "title": "Milan - Sunderland",
+      "subtitle": "",
+      "description": "Nessun precedente. Il Milan sale a quota 6 dopo il 4-2 all'Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b31050dadcbb1eb2d5685691",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T14:15:00Z",
+      "endUtc": "2027-01-01T14:45:00Z",
+      "title": "Speciale Uecl: Cammino Atalanta 23/12/2026",
+      "subtitle": "",
+      "description": "... 23/12/2026. - Dopo qualche difficolta' iniziale l'Atalanta ha trovato il giusto passo in Europa: evitati i playoff e ottavi conquistati con il terzo posto in classifica: tante emozioni e gol per la squadra di Sarri.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "90388d3bff5821a314d01d67",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T14:45:00Z",
+      "endUtc": "2027-01-01T15:15:00Z",
+      "title": "Speciale Ucl: Cammino Como 23/12/2026",
+      "subtitle": "",
+      "description": "Fabregas sogna un posto agli ottavi: aspettando le ultime due giornate di League Phase, riviviamo il cammino del Como in Champions League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "71d2e8aec75e44bfbe5c59ca",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T15:15:00Z",
+      "endUtc": "2027-01-01T15:45:00Z",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "subtitle": "",
+      "description": "Aurora Galli, Giulia Dragoni, Elena Linari e Rita Guarino ci hanno raccontato la loro vita in Inghilterra e l'orgoglio di essere protagoniste nella Women's Super League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "97b9ea9277cb2e04d1064dd9",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T15:45:00Z",
+      "endUtc": "2027-01-01T16:15:00Z",
+      "title": "Speciale Ucl: Cammino Roma 23/12/2026",
+      "subtitle": "",
+      "description": "Speciale Ucl: Cammino Roma 23/12/2026.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bd308b2f862a21a3889220c7",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T15:48:00Z",
+      "endUtc": "2027-01-01T16:06:00Z",
+      "title": "La visione di Spalletti",
+      "subtitle": "",
+      "description": "Luciano Spalletti ha parlato ai nostri microfoni sulla stagione che attende la Juventus. Senti le parole del tecnico bianconero su DAZN!",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b7b39e2878332f224fc961a3",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T16:06:00Z",
+      "endUtc": "2027-01-01T17:55:00Z",
+      "title": "Sassuolo - Parma",
+      "subtitle": "",
+      "description": "Serie A - 16a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1b5318467b032570a7798eb1",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T16:15:00Z",
+      "endUtc": "2027-01-01T18:00:00Z",
+      "title": "Roma - Juventus",
+      "subtitle": "",
+      "description": "Giallorossi reduci da 2 ko, Bologna e Lazio. La Juve viene dal ko con il Monza, il 2^ in 3 giornate. Una vittoria a testa e 4 pari nelle ultime 6 all'Olimpico. TC: Zancan-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "697138671836d48a0139508a",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T16:15:00Z",
+      "endUtc": "2027-01-01T16:45:00Z",
+      "title": "",
+      "subtitle": "Speciale Uel: Cammino  Milan",
+      "description": "Dopo le difficolta' iniziali il Milan ha ingranato anche in Europa League: tante le emozioni regalate dalla squadra di Amorim da rivivere in queste immagini.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c85480664cda6dc8fb8070ec",
+      "channelId": "SkySportF1.it",
+      "source": "it",
+      "startUtc": "2027-01-01T16:15:00Z",
+      "endUtc": "2027-01-01T16:30:00Z",
+      "title": "Ep.15",
+      "subtitle": "",
+      "description": "Scopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
+      "categories": [
+        "Sports",
+        "Motori"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c1dc9b7854e7c19030774a11",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-01T16:30:00Z",
+      "endUtc": "2027-01-01T16:45:00Z",
+      "title": "Gli invincibili",
+      "subtitle": "",
+      "description": "2003/2004: l'Arsenal e' la prima squadra a concludere da imbattuta una stagione di Premier League. Gli uomini di Wenger diventano gli \"Invincibili\".",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6ad1259e730d845d69fdc188",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T16:45:00Z",
+      "endUtc": "2027-01-01T17:15:00Z",
+      "title": "Speciale Uel: Cammino Juventus",
+      "subtitle": "",
+      "description": "... 23/12/2026. - Speciale Uel: Cammino Juventus...",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "40d9fe5c978f886dc49d8936",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-01T16:45:00Z",
+      "endUtc": "2027-01-01T18:30:00Z",
+      "title": "Bayern M. - Inter 2010",
+      "subtitle": "2010, Finale: Bayern Monaco - Inter",
+      "description": "... UEFA Champions League Story. - 22 Maggio 2010, al Santiago Bernabeu di Madrid, Inter e Bayern Monaco si sfidano nella finale di Champions League. Per i nerazzurri sara' il terzo titolo della storia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "de4867eeb50b29ee762c7012",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:00:00Z",
+      "endUtc": "2027-01-01T23:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b804f6f67e01d1f1ebf0aa8e",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:15:00Z",
+      "endUtc": "2027-01-01T19:15:00Z",
+      "title": "Aston Villa - Liverpool",
+      "subtitle": "",
+      "description": "Dal Villa Park di Birmingham, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3d257658737e0fe74ffec73d",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:55:00Z",
+      "endUtc": "2027-01-01T19:00:00Z",
+      "title": "Atalanta - Napoli",
+      "subtitle": "",
+      "description": "Serie A - 16a g. Ogni weekend una nuova storia. Ogni partita un'emozione da vivere fino all'ultimo minuto. La stagione 2026-27 di Serie A Enilive ti aspetta su DAZN.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "31adfe0c7e334c4082523a6c",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-01T18:30:00Z",
+      "endUtc": "2027-01-01T20:00:00Z",
+      "title": "Il Processo del 10 Gennaio 1994",
+      "subtitle": "",
+      "description": "... processo di Biscardi. - Aldo Biscardi e Maurizio Mosca ospitano il direttore generale dell'Inter Piero Boschi e il sindaco di Napoli Antonio Bassolino per analizzare le rispettive crisi societarie.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "970c3e630e58267f4b4223cc",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T19:15:00Z",
+      "endUtc": "2027-01-01T19:30:00Z",
+      "title": "Tutti i gol di Del Piero in Champions",
+      "subtitle": "",
+      "description": "Una compilation di gol indimenticabili: riviviamo insieme le 42 reti che la bandiera della Juventus Alessandro Del Piero ha segnato in Champions League nel corso della sua carriera.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "79783db307a8f098fc3766ac",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T19:30:00Z",
+      "endUtc": "2027-01-01T20:00:00Z",
+      "title": "Napoli - Club Bruges",
+      "subtitle": "",
+      "description": "... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "74fc2ee8527d5831e1a0c980",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T19:30:00Z",
+      "endUtc": "2027-01-01T20:00:00Z",
+      "title": "Sheva il Re dell'est",
+      "subtitle": "",
+      "description": "90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7f24d64eaf896cee30a373c8",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T20:00:00Z",
+      "endUtc": "2027-01-01T22:00:00Z",
+      "title": "Leeds United - Everton",
+      "subtitle": "",
+      "description": "... Premier League. - Dall'Elland Road di Leeds, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e8d05124c67ff8c092d61058",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T20:00:00Z",
+      "endUtc": "2027-01-01T22:00:00Z",
+      "title": "Leeds United - Everton",
+      "subtitle": "",
+      "description": "... Premier League. - Dall'Elland Road di Leeds, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b4ccc84e3bcf7df61c6f1c19",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T22:00:00Z",
+      "endUtc": "2027-01-01T22:30:00Z",
+      "title": "Hapoel Beer Sheva - Juventus",
+      "subtitle": "",
+      "description": "... Europa League. - Nessun precedente. Hapoel Beer Sheva con un solo punto, 0-0 con la Dinamo Zagabria. Juventus seconda a quota 13 ancora imbattuta con 4 vittorie e un pareggio. TC: Borghi-Serena.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "efc7558631bba3c5ba7fdcc8",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2027-01-01T22:00:00Z",
+      "endUtc": "2027-01-01T22:30:00Z",
+      "title": "Liverpool, Football and Music",
+      "subtitle": "",
+      "description": "... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7faacc63c6a7c7c112b3c7d3",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T22:00:00Z",
+      "endUtc": "2027-01-01T22:30:00Z",
+      "title": "Sheva il Re dell'est",
+      "subtitle": "",
+      "description": "90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "812839cc361fbe7c702fc59c",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T22:30:00Z",
+      "endUtc": "2027-01-02T00:15:00Z",
+      "title": "Roma - Juventus",
+      "subtitle": "",
+      "description": "Giallorossi reduci da 2 ko, Bologna e Lazio. La Juve viene dal ko con il Monza, il 2^ in 3 giornate. Una vittoria a testa e 4 pari nelle ultime 6 all'Olimpico. TC: Zancan-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "eb06776f023ae0149270fee7",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2027-01-01T22:30:00Z",
+      "endUtc": "2027-01-02T00:15:00Z",
+      "title": "Leeds United - Everton",
+      "subtitle": "",
+      "description": "Dall'Elland Road di Leeds, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "26f6e11d3fa4e72f0dac53b2",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T22:30:00Z",
+      "endUtc": "2027-01-01T23:00:00Z",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "subtitle": "",
+      "description": "Aurora Galli, Giulia Dragoni, Elena Linari e Rita Guarino ci hanno raccontato la loro vita in Inghilterra e l'orgoglio di essere protagoniste nella Women's Super League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b2bcb0ae5760d9edd2aa3d3c",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T23:00:00Z",
+      "endUtc": "2027-01-01T23:30:00Z",
+      "title": "Champions League: Messi tutti i gol",
+      "subtitle": "",
+      "description": "Tutti i gol in Champions League di Leo Messi. Dal primo, segnato contro il Panathinaikos il 2 novembre 2005, il fenomeno del Barcellona non si e' piu' fermato, superando quota 100.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b5f4b1aa7ce0e1341d6e4231",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2027-01-01T23:00:00Z",
+      "endUtc": "2027-01-02T05:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ed0e91b0ef9e586644402788",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T23:24:00Z",
+      "endUtc": "2027-01-01T23:47:00Z",
+      "title": "Bordocam Inter - Napoli 2026/27",
+      "subtitle": "",
+      "description": "Inter-Napoli si e' decisa con la zampata decisiva di Lautaro Martinez, tra i rimpianti di Max Allegri per il cambio modulo. Rivivi tutti i retroscena con il Bordocam di Davide Bernardi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f05d16111487c94dbf6d8016",
+      "channelId": "ZONADAZN.it",
+      "source": "it",
+      "startUtc": "2027-01-01T23:47:00Z",
+      "endUtc": "2027-01-02T00:05:00Z",
+      "title": "Bordocam Juventus - Milan 2026/27",
+      "subtitle": "",
+      "description": "Star in tribuna, indicazioni dalla panchina ed episodi decisivi: rivivi tutti i retroscena di Juventus-Milan con il Bordocam di Davide Bernardi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     }

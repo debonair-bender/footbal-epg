@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-28T08:13:12.475718Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-28T19:09:31.485272Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -164,6 +164,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 29/12 18:00 | 29/12 18:30 | IT - Sky Sport Calcio | Golden Boy 2026 | unknown |  |
 | 29/12 18:05 | 29/12 18:30 | IT - Rai Storia 5054 | La legge | unknown |  |
 | 29/12 18:30 | 29/12 19:00 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Como 23/12/2026 | unknown | champions-league |
+| 29/12 19:10 | 29/12 19:15 | IT - Rai Yoyo 5043 | Team Nuggets - Una classe scatenata! - Stag. 1 Ep. 29 - Giochiamo a calcio o alla famiglia? | unknown |  |
 | 29/12 19:30 | 29/12 20:00 | IT - Sky Sport Mix | Il Toro Di Mondonico | unknown |  |
 | 29/12 20:00 | 30/12 00:00 | IT - Sky Sport 251 | Hull City - Leeds United | unknown |  |
 | 29/12 20:00 | 29/12 20:30 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |

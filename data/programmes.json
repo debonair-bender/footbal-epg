@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T08:13:12.475718Z",
+  "updatedAt": "2026-12-28T19:09:31.485272Z",
   "timezone": "Europe/Rome",
   "programmes": [
     {
@@ -2569,6 +2569,23 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c0b7242f0a9a00943a8e8fae",
+      "channelId": "raiyoyo5043.it",
+      "source": "it",
+      "startUtc": "2026-12-29T18:10:00Z",
+      "endUtc": "2026-12-29T18:15:00Z",
+      "title": "Team Nuggets - Una classe scatenata! - Stag. 1 Ep. 29 - Giochiamo a calcio o alla famiglia?",
+      "subtitle": "",
+      "description": "St1 Ep29 Giochiamo a calcio o alla famiglia? - Karla e Buzz decidono di sfidare Pomo e Pedro ad una interessantissima partita a calcio. Nonostante le due non riescano inizialmente ad avere la meglio, capiranno come fare per far gol piu' facilme...",
+      "categories": [
+        "Ragazzi e Musica",
+        "Cartoni Animati"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },

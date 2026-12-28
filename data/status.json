@@ -1,18 +1,9 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T20:46:08.847341Z",
-  "state": "ok",
-  "sources": [
-    {
-      "id": "it",
-      "url": "https://iptv-epg.org/files/epg-it.xml",
-      "lastModified": "Sun, 27 Dec 2026 08:00:48 GMT",
-      "sha256": "1c69b6eae948a046e524b6f6d243ebee172141f53feefb103254fa13599f5c18",
-      "channels": 155,
-      "programmes": 840,
-      "invalidProgrammes": 15
-    }
-  ],
-  "errors": [],
-  "calendarState": "disabled"
+  "checkedAt": "2026-12-28T01:12:48.879104Z",
+  "state": "error",
+  "sources": [],
+  "errors": [
+    "The read operation timed out"
+  ]
 }

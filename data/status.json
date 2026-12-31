@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T11:03:20.872962Z",
+  "checkedAt": "2026-12-31T18:49:44.380127Z",
   "state": "ok",
   "sources": [
     {
       "id": "it",
       "url": "https://iptv-epg.org/files/epg-it.xml",
-      "lastModified": "Thu, 31 Dec 2026 07:04:25 GMT",
+      "lastModified": "Thu, 31 Dec 2026 15:01:14 GMT",
       "sha256": "a6bc7d483249535b5825c0e5f9e338ef4bfef59e2773a7e0784f648eefc457dc",
       "channels": 141,
       "programmes": 786,

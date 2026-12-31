@@ -1,258 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:46:14.495768Z",
+  "updatedAt": "2026-12-31T11:03:20.872962Z",
   "timezone": "Europe/Rome",
   "programmes": [
-    {
-      "id": "c5e8a546e32e94303206cbb2",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-30T20:00:00Z",
-      "endUtc": "2026-12-30T23:30:00Z",
-      "title": "Ipswich - Chelsea",
-      "subtitle": "Ipswich Town - Chelsea",
-      "description": "Calcio Premier League 18a giornata. Calcio d'inizio ore 21:15. Commento in lingua originale.",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "36342987d9b61e706efc071e",
-      "channelId": "SkySport257.it",
-      "source": "it",
-      "startUtc": "2026-12-30T21:00:00Z",
-      "endUtc": "2026-12-31T01:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Pianese - Campobasso on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "0e7d5ec4edb47b5bd53e9584",
-      "channelId": "SkySport258.it",
-      "source": "it",
-      "startUtc": "2026-12-30T21:00:00Z",
-      "endUtc": "2026-12-31T01:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sunderland - Hull City on 2027-01-02 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7be2bf8a775fc8546d6ba413",
-      "channelId": "SkySport259.it",
-      "source": "it",
-      "startUtc": "2026-12-30T21:00:00Z",
-      "endUtc": "2026-12-31T01:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Nottingham F. - Fulham on 2027-01-02 at 09:30AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "246e961d92f176c7aad6beb1",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2026-12-30T22:00:00Z",
-      "endUtc": "2026-12-30T23:45:00Z",
-      "title": "Roma - Juventus",
-      "subtitle": "",
-      "description": "Giallorossi reduci da 2 ko, Bologna e Lazio. La Juve viene dal ko con il Monza, il 2^ in 3 giornate. Una vittoria a testa e 4 pari nelle ultime 6 all'Olimpico. TC: Zancan-Montolivo.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9c469f52f2685d2d7fa185ef",
-      "channelId": "ZONADAZN.it",
-      "source": "it",
-      "startUtc": "2026-12-30T22:36:00Z",
-      "endUtc": "2026-12-30T23:30:00Z",
-      "title": "Franco Mastantuono",
-      "subtitle": "",
-      "description": "Franco Mastantuono - E' tornato My Skills, il format in cui scopriamo da vicino le abilita' dei migliori calciatori del nostro campionato. Il protagonista del secondo episodio della nuova stagione e' Franco Mastantuono.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "aac28406c3a4f9c6c462fddc",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2026-12-30T22:45:00Z",
-      "endUtc": "2026-12-31T00:35:00Z",
-      "title": "Fulham - Arsenal",
-      "subtitle": "",
-      "description": "Bianconeri 18esimi dopo 3 ko di fila. Gunners sempre in vetta con una sola sconfitta e un solo ko nelle ultime 8 a Craven Cottage, 6 vittorie e un pari. TC: Massimo Marianella.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9ce8a0806ecbff06758540d5",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-30T23:00:00Z",
-      "endUtc": "2026-12-31T03:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "83f952d780da33a7b413ef3a",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-30T23:00:00Z",
-      "endUtc": "2026-12-31T03:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "542a468ae3dd9fb46607e7ed",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-30T23:00:00Z",
-      "endUtc": "2026-12-31T03:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2485bf74fe764daeade005ef",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-30T23:00:00Z",
-      "endUtc": "2026-12-31T03:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5d64b63e989560a5b59899d4",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-30T23:00:00Z",
-      "endUtc": "2026-12-31T03:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3fcd1d9ba32cfd29aceb9f4f",
-      "channelId": "ZONADAZN2.it",
-      "source": "it",
-      "startUtc": "2026-12-30T23:00:00Z",
-      "endUtc": "2026-12-31T05:00:00Z",
-      "title": "Nessun evento in onda",
-      "subtitle": "",
-      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
-      "categories": [
-        "Altri Programmi",
-        "Altri Canali"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b34d55621495b4a292c624f9",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-30T23:30:00Z",
-      "endUtc": "2026-12-31T03:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
     {
       "id": "49cad3f7d8e68203a8351093",
       "channelId": "SkySportCalcio.it",
@@ -288,6 +38,114 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b313dccf9304bcfc9857d5ba",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-31T01:00:00Z",
+      "endUtc": "2026-12-31T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f5ad4f2055c77a30ad6c629d",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-31T01:00:00Z",
+      "endUtc": "2026-12-31T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "41b106090357abfb64a7d506",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-31T01:00:00Z",
+      "endUtc": "2026-12-31T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7f3916301524e9d993ad96e3",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-31T01:00:00Z",
+      "endUtc": "2026-12-31T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b2fed60a5126666d0be91487",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-31T01:00:00Z",
+      "endUtc": "2026-12-31T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "dee1f9c57e06f158da98f210",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-31T01:00:00Z",
+      "endUtc": "2026-12-31T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -403,96 +261,6 @@
       "matchEligible": true
     },
     {
-      "id": "0d049c4bf28ce97f7d60c5e9",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-31T03:00:00Z",
-      "endUtc": "2026-12-31T07:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "181a50aba77cdea0d2462b48",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-31T03:00:00Z",
-      "endUtc": "2026-12-31T07:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "bf30cfe717cb2b87e3af56ca",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-31T03:00:00Z",
-      "endUtc": "2026-12-31T07:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "631370f38c7607396124ea9b",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-31T03:00:00Z",
-      "endUtc": "2026-12-31T07:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "1e70ba79bea53bf9244dfd35",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-31T03:00:00Z",
-      "endUtc": "2026-12-31T07:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "fdd18336d14ba4d9179a1c2b",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -508,24 +276,6 @@
       "competitions": [
         "champions-league"
       ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5c05f30d65cb61fb3f4f3a15",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-31T03:30:00Z",
-      "endUtc": "2026-12-31T07:30:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -564,6 +314,114 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e8432809d0f1ccd100904398",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-31T05:00:00Z",
+      "endUtc": "2026-12-31T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "95f7dddae701acc9a1a8e772",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-31T05:00:00Z",
+      "endUtc": "2026-12-31T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "78c9133876d7c786275a6875",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-31T05:00:00Z",
+      "endUtc": "2026-12-31T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f4ed15d5945935359b547832",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-31T05:00:00Z",
+      "endUtc": "2026-12-31T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a8167102fd9f7821e659aa0b",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-31T05:00:00Z",
+      "endUtc": "2026-12-31T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a53a7ffeb8eaeb802414d22e",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-31T05:00:00Z",
+      "endUtc": "2026-12-31T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -711,96 +569,6 @@
       "matchEligible": true
     },
     {
-      "id": "2f2a0c9619e92e4ff3245064",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-31T07:00:00Z",
-      "endUtc": "2026-12-31T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "bb5e263357d7419772a78b40",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-31T07:00:00Z",
-      "endUtc": "2026-12-31T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9dc261ca436e895e55a485c8",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-31T07:00:00Z",
-      "endUtc": "2026-12-31T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "f8a4dd1427add7c92d4d7661",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-31T07:00:00Z",
-      "endUtc": "2026-12-31T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b214f441b6594d710c1eeda1",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-31T07:00:00Z",
-      "endUtc": "2026-12-31T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "10684dd27e29970c4942acbf",
       "channelId": "ZONADAZN.it",
       "source": "it",
@@ -837,24 +605,6 @@
       "matchEligible": true
     },
     {
-      "id": "bc99f689e7d55bb2bbcae390",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-31T07:30:00Z",
-      "endUtc": "2026-12-31T08:00:00Z",
-      "title": "Signing Off",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "1e3b37f415564740f8cdd6b6",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -866,114 +616,6 @@
       "categories": [
         "Sports",
         "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "74a2fea911e574adf13cb678",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-31T08:00:00Z",
-      "endUtc": "2026-12-31T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "74ce860bb0dae2f813de211e",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-31T08:00:00Z",
-      "endUtc": "2026-12-31T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "098093c50ab2efd34e9fd9b4",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-31T08:00:00Z",
-      "endUtc": "2026-12-31T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "ce47e463be52563733aeab66",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-31T08:00:00Z",
-      "endUtc": "2026-12-31T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "384e81a36cab5a8a34abcd36",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-31T08:00:00Z",
-      "endUtc": "2026-12-31T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3771b625e4f7a486454e8f44",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-31T08:00:00Z",
-      "endUtc": "2026-12-31T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -1059,6 +701,114 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f9e65f951fac7c4364cd4349",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3d54e4601ac763db1e419093",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f50195dd7f66d65828e25ad1",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0ad6b1f112a18181fd4645df",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9ba4a634e6074b2c1048df67",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ac5de1bd7b0eea8d61c187de",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -1314,23 +1064,6 @@
       "matchEligible": true
     },
     {
-      "id": "97f146b9129caaecf302ad3d",
-      "channelId": "SkySportArena.it",
-      "source": "it",
-      "startUtc": "2026-12-31T11:55:00Z",
-      "endUtc": "2026-12-31T12:30:00Z",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "subtitle": "",
-      "description": "Aurora Galli, Giulia Dragoni, Elena Linari e Rita Guarino ci hanno raccontato la loro vita in Inghilterra e l'orgoglio di essere protagoniste nella Women's Super League.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "282679d7e537ed2178f519a0",
       "channelId": "SkySport24.it",
       "source": "it",
@@ -1348,108 +1081,17 @@
       "matchEligible": true
     },
     {
-      "id": "655da7f47219641b09139004",
-      "channelId": "SkySport251.it",
+      "id": "cf56d28d879bc4adb43bf6af",
+      "channelId": "SkySportArena.it",
       "source": "it",
-      "startUtc": "2026-12-31T12:00:00Z",
-      "endUtc": "2026-12-31T16:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2026-12-31T12:05:00Z",
+      "endUtc": "2026-12-31T12:30:00Z",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
       "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "description": "Aurora Galli, Giulia Dragoni, Elena Linari e Rita Guarino ci hanno raccontato la loro vita in Inghilterra e l'orgoglio di essere protagoniste nella Women's Super League.",
       "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "733e4e3894d6dc30e40d1658",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-31T12:00:00Z",
-      "endUtc": "2026-12-31T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d31975fc1453fbeb90c4f331",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-31T12:00:00Z",
-      "endUtc": "2026-12-31T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "c17f54c70f07464bbba918ab",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-31T12:00:00Z",
-      "endUtc": "2026-12-31T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "76147adafad25180d10ad27c",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-31T12:00:00Z",
-      "endUtc": "2026-12-31T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d406333f4ab3a7db49c2d6b6",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-31T12:00:00Z",
-      "endUtc": "2026-12-31T16:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
+        "Sports",
+        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -1504,6 +1146,114 @@
       "description": "",
       "categories": [
         "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "972105a0ce01b9d53fccaefa",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-31T13:00:00Z",
+      "endUtc": "2026-12-31T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7b7094e5cb92308e31052f44",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-31T13:00:00Z",
+      "endUtc": "2026-12-31T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4126ec471fdf887809f67f25",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-31T13:00:00Z",
+      "endUtc": "2026-12-31T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7365182109397d8df62d94cb",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-31T13:00:00Z",
+      "endUtc": "2026-12-31T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "78b06e56bc519f2a5c7494fd",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-31T13:00:00Z",
+      "endUtc": "2026-12-31T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ad7650f23ae6e3e06c1cc026",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-31T13:00:00Z",
+      "endUtc": "2026-12-31T17:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -1690,114 +1440,6 @@
       "matchEligible": true
     },
     {
-      "id": "bc9a2f5dcd41f8e4a0463723",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-31T16:00:00Z",
-      "endUtc": "2026-12-31T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b47ae779cc862407ed89cf25",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-31T16:00:00Z",
-      "endUtc": "2026-12-31T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "4d65899256368fdf7a5b2fe3",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-31T16:00:00Z",
-      "endUtc": "2026-12-31T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3dd826e5391477a1cdd1574c",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-31T16:00:00Z",
-      "endUtc": "2026-12-31T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d357c5496a7a5dac3a42cf60",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-31T16:00:00Z",
-      "endUtc": "2026-12-31T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7cfcb1e4c0b3701639e1ad14",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-31T16:00:00Z",
-      "endUtc": "2026-12-31T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "3a80a778818df88d4fa3036a",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -1860,6 +1502,114 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0f495aafe68913e48d82517a",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-31T17:00:00Z",
+      "endUtc": "2026-12-31T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a4e305970914edcec0348b77",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-31T17:00:00Z",
+      "endUtc": "2026-12-31T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bc6b3f2db0f368b3c03c5baf",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-31T17:00:00Z",
+      "endUtc": "2026-12-31T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d27b8efe5aaa3ad237c92992",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-31T17:00:00Z",
+      "endUtc": "2026-12-31T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "14887b105278e69612c06aa4",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-31T17:00:00Z",
+      "endUtc": "2026-12-31T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b5b31475d65f581f53c1b0fb",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-31T17:00:00Z",
+      "endUtc": "2026-12-31T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -2166,114 +1916,6 @@
       "matchEligible": true
     },
     {
-      "id": "c3e695d5de69e19a765c8398",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2026-12-31T20:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "82ea48fcf2aa8f2cad586104",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2026-12-31T20:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5f4cad75f720478ce71e6a8a",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2026-12-31T20:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "fef610c412d06189621e9790",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2026-12-31T20:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "c7f76864d2c0120d6fc6a19e",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2026-12-31T20:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b85220ae51cfcc18f4c8c9fc",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2026-12-31T20:00:00Z",
-      "endUtc": "2027-01-01T00:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "7d6c251ef8b78c58b7173fb7",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -2323,6 +1965,114 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "795fc3d7513be0957dc41d72",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2026-12-31T21:00:00Z",
+      "endUtc": "2027-01-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "153a7ae846ca318e3aa22ee7",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2026-12-31T21:00:00Z",
+      "endUtc": "2027-01-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b4c6cd8d27f7aaeae98502ca",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2026-12-31T21:00:00Z",
+      "endUtc": "2027-01-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "90e2a13d8a29f4a371724d87",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2026-12-31T21:00:00Z",
+      "endUtc": "2027-01-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "aae2456cda93c828ee07d0ad",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2026-12-31T21:00:00Z",
+      "endUtc": "2027-01-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a5f4ac1f6d9e272a81e46696",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2026-12-31T21:00:00Z",
+      "endUtc": "2027-01-01T01:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -2529,114 +2279,6 @@
       "matchEligible": true
     },
     {
-      "id": "a0f5b5af23605ddf5e03d26f",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2027-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "816f988f8966243c367e8797",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2027-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a0930bb8427c7c60553a8867",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2027-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5f84d18b836da9f7267c4649",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2027-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "447907e8c7c3c6c5ed9f235a",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2027-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "0b0f86db40843c55c73da150",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2027-01-01T00:00:00Z",
-      "endUtc": "2027-01-01T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "05bc2b3e6a9e9e4d1046172b",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -2688,6 +2330,114 @@
       "competitions": [
         "champions-league"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8c97b0c2fd08777e14937ffb",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-01T01:00:00Z",
+      "endUtc": "2027-01-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "05ca33f57d8b3eae6935f1a9",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-01T01:00:00Z",
+      "endUtc": "2027-01-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d547331eaea74b6923000548",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-01T01:00:00Z",
+      "endUtc": "2027-01-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "da4a44cdb0b94b69f33220ef",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2027-01-01T01:00:00Z",
+      "endUtc": "2027-01-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ce2c5d3bf9415a44a238e05f",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2027-01-01T01:00:00Z",
+      "endUtc": "2027-01-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3288edcad40c0b30142764ee",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2027-01-01T01:00:00Z",
+      "endUtc": "2027-01-01T05:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -2784,11 +2534,11 @@
       "matchEligible": true
     },
     {
-      "id": "0af49a459c3140ace97a3419",
+      "id": "003f5ef85abe86c307b9d01e",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-01T02:30:00Z",
-      "endUtc": "2027-01-01T03:00:00Z",
+      "endUtc": "2027-01-01T03:10:00Z",
       "title": "Champions League: Messi tutti i gol",
       "subtitle": "",
       "description": "Tutti i gol in Champions League di Leo Messi. Dal primo, segnato contro il Panathinaikos il 2 novembre 2005, il fenomeno del Barcellona non si e' piu' fermato, superando quota 100.",
@@ -2803,10 +2553,10 @@
       "matchEligible": true
     },
     {
-      "id": "28b0385b30ed6fce610addb9",
+      "id": "5fad5431045239f15c38b176",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-01T03:00:00Z",
+      "startUtc": "2027-01-01T03:10:00Z",
       "endUtc": "2027-01-01T05:00:00Z",
       "title": "Roma - Barcellona 10/04/18",
       "subtitle": "2018, Quarti di finale ritorno: Roma - Barcellona",
@@ -2841,114 +2591,6 @@
       "matchEligible": true
     },
     {
-      "id": "041f1901269fc779abe017e0",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2027-01-01T04:00:00Z",
-      "endUtc": "2027-01-01T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5a0f933f680f2077fef6333c",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2027-01-01T04:00:00Z",
-      "endUtc": "2027-01-01T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "04c0b80e69d47b30a83d8514",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2027-01-01T04:00:00Z",
-      "endUtc": "2027-01-01T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "a463bc602a675871d6fbeac3",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2027-01-01T04:00:00Z",
-      "endUtc": "2027-01-01T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "630300fe5d23e14793a397b1",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2027-01-01T04:00:00Z",
-      "endUtc": "2027-01-01T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "08c9632c4e26f4a057ce803e",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2027-01-01T04:00:00Z",
-      "endUtc": "2027-01-01T08:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "dc68502a04907494a5c7915a",
       "channelId": "SkySportF1.it",
       "source": "it",
@@ -2968,11 +2610,11 @@
       "matchEligible": true
     },
     {
-      "id": "d8d03af3d1dba68545c67a5f",
+      "id": "955234fa467dde65c7d8a70a",
       "channelId": "RAISport.it",
       "source": "it",
       "startUtc": "2027-01-01T05:00:00Z",
-      "endUtc": "2027-01-01T07:40:00Z",
+      "endUtc": "2027-01-01T07:30:00Z",
       "title": "Pallavolo: Serie A Maschile",
       "subtitle": "",
       "description": "",
@@ -2987,11 +2629,11 @@
       "matchEligible": true
     },
     {
-      "id": "212df540e69c86eb8065df43",
+      "id": "2c60ff52f58ee4fe2fe2539f",
       "channelId": "RaiSport1.it",
       "source": "it",
       "startUtc": "2027-01-01T05:00:00Z",
-      "endUtc": "2027-01-01T07:40:00Z",
+      "endUtc": "2027-01-01T07:30:00Z",
       "title": "Pallavolo: Serie A Maschile",
       "subtitle": "",
       "description": "",
@@ -3002,6 +2644,114 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bcdc075b94fc77e172ca2f19",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1d5a9cca2650192273ace897",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a0186fbed5825da9d1507e48",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "aed7c4e9ebdf0d14d45616b2",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bab21422f6db4966513224a8",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6c7ef22b02d07827c867f44b",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2027-01-01T05:00:00Z",
+      "endUtc": "2027-01-01T09:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -3166,11 +2916,11 @@
       "matchEligible": true
     },
     {
-      "id": "a84a4de10eb47101439710ce",
+      "id": "77994595d36db0ffedc121fb",
       "channelId": "SkySportNBA.it",
       "source": "it",
       "startUtc": "2027-01-01T07:00:00Z",
-      "endUtc": "2027-01-01T07:30:00Z",
+      "endUtc": "2027-01-01T07:25:00Z",
       "title": "Ep.14 Basket Room Serie A",
       "subtitle": "",
       "description": "",
@@ -3240,114 +2990,6 @@
       "matchEligible": true
     },
     {
-      "id": "02302188117e42dffb517025",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2027-01-01T08:00:00Z",
-      "endUtc": "2027-01-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5618b4c5597b9288a3ca3f2f",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2027-01-01T08:00:00Z",
-      "endUtc": "2027-01-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "01382927a8a5a6f5fde7757d",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2027-01-01T08:00:00Z",
-      "endUtc": "2027-01-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "705303858192203203c138fc",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2027-01-01T08:00:00Z",
-      "endUtc": "2027-01-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "65618f7b23b1907d6d83ba54",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2027-01-01T08:00:00Z",
-      "endUtc": "2027-01-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2ed2b0c071a1ac044a0a642f",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2027-01-01T08:00:00Z",
-      "endUtc": "2027-01-01T12:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "4578311afeca6d6d9b941315",
       "channelId": "SkySportMax.it",
       "source": "it",
@@ -3393,6 +3035,114 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2e04d44c4b1dbfeb31eec60c",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-01T09:00:00Z",
+      "endUtc": "2027-01-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "995e737bb6c3a4627b673065",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-01T09:00:00Z",
+      "endUtc": "2027-01-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "98bb2b1182c7bff51f11cf8a",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-01T09:00:00Z",
+      "endUtc": "2027-01-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "43a21780c19e369df905b9ca",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2027-01-01T09:00:00Z",
+      "endUtc": "2027-01-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "beaadab4e2161a927546b8ea",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2027-01-01T09:00:00Z",
+      "endUtc": "2027-01-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9361e171d593a57566c6c0d2",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2027-01-01T09:00:00Z",
+      "endUtc": "2027-01-01T13:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -3584,11 +3334,11 @@
       "matchEligible": true
     },
     {
-      "id": "fd21e724a57f03cc0af35db5",
+      "id": "dfd41938c61438a940a7e3d3",
       "channelId": "SkySport4K.it",
       "source": "it",
       "startUtc": "2027-01-01T11:45:00Z",
-      "endUtc": "2027-01-01T13:45:00Z",
+      "endUtc": "2027-01-01T13:40:00Z",
       "title": "Atalanta - Mjällby",
       "subtitle": "",
       "description": "... League. - Nessun precedente. Atalanta sesta a quota 10 dopo 2 successi consecutivi. Svedesi del Mjaellby 20esimi con 7 punti dopo le 2 sconfitte nelle ultime 2 giornate. TC: Daniele Barone.",
@@ -3618,11 +3368,45 @@
       "matchEligible": true
     },
     {
-      "id": "8886db16e04921f235628223",
+      "id": "5b7965b30fb14567dfb59436",
+      "channelId": "SkySport24.it",
+      "source": "it",
+      "startUtc": "2027-01-01T12:30:00Z",
+      "endUtc": "2027-01-01T13:00:00Z",
+      "title": "Il calcio e' servito calciomercato",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9ba3e835c2b59dbf8e6e627f",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2027-01-01T12:55:00Z",
+      "endUtc": "2027-01-01T14:30:00Z",
+      "title": "Globe Soccer Awards",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "63d78eae96a368da3fdf2db5",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2027-01-01T12:00:00Z",
-      "endUtc": "2027-01-01T16:00:00Z",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T17:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
@@ -3636,11 +3420,11 @@
       "matchEligible": true
     },
     {
-      "id": "ddb643220efad21ffa523b36",
+      "id": "d6090b6278eda00a2c2cabbe",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2027-01-01T12:00:00Z",
-      "endUtc": "2027-01-01T16:00:00Z",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T17:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
@@ -3654,11 +3438,11 @@
       "matchEligible": true
     },
     {
-      "id": "a3dcec4612e438a170178456",
+      "id": "3b84dae0e1cefcb6afddfd26",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2027-01-01T12:00:00Z",
-      "endUtc": "2027-01-01T16:00:00Z",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T17:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
@@ -3672,11 +3456,11 @@
       "matchEligible": true
     },
     {
-      "id": "2977cf1291149d6292aa0c34",
+      "id": "5c47ffc4f3f30890afac1ea1",
       "channelId": "SkySport254.it",
       "source": "it",
-      "startUtc": "2027-01-01T12:00:00Z",
-      "endUtc": "2027-01-01T16:00:00Z",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T17:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
@@ -3690,11 +3474,11 @@
       "matchEligible": true
     },
     {
-      "id": "070569c6e525997be28a7bc5",
+      "id": "ad2926a0febf02307470bdd8",
       "channelId": "SkySport255.it",
       "source": "it",
-      "startUtc": "2027-01-01T12:00:00Z",
-      "endUtc": "2027-01-01T16:00:00Z",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T17:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
@@ -3708,34 +3492,17 @@
       "matchEligible": true
     },
     {
-      "id": "879b35259708f51ce63b934c",
+      "id": "983d151998c4497c25613b7e",
       "channelId": "SkySport256.it",
       "source": "it",
-      "startUtc": "2027-01-01T12:00:00Z",
-      "endUtc": "2027-01-01T16:00:00Z",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T17:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
       "categories": [
         "Sport",
         "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "5b7965b30fb14567dfb59436",
-      "channelId": "SkySport24.it",
-      "source": "it",
-      "startUtc": "2027-01-01T12:30:00Z",
-      "endUtc": "2027-01-01T13:00:00Z",
-      "title": "Il calcio e' servito calciomercato",
-      "subtitle": "",
-      "description": "",
-      "categories": [
-        "Sport",
         "Sports"
       ],
       "competitions": [],
@@ -3797,23 +3564,6 @@
       "matchEligible": true
     },
     {
-      "id": "3d7508c984288e6e55aefc73",
-      "channelId": "SkySportMax.it",
-      "source": "it",
-      "startUtc": "2027-01-01T13:00:00Z",
-      "endUtc": "2027-01-01T14:15:00Z",
-      "title": "Globe Soccer Awards... (Diretta)",
-      "subtitle": "",
-      "description": "",
-      "categories": [
-        "Sport",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "live",
-      "matchEligible": true
-    },
-    {
       "id": "f5dbc9d4c85e2d4537de50de",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -3833,11 +3583,11 @@
       "matchEligible": true
     },
     {
-      "id": "b083ebe46adcdac8a5feb037",
+      "id": "c413aa2309cb1be0e9de8fed",
       "channelId": "SkySport4K.it",
       "source": "it",
-      "startUtc": "2027-01-01T13:45:00Z",
-      "endUtc": "2027-01-01T14:15:00Z",
+      "startUtc": "2027-01-01T13:40:00Z",
+      "endUtc": "2027-01-01T14:10:00Z",
       "title": "Borussia Dortmund - Inter",
       "subtitle": "",
       "description": "... Champions League. - Tedeschi a quota 10 dopo l'1-1 con l'Arsenal. Inter con 9 punti dopo le 3 vittorie con Shakhtar, Feyenoord e Stoccarda. In vantaggio 4 a 2 in 7 sfide, un pari. TC: Davide Polizzi.",
@@ -3871,11 +3621,11 @@
       "matchEligible": true
     },
     {
-      "id": "f6c688c6c192efe6c48ce908",
+      "id": "c7c0e4264427f41464d0fef4",
       "channelId": "SkySport4K.it",
       "source": "it",
-      "startUtc": "2027-01-01T14:15:00Z",
-      "endUtc": "2027-01-01T16:15:00Z",
+      "startUtc": "2027-01-01T14:10:00Z",
+      "endUtc": "2027-01-01T16:05:00Z",
       "title": "Milan - Sunderland",
       "subtitle": "",
       "description": "Nessun precedente. Il Milan sale a quota 6 dopo il 4-2 all'Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.",
@@ -3977,108 +3727,17 @@
       "matchEligible": true
     },
     {
-      "id": "12bc768dff4a7b9661049bb6",
-      "channelId": "SkySport251.it",
+      "id": "c289351ef7dc6fbe3d182904",
+      "channelId": "SkySport4K.it",
       "source": "it",
-      "startUtc": "2027-01-01T16:00:00Z",
-      "endUtc": "2027-01-01T20:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2027-01-01T16:05:00Z",
+      "endUtc": "2027-01-01T17:55:00Z",
+      "title": "Roma - Juventus",
       "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "description": "Giallorossi reduci da 2 ko, Bologna e Lazio. La Juve viene dal ko con il Monza, il 2^ in 3 giornate. Una vittoria a testa e 4 pari nelle ultime 6 all'Olimpico. TC: Zancan-Montolivo.",
       "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "57bbbce840b062e4eb4d7191",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2027-01-01T16:00:00Z",
-      "endUtc": "2027-01-01T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "f7429758f34631c80fed195c",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2027-01-01T16:00:00Z",
-      "endUtc": "2027-01-01T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "1ad2899e12b6faffcbf95dc1",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2027-01-01T16:00:00Z",
-      "endUtc": "2027-01-01T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "d12367ef4445dbcfb64a7934",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2027-01-01T16:00:00Z",
-      "endUtc": "2027-01-01T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "87ed099b532388aa2b2cf176",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2027-01-01T16:00:00Z",
-      "endUtc": "2027-01-01T20:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
+        "Sports",
+        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -4100,23 +3759,6 @@
       "competitions": [
         "serie-a"
       ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "1b5318467b032570a7798eb1",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2027-01-01T16:15:00Z",
-      "endUtc": "2027-01-01T18:00:00Z",
-      "title": "Roma - Juventus",
-      "subtitle": "",
-      "description": "Giallorossi reduci da 2 ko, Bologna e Lazio. La Juve viene dal ko con il Monza, il 2^ in 3 giornate. Una vittoria a testa e 4 pari nelle ultime 6 all'Olimpico. TC: Zancan-Montolivo.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -4210,6 +3852,114 @@
       "matchEligible": true
     },
     {
+      "id": "fd793454c38869eebb1dd9c6",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:00:00Z",
+      "endUtc": "2027-01-01T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "363da92808ae99ef7cfb5088",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:00:00Z",
+      "endUtc": "2027-01-01T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f060fd8da4dd30e365d93d59",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:00:00Z",
+      "endUtc": "2027-01-01T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "697af879f89add355a31dfdf",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:00:00Z",
+      "endUtc": "2027-01-01T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ebd9f975d0b4027d9dcf4015",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:00:00Z",
+      "endUtc": "2027-01-01T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1ad58a057c062b1c10c0e7da",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2027-01-01T17:00:00Z",
+      "endUtc": "2027-01-01T21:00:00Z",
+      "title": "No Game Today",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "fa85a874b5ff414b7d627b3a",
       "channelId": "SkySport257.it",
       "source": "it",
@@ -4283,20 +4033,20 @@
       "matchEligible": true
     },
     {
-      "id": "f228204aef83c7195306fca7",
+      "id": "12c46d91eb4d1d5e934e3ff2",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-01T17:15:00Z",
-      "endUtc": "2027-01-01T19:00:00Z",
-      "title": "Globe Soccer Awards... (Diretta)",
+      "endUtc": "2027-01-01T18:50:00Z",
+      "title": "Globe Soccer Awards",
       "subtitle": "",
-      "description": "Globe Soccer Awards 2026 28/12/2026 (ARE 2026) (ARE 2026) (ARE 2026) (ARE 2026) (ARE 2026).",
+      "description": "Globe Soccer Awards.",
       "categories": [
         "Sports",
         "Calcio"
       ],
       "competitions": [],
-      "broadcastType": "live",
+      "broadcastType": "unknown",
       "matchEligible": true
     },
     {
@@ -4336,11 +4086,11 @@
       "matchEligible": true
     },
     {
-      "id": "970c3e630e58267f4b4223cc",
+      "id": "eb61363596bc7ea78abe83d5",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-01T19:15:00Z",
-      "endUtc": "2027-01-01T19:30:00Z",
+      "startUtc": "2027-01-01T19:10:00Z",
+      "endUtc": "2027-01-01T19:25:00Z",
       "title": "Tutti i gol di Del Piero in Champions",
       "subtitle": "",
       "description": "Una compilation di gol indimenticabili: riviviamo insieme le 42 reti che la bandiera della Juventus Alessandro Del Piero ha segnato in Champions League nel corso della sua carriera.",
@@ -4355,11 +4105,11 @@
       "matchEligible": true
     },
     {
-      "id": "79783db307a8f098fc3766ac",
+      "id": "1351500b9e881ebf6e77c428",
       "channelId": "SkySport4K.it",
       "source": "it",
-      "startUtc": "2027-01-01T19:30:00Z",
-      "endUtc": "2027-01-01T20:00:00Z",
+      "startUtc": "2027-01-01T19:25:00Z",
+      "endUtc": "2027-01-01T19:55:00Z",
       "title": "Napoli - Club Bruges",
       "subtitle": "",
       "description": "... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi.",
@@ -4372,11 +4122,11 @@
       "matchEligible": true
     },
     {
-      "id": "74fc2ee8527d5831e1a0c980",
+      "id": "ed831b196f0cf08898236e13",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-01T19:30:00Z",
-      "endUtc": "2027-01-01T20:00:00Z",
+      "startUtc": "2027-01-01T19:25:00Z",
+      "endUtc": "2027-01-01T19:55:00Z",
       "title": "Sheva il Re dell'est",
       "subtitle": "",
       "description": "90/10.",
@@ -4389,11 +4139,45 @@
       "matchEligible": true
     },
     {
-      "id": "39442bbabba7d4a531050e8e",
+      "id": "ebc0bb608eed50bb79039fb2",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-01T19:55:00Z",
+      "endUtc": "2027-01-01T22:00:00Z",
+      "title": "Leeds United - Everton",
+      "subtitle": "",
+      "description": "... Premier League. - Dall'Elland Road di Leeds, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "55b9327d1ec0f803f56fd20b",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-01T19:55:00Z",
+      "endUtc": "2027-01-01T22:00:00Z",
+      "title": "Leeds United - Everton",
+      "subtitle": "",
+      "description": "... Premier League. - Dall'Elland Road di Leeds, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4adaf952e33b8e0c3906dae4",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2027-01-01T20:00:00Z",
-      "endUtc": "2027-01-02T00:00:00Z",
+      "startUtc": "2027-01-01T21:00:00Z",
+      "endUtc": "2027-01-02T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
@@ -4407,11 +4191,11 @@
       "matchEligible": true
     },
     {
-      "id": "22af776a340e769b57d19d6b",
+      "id": "e5f1e5c4ca176502fe2a69bb",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2027-01-01T20:00:00Z",
-      "endUtc": "2027-01-02T00:00:00Z",
+      "startUtc": "2027-01-01T21:00:00Z",
+      "endUtc": "2027-01-02T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
@@ -4425,11 +4209,11 @@
       "matchEligible": true
     },
     {
-      "id": "063bba08e8c867884e2e0b02",
+      "id": "2756a77312666b55399b447a",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2027-01-01T20:00:00Z",
-      "endUtc": "2027-01-02T00:00:00Z",
+      "startUtc": "2027-01-01T21:00:00Z",
+      "endUtc": "2027-01-02T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
@@ -4443,11 +4227,11 @@
       "matchEligible": true
     },
     {
-      "id": "5bca1c06655e48af942bf0f7",
+      "id": "5702624960ee47167cd954f3",
       "channelId": "SkySport254.it",
       "source": "it",
-      "startUtc": "2027-01-01T20:00:00Z",
-      "endUtc": "2027-01-02T00:00:00Z",
+      "startUtc": "2027-01-01T21:00:00Z",
+      "endUtc": "2027-01-02T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
@@ -4461,11 +4245,11 @@
       "matchEligible": true
     },
     {
-      "id": "8b079c06f0bb496eb7f3078a",
+      "id": "6ec0aaf67063f4b0f11aab6e",
       "channelId": "SkySport255.it",
       "source": "it",
-      "startUtc": "2027-01-01T20:00:00Z",
-      "endUtc": "2027-01-02T00:00:00Z",
+      "startUtc": "2027-01-01T21:00:00Z",
+      "endUtc": "2027-01-02T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
@@ -4479,11 +4263,11 @@
       "matchEligible": true
     },
     {
-      "id": "5034df581e20336a2898e30d",
+      "id": "e908148f5e67aa078f64a4f7",
       "channelId": "SkySport256.it",
       "source": "it",
-      "startUtc": "2027-01-01T20:00:00Z",
-      "endUtc": "2027-01-02T00:00:00Z",
+      "startUtc": "2027-01-01T21:00:00Z",
+      "endUtc": "2027-01-02T01:00:00Z",
       "title": "No Game Today",
       "subtitle": "",
       "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
@@ -4491,40 +4275,6 @@
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7f24d64eaf896cee30a373c8",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2027-01-01T20:00:00Z",
-      "endUtc": "2027-01-01T22:00:00Z",
-      "title": "Leeds United - Everton",
-      "subtitle": "",
-      "description": "... Premier League. - Dall'Elland Road di Leeds, Inghilterra.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "e8d05124c67ff8c092d61058",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2027-01-01T20:00:00Z",
-      "endUtc": "2027-01-01T22:00:00Z",
-      "title": "Leeds United - Everton",
-      "subtitle": "",
-      "description": "... Premier League. - Dall'Elland Road di Leeds, Inghilterra.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -4602,14 +4352,14 @@
       "matchEligible": true
     },
     {
-      "id": "efc7558631bba3c5ba7fdcc8",
-      "channelId": "SkySportArena.it",
+      "id": "7faacc63c6a7c7c112b3c7d3",
+      "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-01T22:00:00Z",
       "endUtc": "2027-01-01T22:30:00Z",
-      "title": "Liverpool, Football and Music",
+      "title": "Sheva il Re dell'est",
       "subtitle": "",
-      "description": "... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
+      "description": "90/10.",
       "categories": [
         "Sports",
         "Calcio"
@@ -4619,14 +4369,14 @@
       "matchEligible": true
     },
     {
-      "id": "7faacc63c6a7c7c112b3c7d3",
-      "channelId": "SkySportCalcio.it",
+      "id": "1dec780e9e015eaad68d970b",
+      "channelId": "SkySportArena.it",
       "source": "it",
-      "startUtc": "2027-01-01T22:00:00Z",
-      "endUtc": "2027-01-01T22:30:00Z",
-      "title": "Sheva il Re dell'est",
+      "startUtc": "2027-01-01T22:10:00Z",
+      "endUtc": "2027-01-01T22:35:00Z",
+      "title": "Liverpool, Football and Music",
       "subtitle": "",
-      "description": "90/10.",
+      "description": "... Canio Premier Special. - Viaggio a Liverpool, una citta' dove il legame tra calcio e musica supera ogni limite. Qui, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica, tra cui il porto.",
       "categories": [
         "Sports",
         "Calcio"
@@ -4653,23 +4403,6 @@
       "matchEligible": true
     },
     {
-      "id": "eb06776f023ae0149270fee7",
-      "channelId": "SkySportArena.it",
-      "source": "it",
-      "startUtc": "2027-01-01T22:30:00Z",
-      "endUtc": "2027-01-02T00:15:00Z",
-      "title": "Leeds United - Everton",
-      "subtitle": "",
-      "description": "Dall'Elland Road di Leeds, Inghilterra.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "26f6e11d3fa4e72f0dac53b2",
       "channelId": "SkySportCalcio.it",
       "source": "it",
@@ -4687,11 +4420,28 @@
       "matchEligible": true
     },
     {
-      "id": "b2bcb0ae5760d9edd2aa3d3c",
+      "id": "ac1e02c3015edf6f9467e7b0",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2027-01-01T22:35:00Z",
+      "endUtc": "2027-01-02T00:20:00Z",
+      "title": "Leeds United - Everton",
+      "subtitle": "",
+      "description": "Dall'Elland Road di Leeds, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "09dd0c9469212468ba085e0e",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-01T23:00:00Z",
-      "endUtc": "2027-01-01T23:30:00Z",
+      "endUtc": "2027-01-01T23:35:00Z",
       "title": "Champions League: Messi tutti i gol",
       "subtitle": "",
       "description": "Tutti i gol in Champions League di Leo Messi. Dal primo, segnato contro il Panathinaikos il 2 novembre 2005, il fenomeno del Barcellona non si e' piu' fermato, superando quota 100.",
@@ -4753,114 +4503,6 @@
       "categories": [
         "Sports",
         "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "70df760e4164cecafcae1826",
-      "channelId": "SkySport251.it",
-      "source": "it",
-      "startUtc": "2027-01-02T00:00:00Z",
-      "endUtc": "2027-01-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "fce0ba382d15fa90667f7c11",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2027-01-02T00:00:00Z",
-      "endUtc": "2027-01-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "411d035b398eb6876f178618",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2027-01-02T00:00:00Z",
-      "endUtc": "2027-01-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2f7c1abe7c2b38df9dd72de8",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2027-01-02T00:00:00Z",
-      "endUtc": "2027-01-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3db844afc4358b8bccf83e2d",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2027-01-02T00:00:00Z",
-      "endUtc": "2027-01-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "8764e45d6e044a4eb19f7c33",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2027-01-02T00:00:00Z",
-      "endUtc": "2027-01-02T04:00:00Z",
-      "title": "No Game Today",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -4941,6 +4583,114 @@
       "matchEligible": true
     },
     {
+      "id": "01182c7e2cd60a70a7bc2abe",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-02T01:00:00Z",
+      "endUtc": "2027-01-02T05:00:00Z",
+      "title": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2651e1192592646eb2e55382",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-02T01:00:00Z",
+      "endUtc": "2027-01-02T05:00:00Z",
+      "title": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "002535a783924be1e30ebea9",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-02T01:00:00Z",
+      "endUtc": "2027-01-02T05:00:00Z",
+      "title": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "97b91301a0cd3ebd1e219519",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2027-01-02T01:00:00Z",
+      "endUtc": "2027-01-02T05:00:00Z",
+      "title": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2bb56a984123a269f8880931",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2027-01-02T01:00:00Z",
+      "endUtc": "2027-01-02T05:00:00Z",
+      "title": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2976d2a4c2c551f5d04e8b8e",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2027-01-02T01:00:00Z",
+      "endUtc": "2027-01-02T05:00:00Z",
+      "title": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "6eeb912a679805257e518f81",
       "channelId": "SkySport257.it",
       "source": "it",
@@ -4995,11 +4745,11 @@
       "matchEligible": true
     },
     {
-      "id": "2626b38b1f85ebfa6f61b1e1",
+      "id": "1f538a14f648e9a8cd1dc729",
       "channelId": "SkySportMax.it",
       "source": "it",
-      "startUtc": "2027-01-02T01:00:00Z",
-      "endUtc": "2027-01-02T03:00:00Z",
+      "startUtc": "2027-01-02T01:10:00Z",
+      "endUtc": "2027-01-02T03:05:00Z",
       "title": "Feyenoord - Inter UEFA Champions League",
       "subtitle": "",
       "description": "",
@@ -5014,11 +4764,11 @@
       "matchEligible": true
     },
     {
-      "id": "09400f4d4b2bdf9324ee3df6",
+      "id": "923e6c29768e5be9f000bd08",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-02T02:30:00Z",
-      "endUtc": "2027-01-02T03:00:00Z",
+      "endUtc": "2027-01-02T03:05:00Z",
       "title": "Premier League Preview",
       "subtitle": "",
       "description": "Si sta per aprire una nuova giornata di Premier League. Scopriamo insieme temi, notizie e possibili protagonisti.",
@@ -5048,14 +4798,14 @@
       "matchEligible": true
     },
     {
-      "id": "5cb1adf6122688b93927911d",
-      "channelId": "SkySport4K.it",
+      "id": "2881a6c3b89554dcafd3e0e5",
+      "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-02T03:00:00Z",
+      "startUtc": "2027-01-02T03:05:00Z",
       "endUtc": "2027-01-02T05:00:00Z",
-      "title": "Roma - Sporting Lisbona",
-      "subtitle": "",
-      "description": "... Champions League. - Giallorossi al 25esimo posto con 5 punti dopo il 2-2 con il PSG. Sporting nono a quota 10 con un solo ko. Non ha mai vinto nei 2 precedenti, un pari e un ko. TC: Caressa-Bergomi.",
+      "title": "Bayern M. - Inter 2010",
+      "subtitle": "2010, Finale: Bayern Monaco - Inter",
+      "description": "... UEFA Champions League Story. - 22 Maggio 2010, al Santiago Bernabeu di Madrid, Inter e Bayern Monaco si sfidano nella finale di Champions League. Per i nerazzurri sara' il terzo titolo della storia.",
       "categories": [
         "Sports",
         "Calcio"
@@ -5067,14 +4817,14 @@
       "matchEligible": true
     },
     {
-      "id": "80184a0748b315f122a0bb74",
-      "channelId": "SkySportCalcio.it",
+      "id": "1d29eaf7afca8c42d76e5702",
+      "channelId": "SkySport4K.it",
       "source": "it",
-      "startUtc": "2027-01-02T03:00:00Z",
+      "startUtc": "2027-01-02T03:10:00Z",
       "endUtc": "2027-01-02T05:00:00Z",
-      "title": "Bayern M. - Inter 2010",
-      "subtitle": "2010, Finale: Bayern Monaco - Inter",
-      "description": "... UEFA Champions League Story. - 22 Maggio 2010, al Santiago Bernabeu di Madrid, Inter e Bayern Monaco si sfidano nella finale di Champions League. Per i nerazzurri sara' il terzo titolo della storia.",
+      "title": "Roma - Sporting Lisbona",
+      "subtitle": "",
+      "description": "... Champions League. - Giallorossi al 25esimo posto con 5 punti dopo il 2-2 con il PSG. Sporting nono a quota 10 con un solo ko. Non ha mai vinto nei 2 precedenti, un pari e un ko. TC: Caressa-Bergomi.",
       "categories": [
         "Sports",
         "Calcio"
@@ -5105,12 +4855,31 @@
       "matchEligible": true
     },
     {
-      "id": "d0f2c4b66749592681dbb73e",
+      "id": "085f6a053daeee072c922809",
+      "channelId": "SkySportNBA.it",
+      "source": "it",
+      "startUtc": "2027-01-02T04:25:00Z",
+      "endUtc": "2027-01-02T05:00:00Z",
+      "title": "Ep.14 Basket Room Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "db0b98789076ab32a7ea5e4a",
       "channelId": "SkySport251.it",
       "source": "it",
-      "startUtc": "2027-01-02T04:00:00Z",
-      "endUtc": "2027-01-02T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2027-01-02T05:00:00Z",
+      "endUtc": "2027-01-02T09:00:00Z",
+      "title": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
       "subtitle": "",
       "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
       "categories": [
@@ -5123,12 +4892,12 @@
       "matchEligible": true
     },
     {
-      "id": "108d0a21a3f1ea7948ff47f4",
+      "id": "5b37be70739f067df66f1f0d",
       "channelId": "SkySport252.it",
       "source": "it",
-      "startUtc": "2027-01-02T04:00:00Z",
-      "endUtc": "2027-01-02T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2027-01-02T05:00:00Z",
+      "endUtc": "2027-01-02T09:00:00Z",
+      "title": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
       "subtitle": "",
       "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
       "categories": [
@@ -5141,12 +4910,12 @@
       "matchEligible": true
     },
     {
-      "id": "b7a4eba258a2cd89e66988c4",
+      "id": "4c81ac4d4de0f056a53a2023",
       "channelId": "SkySport253.it",
       "source": "it",
-      "startUtc": "2027-01-02T04:00:00Z",
-      "endUtc": "2027-01-02T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2027-01-02T05:00:00Z",
+      "endUtc": "2027-01-02T09:00:00Z",
+      "title": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
       "subtitle": "",
       "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
       "categories": [
@@ -5159,12 +4928,12 @@
       "matchEligible": true
     },
     {
-      "id": "a06ac579195b7e2d386ba492",
+      "id": "3f7f43c5b23a9f7b8fe51c20",
       "channelId": "SkySport254.it",
       "source": "it",
-      "startUtc": "2027-01-02T04:00:00Z",
-      "endUtc": "2027-01-02T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2027-01-02T05:00:00Z",
+      "endUtc": "2027-01-02T09:00:00Z",
+      "title": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
       "subtitle": "",
       "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
       "categories": [
@@ -5177,12 +4946,12 @@
       "matchEligible": true
     },
     {
-      "id": "14e1c977e8381feac99c0676",
+      "id": "b2255957facef62fc1d1535b",
       "channelId": "SkySport255.it",
       "source": "it",
-      "startUtc": "2027-01-02T04:00:00Z",
-      "endUtc": "2027-01-02T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2027-01-02T05:00:00Z",
+      "endUtc": "2027-01-02T09:00:00Z",
+      "title": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
       "subtitle": "",
       "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
       "categories": [
@@ -5195,12 +4964,12 @@
       "matchEligible": true
     },
     {
-      "id": "0470ac9dbf214187f3e9d93a",
+      "id": "1a4b9e67facd9bc2ac8e4804",
       "channelId": "SkySport256.it",
       "source": "it",
-      "startUtc": "2027-01-02T04:00:00Z",
-      "endUtc": "2027-01-02T08:00:00Z",
-      "title": "No Game Today",
+      "startUtc": "2027-01-02T05:00:00Z",
+      "endUtc": "2027-01-02T09:00:00Z",
+      "title": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
       "subtitle": "",
       "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
       "categories": [
@@ -5209,25 +4978,6 @@
         "Sports"
       ],
       "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "91e29df5b505f935a2864440",
-      "channelId": "SkySportNBA.it",
-      "source": "it",
-      "startUtc": "2027-01-02T04:30:00Z",
-      "endUtc": "2027-01-02T05:00:00Z",
-      "title": "Ep.14 Basket Room Serie A",
-      "subtitle": "",
-      "description": "",
-      "categories": [
-        "Sport",
-        "Sports"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -5286,11 +5036,11 @@
       "matchEligible": true
     },
     {
-      "id": "ec55f649abc0d51bad29e70b",
+      "id": "6fe048e5135cc5f7b58d46f9",
       "channelId": "SkySportArena.it",
       "source": "it",
       "startUtc": "2027-01-02T05:00:00Z",
-      "endUtc": "2027-01-02T05:30:00Z",
+      "endUtc": "2027-01-02T05:25:00Z",
       "title": "Regine D'inghilterra Le Italiane In Wsl",
       "subtitle": "",
       "description": "Aurora Galli, Giulia Dragoni, Elena Linari e Rita Guarino ci hanno raccontato la loro vita in Inghilterra e l'orgoglio di essere protagoniste nella Women's Super League.",
@@ -5303,11 +5053,11 @@
       "matchEligible": true
     },
     {
-      "id": "8baa582be543c716d901b5b9",
+      "id": "2011208c98bee691f90d6606",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-02T05:00:00Z",
-      "endUtc": "2027-01-02T07:00:00Z",
+      "endUtc": "2027-01-02T06:50:00Z",
       "title": "Leeds United - Everton",
       "subtitle": "",
       "description": "Dall'Elland Road di Leeds, Inghilterra.",
@@ -5320,11 +5070,11 @@
       "matchEligible": true
     },
     {
-      "id": "835db86f7e1694884d33699c",
+      "id": "f6eaa0fdcbce5a8c1e927d0d",
       "channelId": "SkySportLegend.it",
       "source": "it",
       "startUtc": "2027-01-02T05:00:00Z",
-      "endUtc": "2027-01-02T06:45:00Z",
+      "endUtc": "2027-01-02T06:40:00Z",
       "title": "Bayern M. - Inter 2010",
       "subtitle": "2010, Finale: Bayern Monaco - Inter",
       "description": "... UEFA Champions League Story. - 22 Maggio 2010, al Santiago Bernabeu di Madrid, Inter e Bayern Monaco si sfidano nella finale di Champions League. Per i nerazzurri sara' il terzo titolo della storia.",
@@ -5358,14 +5108,14 @@
       "matchEligible": true
     },
     {
-      "id": "d97c3fa663829b1f17c2f44b",
+      "id": "0c512c191a8a3ee1575f0807",
       "channelId": "SkySportArena.it",
       "source": "it",
-      "startUtc": "2027-01-02T05:30:00Z",
-      "endUtc": "2027-01-02T06:00:00Z",
+      "startUtc": "2027-01-02T05:25:00Z",
+      "endUtc": "2027-01-02T05:50:00Z",
       "title": "Liverpool, Football and Music",
       "subtitle": "",
-      "description": "... Canio Premier Special. - Paolo di Canio racconta le storie e le rivalita' delle squadre della Premier League inglese.",
+      "description": "... Canio Premier Special. - Viaggio a Liverpool, una citta' dove il legame tra calcio e musica supera ogni limite. Qui, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica, tra cui il porto.",
       "categories": [
         "Sports",
         "Calcio"
@@ -5409,11 +5159,11 @@
       "matchEligible": true
     },
     {
-      "id": "fe3e19b9be257d190b2c1f86",
+      "id": "c6d990bb57eb89f4503c20dc",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-02T07:00:00Z",
-      "endUtc": "2027-01-02T07:30:00Z",
+      "startUtc": "2027-01-02T06:50:00Z",
+      "endUtc": "2027-01-02T07:20:00Z",
       "title": "Speciale Ucl: Cammino Inter 23/12/2026",
       "subtitle": "",
       "description": "Speciale Ucl: Cammino Inter 23/12/2026.",
@@ -5447,11 +5197,11 @@
       "matchEligible": true
     },
     {
-      "id": "ddb79372a16ca489629b493c",
+      "id": "8b7b8f6e567dc9a4b4587a32",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-02T07:30:00Z",
-      "endUtc": "2027-01-02T08:00:00Z",
+      "startUtc": "2027-01-02T07:20:00Z",
+      "endUtc": "2027-01-02T07:55:00Z",
       "title": "Speciale Ucl: Cammino Napoli 23/12/2026",
       "subtitle": "",
       "description": "Speciale Ucl: Cammino Napoli 23/12/2026.",
@@ -5466,107 +5216,16 @@
       "matchEligible": true
     },
     {
-      "id": "acdf50a7ed592052a00c9984",
-      "channelId": "SkySport251.it",
+      "id": "349b924214e0f1faee77b043",
+      "channelId": "SkySportMax.it",
       "source": "it",
       "startUtc": "2027-01-02T08:00:00Z",
-      "endUtc": "2027-01-02T12:00:00Z",
-      "title": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "endUtc": "2027-01-02T10:00:00Z",
+      "title": "Fulham - Arsenal Premier League",
       "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "description": "",
       "categories": [
         "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7ee9f933848ca987f0848df3",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2027-01-02T08:00:00Z",
-      "endUtc": "2027-01-02T12:00:00Z",
-      "title": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "59f23beebbd9eae349ca705b",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2027-01-02T08:00:00Z",
-      "endUtc": "2027-01-02T12:00:00Z",
-      "title": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "7518d551eb7e0dd2f7c3ec68",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2027-01-02T08:00:00Z",
-      "endUtc": "2027-01-02T12:00:00Z",
-      "title": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "169456c7f2c9919436edca8c",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2027-01-02T08:00:00Z",
-      "endUtc": "2027-01-02T12:00:00Z",
-      "title": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "ed392fdea461d7a19a68b170",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2027-01-02T08:00:00Z",
-      "endUtc": "2027-01-02T12:00:00Z",
-      "title": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
         "Sports"
       ],
       "competitions": [],
@@ -5608,6 +5267,114 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7cd6f106ea163809285d543b",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T13:00:00Z",
+      "title": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "67701854d5a692023f52523b",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T13:00:00Z",
+      "title": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fc7aa0d51c3c8786cf0dd6ec",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T13:00:00Z",
+      "title": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ee17b384bd8819fb89811df2",
+      "channelId": "SkySport254.it",
+      "source": "it",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T13:00:00Z",
+      "title": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a5da665b51fe0a18c98fd4d1",
+      "channelId": "SkySport255.it",
+      "source": "it",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T13:00:00Z",
+      "title": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b22ecb94c2d22917ed5e7242",
+      "channelId": "SkySport256.it",
+      "source": "it",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T13:00:00Z",
+      "title": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "subtitle": "",
+      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -5666,10 +5433,10 @@
       "matchEligible": true
     },
     {
-      "id": "263376ee894b8e3fe749d54a",
+      "id": "f594cec1f8f402018a8282bd",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-02T10:00:00Z",
+      "startUtc": "2027-01-02T09:55:00Z",
       "endUtc": "2027-01-02T11:45:00Z",
       "title": "Leeds United - Everton",
       "subtitle": "",
@@ -5679,6 +5446,25 @@
         "Calcio"
       ],
       "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2d3e5b97d6518b978c66cea6",
+      "channelId": "SkySportNBA.it",
+      "source": "it",
+      "startUtc": "2027-01-02T10:00:00Z",
+      "endUtc": "2027-01-02T10:30:00Z",
+      "title": "Ep.14 Basket Room Serie A",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -5700,11 +5486,11 @@
       "matchEligible": true
     },
     {
-      "id": "c9049c8173bc4dde78578837",
+      "id": "9203c5333c6ce4be530050fa",
       "channelId": "SkySport4K.it",
       "source": "it",
       "startUtc": "2027-01-02T10:15:00Z",
-      "endUtc": "2027-01-02T12:00:00Z",
+      "endUtc": "2027-01-02T12:05:00Z",
       "title": "Roma - Juventus",
       "subtitle": "",
       "description": "Giallorossi reduci da 2 ko, Bologna e Lazio. La Juve viene dal ko con il Monza, il 2^ in 3 giornate. Una vittoria a testa e 4 pari nelle ultime 6 all'Olimpico. TC: Zancan-Montolivo.",
@@ -5789,122 +5575,14 @@
       "matchEligible": true
     },
     {
-      "id": "36181ed7a031f9695e2e8c7b",
-      "channelId": "SkySport251.it",
+      "id": "63c2d774013ded98257f4fb2",
+      "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-02T12:00:00Z",
-      "endUtc": "2027-01-02T13:00:00Z",
-      "title": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
+      "endUtc": "2027-01-02T12:30:00Z",
+      "title": "Hall of Fame: Cesc Fàbregas",
       "subtitle": "",
-      "description": "Next Game: Torino - Venezia on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "c9d452f1dc4db9f1cf3394b6",
-      "channelId": "SkySport252.it",
-      "source": "it",
-      "startUtc": "2027-01-02T12:00:00Z",
-      "endUtc": "2027-01-02T13:00:00Z",
-      "title": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Spezia - Grosseto on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "72b9a73da4fa1e1af2663fd0",
-      "channelId": "SkySport253.it",
-      "source": "it",
-      "startUtc": "2027-01-02T12:00:00Z",
-      "endUtc": "2027-01-02T13:00:00Z",
-      "title": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Sorrento - Salernitana on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "52e5cc0d7bb5973a318c5b02",
-      "channelId": "SkySport254.it",
-      "source": "it",
-      "startUtc": "2027-01-02T12:00:00Z",
-      "endUtc": "2027-01-02T13:00:00Z",
-      "title": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Novara - Juventus Next Gen on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "2ecf315fce40d4cd1de84321",
-      "channelId": "SkySport255.it",
-      "source": "it",
-      "startUtc": "2027-01-02T12:00:00Z",
-      "endUtc": "2027-01-02T13:00:00Z",
-      "title": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Torres - Livorno on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "c9cff19baaece1dc13ae12e5",
-      "channelId": "SkySport256.it",
-      "source": "it",
-      "startUtc": "2027-01-02T12:00:00Z",
-      "endUtc": "2027-01-02T13:00:00Z",
-      "title": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "subtitle": "",
-      "description": "Next Game: Forlì - Sambenedettese on 2027-01-02 at 08:00AM EST",
-      "categories": [
-        "Sport",
-        "Calcio",
-        "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "44c0954190eedd93c99ddc8f",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2027-01-02T12:00:00Z",
-      "endUtc": "2027-01-02T14:00:00Z",
-      "title": "Milan - Sunderland",
-      "subtitle": "",
-      "description": "Nessun precedente. Il Milan sale a quota 6 dopo il 4-2 all'Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.",
+      "description": "... League Stories. - Nuovo membro della Hall of Fame della Premier, Cesc Fabregas racconta la sua carriera: gli anni da protagonista con Arsenal e Chelsea, e l'attuale incarico da allenatore del Como.",
       "categories": [
         "Sports",
         "Calcio"
@@ -5914,14 +5592,14 @@
       "matchEligible": true
     },
     {
-      "id": "63c2d774013ded98257f4fb2",
-      "channelId": "SkySportCalcio.it",
+      "id": "c069221b3e5b5b3b63ccb8c0",
+      "channelId": "SkySport4K.it",
       "source": "it",
-      "startUtc": "2027-01-02T12:00:00Z",
-      "endUtc": "2027-01-02T12:30:00Z",
-      "title": "Hall of Fame: Cesc Fàbregas",
+      "startUtc": "2027-01-02T12:05:00Z",
+      "endUtc": "2027-01-02T13:55:00Z",
+      "title": "Milan - Sunderland",
       "subtitle": "",
-      "description": "... League Stories. - Nuovo membro della Hall of Fame della Premier, Cesc Fabregas racconta la sua carriera: gli anni da protagonista con Arsenal e Chelsea, e l'attuale incarico da allenatore del Como.",
+      "description": "Nessun precedente. Il Milan sale a quota 6 dopo il 4-2 all'Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.",
       "categories": [
         "Sports",
         "Calcio"
@@ -6131,11 +5809,11 @@
       "matchEligible": true
     },
     {
-      "id": "f6b3d792fe266dec7061e3db",
+      "id": "ddac354238441b1d4293817a",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-02T13:00:00Z",
-      "endUtc": "2027-01-02T14:00:00Z",
+      "endUtc": "2027-01-02T13:55:00Z",
       "title": "Sabato Casa Dello Sport Day Prepartita",
       "subtitle": "",
       "description": "... Day Prepartita. - Formazioni ufficiali e collegamenti in diretta con gli inviati sui campi di Serie A. News live dai principali eventi del sabato di Sky Sport.",
@@ -6167,14 +5845,14 @@
       "matchEligible": true
     },
     {
-      "id": "33e4274a8250bbfafa7a3d54",
+      "id": "f97e2be7fbd0de7d8ce978d8",
       "channelId": "SkySport4K.it",
       "source": "it",
-      "startUtc": "2027-01-02T14:00:00Z",
+      "startUtc": "2027-01-02T13:55:00Z",
       "endUtc": "2027-01-02T16:00:00Z",
       "title": "Torino - Venezia",
       "subtitle": "",
-      "description": "Dallo Stadio Olimpico di Torino, Italia.",
+      "description": "Granata con 5 punti in 3 giornate. Venezia sempre penultimo dopo il ko con il Monza (1-2). Un solo ko (1999) nelle ultime 10 a Torino, 4 vittorie e 5 pari. TC: Nucera-Scarchilli.",
       "categories": [
         "Sports",
         "Calcio"
@@ -6184,14 +5862,14 @@
       "matchEligible": true
     },
     {
-      "id": "355fd6f2d181b3e2315d8a0e",
+      "id": "103140fc2db7a6e327e02e2d",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-02T14:00:00Z",
+      "startUtc": "2027-01-02T13:55:00Z",
       "endUtc": "2027-01-02T16:00:00Z",
       "title": "Torino - Venezia",
       "subtitle": "",
-      "description": "Dallo Stadio Olimpico di Torino, Italia.",
+      "description": "Granata con 5 punti in 3 giornate. Venezia sempre penultimo dopo il ko con il Monza (1-2). Un solo ko (1999) nelle ultime 10 a Torino, 4 vittorie e 5 pari. TC: Nucera-Scarchilli.",
       "categories": [
         "Sports",
         "Calcio"
@@ -6216,6 +5894,23 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "aebb24f6bfce1f2ff288ce0d",
+      "channelId": "SkySportMix.it",
+      "source": "it",
+      "startUtc": "2027-01-02T14:25:00Z",
+      "endUtc": "2027-01-02T14:55:00Z",
+      "title": "Golden Boy 2026",
+      "subtitle": "",
+      "description": "Golden Boy 2026.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -6273,27 +5968,10 @@
       "matchEligible": true
     },
     {
-      "id": "e04ffd74e1bcf32aee97b144",
+      "id": "a83c1a75c9598c19dac18baf",
       "channelId": "SkySportMix.it",
       "source": "it",
-      "startUtc": "2027-01-02T14:30:00Z",
-      "endUtc": "2027-01-02T15:00:00Z",
-      "title": "Golden Boy 2026",
-      "subtitle": "",
-      "description": "Golden Boy 2026.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "667c498fae4fd0dc61e87947",
-      "channelId": "SkySportMix.it",
-      "source": "it",
-      "startUtc": "2027-01-02T15:00:00Z",
+      "startUtc": "2027-01-02T14:55:00Z",
       "endUtc": "2027-01-02T17:00:00Z",
       "title": "Brentford - Crystal Palace",
       "subtitle": "",
@@ -6324,11 +6002,11 @@
       "matchEligible": true
     },
     {
-      "id": "69c916e620c20efa4e7c0a82",
+      "id": "5899b7fdda84263bffefef1f",
       "channelId": "SkySport4K.it",
       "source": "it",
       "startUtc": "2027-01-02T16:00:00Z",
-      "endUtc": "2027-01-02T16:30:00Z",
+      "endUtc": "2027-01-02T16:25:00Z",
       "title": "Napoli - Club Bruges",
       "subtitle": "",
       "description": "... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi.",
@@ -6341,11 +6019,11 @@
       "matchEligible": true
     },
     {
-      "id": "4311d644334e174b2196f83b",
+      "id": "628eebab104bd71866e457b0",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-02T16:00:00Z",
-      "endUtc": "2027-01-02T16:30:00Z",
+      "endUtc": "2027-01-02T16:20:00Z",
       "title": "Sabato Casa Dello Sport Day Superpost",
       "subtitle": "",
       "description": "... Day Superpost. - Analisi post-partita, conferenza stampa e news live dagli inviati sui campi di Serie A, oltre agli highlights dei migliori eventi Sky Sport del sabato.",
@@ -6368,6 +6046,57 @@
       "title": "Bordocam Inter - Monza 2026/27",
       "subtitle": "",
       "description": "Pio Esposito, con un gol di tacco e tre maglie strappate dai giocatori del Monza, e' stato protagonista a San Siro. Rivivi le immagini piu' curiose di Inter-Monza con il Bordocam di Davide Bernardi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "51755615c3d963c2ecfce242",
+      "channelId": "RAISport.it",
+      "source": "it",
+      "startUtc": "2027-01-02T16:20:00Z",
+      "endUtc": "2027-01-02T18:30:00Z",
+      "title": "Serie C",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6be165ef0fdbc9ebb88eedbf",
+      "channelId": "RaiSport1.it",
+      "source": "it",
+      "startUtc": "2027-01-02T16:20:00Z",
+      "endUtc": "2027-01-02T18:30:00Z",
+      "title": "Serie C",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "500e38f09efdda02ff91c294",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-02T16:20:00Z",
+      "endUtc": "2027-01-02T18:30:00Z",
+      "title": "Monopoli - Team Altamura",
+      "subtitle": "",
+      "description": "... Serie C. - Dallo Stadio Vito Simone Veneziani di Monopoli, Bari, Italia.",
       "categories": [
         "Sports",
         "Calcio"
@@ -6443,23 +6172,6 @@
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "b66a4f1aa5feaaa741daa959",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2027-01-02T16:30:00Z",
-      "endUtc": "2027-01-02T18:30:00Z",
-      "title": "Monopoli - Team Altamura",
-      "subtitle": "",
-      "description": "... Serie C. - Dallo Stadio Vito Simone Veneziani di Monopoli, Bari, Italia.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -6557,6 +6269,23 @@
       "matchEligible": true
     },
     {
+      "id": "8d6e2870859f5692dacb0882",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-02T17:25:00Z",
+      "endUtc": "2027-01-02T19:30:00Z",
+      "title": "Bournemouth - Aston Villa",
+      "subtitle": "",
+      "description": "... Premier League. - Dal Vitality Stadium di Bournemouth, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "e0428d282db77b4ecae1eeae",
       "channelId": "SkySport251.it",
       "source": "it",
@@ -6569,23 +6298,6 @@
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3a51d196383bf772cc905e2b",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2027-01-02T17:30:00Z",
-      "endUtc": "2027-01-02T19:30:00Z",
-      "title": "Bournemouth - Aston Villa",
-      "subtitle": "",
-      "description": "... Premier League. - Dal Vitality Stadium di Bournemouth, Inghilterra.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -6682,11 +6394,11 @@
       "matchEligible": true
     },
     {
-      "id": "6f63cf81d3d3c923f026778e",
+      "id": "544d1ddab59a335cc9c8a9ce",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-02T19:00:00Z",
-      "endUtc": "2027-01-02T19:45:00Z",
+      "endUtc": "2027-01-02T19:40:00Z",
       "title": "Sky Saturday Night",
       "subtitle": "",
       "description": "... Saturday Night. - Pre- e post-partita degli anticipi della prima giornata di Serie A 2026/2027 di calcio.",
@@ -6737,27 +6449,10 @@
       "matchEligible": true
     },
     {
-      "id": "4052d273231cc04f766c0cbe",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2027-01-02T19:30:00Z",
-      "endUtc": "2027-01-02T19:45:00Z",
-      "title": "Programmazione non disponibile",
-      "subtitle": "",
-      "description": "Highlights Calcio.",
-      "categories": [
-        "Intrattenimento",
-        "Fiction"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "3762bb94e9da9b787fe6ad73",
+      "id": "41664421fd3ddc9adf273e22",
       "channelId": "SkySportArena.it",
       "source": "it",
-      "startUtc": "2027-01-02T19:30:00Z",
+      "startUtc": "2027-01-02T19:20:00Z",
       "endUtc": "2027-01-02T21:30:00Z",
       "title": "Arsenal - Ipswich Town",
       "subtitle": "",
@@ -6765,6 +6460,23 @@
       "categories": [
         "Sports",
         "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5431ac34427fd57d9579f9c9",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-02T19:30:00Z",
+      "endUtc": "2027-01-02T19:40:00Z",
+      "title": "Programmazione non disponibile",
+      "subtitle": "",
+      "description": "Highlights Calcio.",
+      "categories": [
+        "Intrattenimento",
+        "Fiction"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -6790,40 +6502,36 @@
       "matchEligible": true
     },
     {
-      "id": "e8385e7b4297df11a8130e18",
+      "id": "cadb0426bd7d0543ea79dba0",
       "channelId": "SkySport4K.it",
       "source": "it",
-      "startUtc": "2027-01-02T19:45:00Z",
+      "startUtc": "2027-01-02T19:40:00Z",
       "endUtc": "2027-01-02T21:45:00Z",
       "title": "Monza - Milan",
       "subtitle": "",
-      "description": "Segui le partite del campionato di calcio Serie A.",
+      "description": "Brianzoli con una striscia di 3 vittorie: Como, Juve e Venezia. Milan con un solo ko, 10 vittorie e 5 pari. Soltanto 2 ko in 9 sfide a Monza, 7 vittorie. TC: Compagnoni-Marchegiani.",
       "categories": [
         "Sports",
         "Calcio"
       ],
-      "competitions": [
-        "serie-a"
-      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
     {
-      "id": "67dc3d9182aa5bc2f803d35c",
+      "id": "a117e4c324574b4575f26e4b",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-02T19:45:00Z",
+      "startUtc": "2027-01-02T19:40:00Z",
       "endUtc": "2027-01-02T21:45:00Z",
       "title": "Monza - Milan",
       "subtitle": "",
-      "description": "Segui le partite del campionato di calcio Serie A.",
+      "description": "Brianzoli con una striscia di 3 vittorie: Como, Juve e Venezia. Milan con un solo ko, 10 vittorie e 5 pari. Soltanto 2 ko in 9 sfide a Monza, 7 vittorie. TC: Compagnoni-Marchegiani.",
       "categories": [
         "Sports",
         "Calcio"
       ],
-      "competitions": [
-        "serie-a"
-      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -7057,11 +6765,11 @@
       "matchEligible": true
     },
     {
-      "id": "998fb3f42d3482d70470e68c",
+      "id": "0323fe9776838f7998e7a682",
       "channelId": "SkySport4K.it",
       "source": "it",
       "startUtc": "2027-01-02T21:45:00Z",
-      "endUtc": "2027-01-02T23:00:00Z",
+      "endUtc": "2027-01-02T22:55:00Z",
       "title": "Sky Saturday Night",
       "subtitle": "",
       "description": "... Saturday Night. - Pre- e post-partita degli anticipi della prima giornata di Serie A 2026/2027 di calcio.",
@@ -7095,11 +6803,11 @@
       "matchEligible": true
     },
     {
-      "id": "79cce1a4c5c2b1e00f0a15ab",
+      "id": "db872b5d6957c3ff9a80a6fe",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-02T21:45:00Z",
-      "endUtc": "2027-01-02T23:00:00Z",
+      "endUtc": "2027-01-02T22:55:00Z",
       "title": "Sky Saturday Night",
       "subtitle": "",
       "description": "... Saturday Night. - Pre- e post-partita degli anticipi della prima giornata di Serie A 2026/2027 di calcio.",
@@ -7201,6 +6909,74 @@
       "matchEligible": true
     },
     {
+      "id": "1f76d605b7d7cf328c623bfb",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-02T22:55:00Z",
+      "endUtc": "2027-01-03T00:45:00Z",
+      "title": "Monza - Milan",
+      "subtitle": "",
+      "description": "Brianzoli con una striscia di 3 vittorie: Como, Juve e Venezia. Milan con un solo ko, 10 vittorie e 5 pari. Soltanto 2 ko in 9 sfide a Monza, 7 vittorie. TC: Compagnoni-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8408c8936fcff13c9d12de07",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-02T22:55:00Z",
+      "endUtc": "2027-01-02T23:30:00Z",
+      "title": "Sheva il Re dell'est",
+      "subtitle": "",
+      "description": "90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a1074a93d724e2d2ae773fc6",
+      "channelId": "RAISport.it",
+      "source": "it",
+      "startUtc": "2027-01-02T23:00:00Z",
+      "endUtc": "2027-01-03T01:10:00Z",
+      "title": "Serie C",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e9b81e7966fb722b30c4f6fd",
+      "channelId": "RaiSport1.it",
+      "source": "it",
+      "startUtc": "2027-01-02T23:00:00Z",
+      "endUtc": "2027-01-03T01:10:00Z",
+      "title": "Serie C",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "640e240a290c7e9a5aab097a",
       "channelId": "SkySport251.it",
       "source": "it",
@@ -7213,42 +6989,6 @@
         "Sport",
         "Calcio",
         "Sports"
-      ],
-      "competitions": [],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "01a3a5b5939610a935bc6984",
-      "channelId": "SkySport4K.it",
-      "source": "it",
-      "startUtc": "2027-01-02T23:00:00Z",
-      "endUtc": "2027-01-03T00:45:00Z",
-      "title": "Monza - Milan",
-      "subtitle": "",
-      "description": "Segui le partite del campionato di calcio Serie A.",
-      "categories": [
-        "Sports",
-        "Calcio"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "570b9a6e6a6bfecaa378f6ed",
-      "channelId": "SkySportCalcio.it",
-      "source": "it",
-      "startUtc": "2027-01-02T23:00:00Z",
-      "endUtc": "2027-01-02T23:30:00Z",
-      "title": "Sheva il Re dell'est",
-      "subtitle": "",
-      "description": "90/10.",
-      "categories": [
-        "Sports",
-        "Calcio"
       ],
       "competitions": [],
       "broadcastType": "unknown",
@@ -7274,11 +7014,11 @@
       "matchEligible": true
     },
     {
-      "id": "6eb9c20b346e8b2c5a45dec8",
+      "id": "237b831cf550283740ab22b1",
       "channelId": "SkySportCalcio.it",
       "source": "it",
       "startUtc": "2027-01-02T23:30:00Z",
-      "endUtc": "2027-01-02T23:45:00Z",
+      "endUtc": "2027-01-02T23:50:00Z",
       "title": "Tutti I Gol Di Shevchenko In Champions League",
       "subtitle": "",
       "description": "... Champions League. - Tutti i gol di Andriy Shevchenko in Champions League con le 3 maglie di club con cui ha giocato: Dinamo Kiev, Milan e Chelsea. Il Pallone d'oro 2004 ha alzato la coppa nel 2003.",
@@ -7293,14 +7033,14 @@
       "matchEligible": true
     },
     {
-      "id": "d476765465ded6f29220fad6",
+      "id": "6363f77bd5140659fd7345da",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-02T23:45:00Z",
-      "endUtc": "2027-01-03T00:00:00Z",
+      "startUtc": "2027-01-02T23:50:00Z",
+      "endUtc": "2027-01-03T00:05:00Z",
       "title": "Torino - Venezia",
       "subtitle": "",
-      "description": "Dallo Stadio Olimpico di Torino, Italia.",
+      "description": "Granata con 5 punti in 3 giornate. Venezia sempre penultimo dopo il ko con il Monza (1-2). Un solo ko (1999) nelle ultime 10 a Torino, 4 vittorie e 5 pari. TC: Nucera-Scarchilli.",
       "categories": [
         "Sports",
         "Calcio"
@@ -7382,21 +7122,19 @@
       "matchEligible": true
     },
     {
-      "id": "6865c86b4b01d7173d45a354",
+      "id": "07d6f10f3bcc2e9abf813c2b",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-03T00:00:00Z",
-      "endUtc": "2027-01-03T01:45:00Z",
+      "startUtc": "2027-01-03T00:05:00Z",
+      "endUtc": "2027-01-03T01:55:00Z",
       "title": "Monza - Milan",
       "subtitle": "",
-      "description": "Segui le partite del campionato di calcio Serie A.",
+      "description": "Brianzoli con una striscia di 3 vittorie: Como, Juve e Venezia. Milan con un solo ko, 10 vittorie e 5 pari. Soltanto 2 ko in 9 sfide a Monza, 7 vittorie. TC: Compagnoni-Marchegiani.",
       "categories": [
         "Sports",
         "Calcio"
       ],
-      "competitions": [
-        "serie-a"
-      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
@@ -7490,11 +7228,30 @@
       "matchEligible": true
     },
     {
-      "id": "5b61344cf9ca4cad90e00927",
+      "id": "86b84c406e5a370ddc93b936",
+      "channelId": "SkySportMax.it",
+      "source": "it",
+      "startUtc": "2027-01-03T01:10:00Z",
+      "endUtc": "2027-01-03T03:00:00Z",
+      "title": "Manchester City - Napoli UEFA Champions League",
+      "subtitle": "",
+      "description": "",
+      "categories": [
+        "Sport",
+        "Sports"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b41de5e53c3845419a93d766",
       "channelId": "SkySportF1.it",
       "source": "it",
-      "startUtc": "2027-01-03T01:30:00Z",
-      "endUtc": "2027-01-03T01:45:00Z",
+      "startUtc": "2027-01-03T01:25:00Z",
+      "endUtc": "2027-01-03T01:40:00Z",
       "title": "Ep.15",
       "subtitle": "",
       "description": "Scopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A.",
@@ -7509,11 +7266,11 @@
       "matchEligible": true
     },
     {
-      "id": "4f350ec4ef6b6b9446ada5ba",
+      "id": "2235170686923aabfbc4dd00",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-03T01:45:00Z",
-      "endUtc": "2027-01-03T02:00:00Z",
+      "startUtc": "2027-01-03T01:55:00Z",
+      "endUtc": "2027-01-03T02:10:00Z",
       "title": "Tutti i gol di Del Piero in Champions",
       "subtitle": "",
       "description": "Una compilation di gol indimenticabili: riviviamo insieme le 42 reti che la bandiera della Juventus Alessandro Del Piero ha segnato in Champions League nel corso della sua carriera.",
@@ -7528,11 +7285,11 @@
       "matchEligible": true
     },
     {
-      "id": "dd7aa24ad6ee3de4a6fbb8b0",
+      "id": "3e65cc0f78aa12007b9facdb",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-03T02:00:00Z",
-      "endUtc": "2027-01-03T02:30:00Z",
+      "startUtc": "2027-01-03T02:10:00Z",
+      "endUtc": "2027-01-03T02:40:00Z",
       "title": "Sheva il Re dell'est",
       "subtitle": "",
       "description": "90/10.",
@@ -7598,14 +7355,14 @@
       "matchEligible": true
     },
     {
-      "id": "c51b5ef4ddf67fe34b2ee34c",
+      "id": "6d0857edb5dafdae6d91b572",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-03T02:30:00Z",
-      "endUtc": "2027-01-03T04:30:00Z",
+      "startUtc": "2027-01-03T02:40:00Z",
+      "endUtc": "2027-01-03T04:25:00Z",
       "title": "Torino - Venezia",
       "subtitle": "",
-      "description": "Dallo Stadio Olimpico di Torino, Italia.",
+      "description": "Granata con 5 punti in 3 giornate. Venezia sempre penultimo dopo il ko con il Monza (1-2). Un solo ko (1999) nelle ultime 10 a Torino, 4 vittorie e 5 pari. TC: Nucera-Scarchilli.",
       "categories": [
         "Sports",
         "Calcio"
@@ -7794,11 +7551,11 @@
       "matchEligible": true
     },
     {
-      "id": "f9c9d29ef4889e2b9af2f3ec",
+      "id": "d7257ca0701bdefa10cb092e",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-03T04:30:00Z",
-      "endUtc": "2027-01-03T04:45:00Z",
+      "startUtc": "2027-01-03T04:25:00Z",
+      "endUtc": "2027-01-03T04:40:00Z",
       "title": "Tutti i gol di Van Nistelrooy in Champions League",
       "subtitle": "",
       "description": "... Champions League. - Rivediamo tutti i gol di Ruud Van Nistelrooy in Champions League, con le maglie di PSV Eindhoven, Manchester United e Real Madrid.",
@@ -7830,10 +7587,10 @@
       "matchEligible": true
     },
     {
-      "id": "8bb0cdbcf870005057eda3af",
+      "id": "5f050ec487a2bbe43f3a0a24",
       "channelId": "SkySportCalcio.it",
       "source": "it",
-      "startUtc": "2027-01-03T04:45:00Z",
+      "startUtc": "2027-01-03T04:40:00Z",
       "endUtc": "2027-01-03T05:00:00Z",
       "title": "Tutti i gol di Henry nelle Coppe Europee",
       "subtitle": "",
@@ -12425,6 +12182,25 @@
       "matchEligible": true
     },
     {
+      "id": "54585a85cc6c3148900b20e0",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-05T16:30:00Z",
+      "endUtc": "2027-01-05T17:30:00Z",
+      "title": "Prepartita Serie A",
+      "subtitle": "",
+      "description": "05/01/2027.",
+      "categories": [
+        "Sports",
+        "Altri"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": false
+    },
+    {
       "id": "68074d466ae242345320ace2",
       "channelId": "SkySportArena.it",
       "source": "it",
@@ -12440,6 +12216,25 @@
       "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
+    },
+    {
+      "id": "07cc052c559827e6b9bc3590",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-05T16:30:00Z",
+      "endUtc": "2027-01-05T17:30:00Z",
+      "title": "Prepartita Serie A",
+      "subtitle": "",
+      "description": "05/01/2027.",
+      "categories": [
+        "Sports",
+        "Altri"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": false
     },
     {
       "id": "22575bd02050d737af7e26e4",
@@ -12611,6 +12406,23 @@
       "title": "Calciomercato - L'originale",
       "subtitle": "",
       "description": "Curiosita', commenti, notizie e anticipazioni sui possibili movimenti del calciomercato. Condotto dal trio Alessandro Bonan, Gianluca Di Marzio e Fayna.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c5782ed1628eedae8645935c",
+      "channelId": "SkySportMix.it",
+      "source": "it",
+      "startUtc": "2027-01-05T19:30:00Z",
+      "endUtc": "2027-01-05T21:30:00Z",
+      "title": "Finale",
+      "subtitle": "",
+      "description": "... Supercoppa. - Le partite della Supercoppa di calcio a 5 maschile.",
       "categories": [
         "Sports",
         "Calcio"
@@ -12812,6 +12624,42 @@
       "matchEligible": true
     },
     {
+      "id": "236bcd3476f8a49b7afe0fad",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-05T23:00:00Z",
+      "endUtc": "2027-01-06T03:00:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Frosinone - Bologna on 2027-01-06 at 08:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7514bfbfe36b069cc5f79faf",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-05T23:00:00Z",
+      "endUtc": "2027-01-06T03:00:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "988463ee1eb600ee53c18a5a",
       "channelId": "SkySport4K.it",
       "source": "it",
@@ -12865,6 +12713,24 @@
       "matchEligible": true
     },
     {
+      "id": "39382ad819910adc3d50aefb",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-05T23:30:00Z",
+      "endUtc": "2027-01-06T03:30:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "396f30be97fb667a1bd0e7e9",
       "channelId": "SkySportLegend.it",
       "source": "it",
@@ -12873,6 +12739,1286 @@
       "title": "Pistole e Palloni",
       "subtitle": "",
       "description": "... e maledetta. - La storia di un gruppo stravagante, che giocava a calcio e con le pistole nel contesto di forti contrasti sociali della Roma violenta degli anni '70.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3e360284cb19a0d8b4360cac",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2027-01-06T00:00:00Z",
+      "endUtc": "2027-01-06T01:00:00Z",
+      "title": "Calciomercato - L'originale",
+      "subtitle": "",
+      "description": "Curiosita', commenti, notizie e anticipazioni sui possibili movimenti del calciomercato. Condotto dal trio Alessandro Bonan, Gianluca Di Marzio e Fayna.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a3d53beafa1b7f6c45813205",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T00:30:00Z",
+      "endUtc": "2027-01-06T01:30:00Z",
+      "title": "Premier League Review",
+      "subtitle": "",
+      "description": "Si e' conclusa la giornata di Premier League. Riviviamo insieme emozioni e sorprese attraverso i gol e i protagonisti.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6b19f7497f1f3e4defa07e12",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-06T00:30:00Z",
+      "endUtc": "2027-01-06T01:30:00Z",
+      "title": "La maledizione",
+      "subtitle": "",
+      "description": "... maledetta. - Dopo l'addio di Chinaglia, la malattia di Maestrelli mina le fondamenta di quella squadra miracolo, che si sfalda, sconvolta della tragedia Re Cecconi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1e7760f0f0cd1e082e258957",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T00:45:00Z",
+      "endUtc": "2027-01-06T02:30:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "51d444cdc637265d6f8a1df9",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T01:30:00Z",
+      "endUtc": "2027-01-06T03:15:00Z",
+      "title": "Venezia - Roma",
+      "subtitle": "",
+      "description": "Dallo Stadio Pier Luigi Penzo di Venezia, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fb8030a3c8f641eca4e94f36",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T02:30:00Z",
+      "endUtc": "2027-01-06T04:30:00Z",
+      "title": "Milan - Sunderland",
+      "subtitle": "",
+      "description": "Nessun precedente. Il Milan sale a quota 6 dopo il 4-2 all'Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cf6f0a63a33c9267e6746b88",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-06T03:00:00Z",
+      "endUtc": "2027-01-06T07:00:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Frosinone - Bologna on 2027-01-06 at 08:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "64d08943c10d8f8ef3bab231",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-06T03:00:00Z",
+      "endUtc": "2027-01-06T07:00:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "594fe1bae10e378b3d60fca6",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T03:15:00Z",
+      "endUtc": "2027-01-06T05:00:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cea35c24eba5d5add4020412",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-06T03:30:00Z",
+      "endUtc": "2027-01-06T07:30:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "f323ecca2457bd64cdb89d95",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-06T03:45:00Z",
+      "endUtc": "2027-01-06T04:00:00Z",
+      "title": "Tutti I Gol Di Shevchenko In Champions League",
+      "subtitle": "",
+      "description": "... Champions League. - Tutti i gol di Andriy Shevchenko in Champions League con le 3 maglie di club con cui ha giocato: Dinamo Kiev, Milan e Chelsea. Il Pallone d'oro 2004 ha alzato la coppa nel 2003.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4a420f4b4bd8a3190e2cb99f",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T04:30:00Z",
+      "endUtc": "2027-01-06T05:00:00Z",
+      "title": "Borussia Dortmund - Inter",
+      "subtitle": "",
+      "description": "... Champions League. - Tedeschi a quota 10 dopo l'1-1 con l'Arsenal. Inter con 9 punti dopo le 3 vittorie con Shakhtar, Feyenoord e Stoccarda. In vantaggio 4 a 2 in 7 sfide, un pari. TC: Davide Polizzi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "eb4db747577016c803b608ad",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T05:00:00Z",
+      "endUtc": "2027-01-06T06:45:00Z",
+      "title": "Venezia - Roma",
+      "subtitle": "",
+      "description": "Dallo Stadio Pier Luigi Penzo di Venezia, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "839524002812f907c850fe08",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T05:00:00Z",
+      "endUtc": "2027-01-06T07:00:00Z",
+      "title": "Venezia - Roma",
+      "subtitle": "",
+      "description": "Dallo Stadio Pier Luigi Penzo di Venezia, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "74e7fd24e4ad2ac202ced56c",
+      "channelId": "SkySportMix.it",
+      "source": "it",
+      "startUtc": "2027-01-06T05:00:00Z",
+      "endUtc": "2027-01-06T06:45:00Z",
+      "title": "Torino - Venezia",
+      "subtitle": "",
+      "description": "Granata con 5 punti in 3 giornate. Venezia sempre penultimo dopo il ko con il Monza (1-2). Un solo ko (1999) nelle ultime 10 a Torino, 4 vittorie e 5 pari. TC: Nucera-Scarchilli.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "275d822eba3a7ad5702485b8",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2027-01-06T05:00:00Z",
+      "endUtc": "2027-01-06T11:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6baac6d8e65f61b48726167d",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T06:45:00Z",
+      "endUtc": "2027-01-06T08:30:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e41fc357dfd607cef128bd95",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-06T07:00:00Z",
+      "endUtc": "2027-01-06T08:00:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Frosinone - Bologna on 2027-01-06 at 08:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "2c13e26adf22b915ea6c7ead",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-06T07:00:00Z",
+      "endUtc": "2027-01-06T08:00:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8e178fc4663a93a28f6cb4e0",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T07:00:00Z",
+      "endUtc": "2027-01-06T08:00:00Z",
+      "title": "Calciomercato - L'originale",
+      "subtitle": "",
+      "description": "Curiosita', commenti, notizie e anticipazioni sui possibili movimenti del calciomercato. Condotto dal trio Alessandro Bonan, Gianluca Di Marzio e Fayna.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "9fdf98c5e8b599410e3e2543",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-06T07:30:00Z",
+      "endUtc": "2027-01-06T08:00:00Z",
+      "title": "Signing Off",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e2521f46cebc30b945330346",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-06T08:00:00Z",
+      "endUtc": "2027-01-06T12:00:00Z",
+      "title": "Next Game: Frosinone - Bologna on 2027-01-06 at 08:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Frosinone - Bologna on 2027-01-06 at 08:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d31b3d9e249ad1a33f14935a",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-06T08:00:00Z",
+      "endUtc": "2027-01-06T12:00:00Z",
+      "title": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e00c53eb8d4501d18952f701",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-06T08:00:00Z",
+      "endUtc": "2027-01-06T12:00:00Z",
+      "title": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "subtitle": "",
+      "description": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3746be10b97ecadc3a325b2a",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T08:00:00Z",
+      "endUtc": "2027-01-06T10:00:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c814cfa0f5316928650b78e0",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2027-01-06T08:30:00Z",
+      "endUtc": "2027-01-06T09:00:00Z",
+      "title": "Sheva il Re dell'est",
+      "subtitle": "",
+      "description": "90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4f8e10fcc03483315494ecb3",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2027-01-06T09:00:00Z",
+      "endUtc": "2027-01-06T10:00:00Z",
+      "title": "Calciomercato - L'originale",
+      "subtitle": "",
+      "description": "Curiosita', commenti, notizie e anticipazioni sui possibili movimenti del calciomercato. Condotto dal trio Alessandro Bonan, Gianluca Di Marzio e Fayna.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "46604c1b12e477a60a1e5d93",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T10:00:00Z",
+      "endUtc": "2027-01-06T10:30:00Z",
+      "title": "Venezia - Roma",
+      "subtitle": "",
+      "description": "Dallo Stadio Pier Luigi Penzo di Venezia, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d7ce232f069ae2d88682a158",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T10:30:00Z",
+      "endUtc": "2027-01-06T11:30:00Z",
+      "title": "Calciomercato - L'originale",
+      "subtitle": "",
+      "description": "Curiosita', commenti, notizie e anticipazioni sui possibili movimenti del calciomercato. Condotto dal trio Alessandro Bonan, Gianluca Di Marzio e Fayna.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "158c3b3c10b915ad517c1d54",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T11:00:00Z",
+      "endUtc": "2027-01-06T11:30:00Z",
+      "title": "Olympiakos - Milan",
+      "subtitle": "",
+      "description": "Greci ancora imbattuti a quota 10. Il Milan resta con 3 punti dopo i ko con Bournemouth e Ferencvaros. In vantaggio 2 a 1 nei 4 precedenti, un pareggio. TC: Gentile-Marchegiani.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "e333b7dacc7a579e60471487",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2027-01-06T11:00:00Z",
+      "endUtc": "2027-01-06T17:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bc45d4115bbc05ba0f0a702e",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T11:30:00Z",
+      "endUtc": "2027-01-06T11:45:00Z",
+      "title": "Betis - Como",
+      "subtitle": "",
+      "description": "Entrambe a quota 12 e con una sola sconfitta: Betis contro il Dortmund e Como contro il Feyenoord. I lariani hanno vinto 3-2 in un'amichevole del 2025. TC: Gentile-Minotti.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7a1be2084fa1d145501c955c",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T11:30:00Z",
+      "endUtc": "2027-01-06T13:30:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "825d76010d2817e148b8698f",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T11:45:00Z",
+      "endUtc": "2027-01-06T13:30:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "bb7ce0e0fc53875d3bb5f5af",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-06T12:00:00Z",
+      "endUtc": "2027-01-06T13:30:00Z",
+      "title": "Next Game: Frosinone - Bologna on 2027-01-06 at 08:30AM EST",
+      "subtitle": "",
+      "description": "Next Game: Frosinone - Bologna on 2027-01-06 at 08:30AM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "99e332b99c238612aaad7d05",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-06T12:00:00Z",
+      "endUtc": "2027-01-06T16:00:00Z",
+      "title": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6ae992bd7b2ff532256b0da2",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-06T12:00:00Z",
+      "endUtc": "2027-01-06T16:00:00Z",
+      "title": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "subtitle": "",
+      "description": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "df05f178a448ff39396b5357",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-06T12:30:00Z",
+      "endUtc": "2027-01-06T13:00:00Z",
+      "title": "Milito",
+      "subtitle": "",
+      "description": "Dal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "85b7aef9e164dfc6636279aa",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-06T13:30:00Z",
+      "endUtc": "2027-01-06T17:30:00Z",
+      "title": "Frosinone - Bologna",
+      "subtitle": "",
+      "description": "Cod. 419904 - Serie A - 18a giornata. Calcio d'inizio ore 15:00.",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "758d1eade1e4e024aa7aacbf",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T14:00:00Z",
+      "endUtc": "2027-01-06T16:00:00Z",
+      "title": "Frosinone - Bologna",
+      "subtitle": "",
+      "description": "Dallo Stadio Benito Stirpe di Frosinone, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7a7780c99b3f3a4ae4d6671c",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T14:00:00Z",
+      "endUtc": "2027-01-06T16:00:00Z",
+      "title": "Frosinone - Bologna",
+      "subtitle": "",
+      "description": "Dallo Stadio Benito Stirpe di Frosinone, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "82bd9eb017aeda978ed66cd7",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-06T15:45:00Z",
+      "endUtc": "2027-01-06T16:15:00Z",
+      "title": "Vialli",
+      "subtitle": "",
+      "description": "Dal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "903876cb0ce7c3f7096a5114",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-06T16:00:00Z",
+      "endUtc": "2027-01-06T19:00:00Z",
+      "title": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Ipswich - Coventry on 2027-01-06 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "474f58173a595aaf37fda847",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-06T16:00:00Z",
+      "endUtc": "2027-01-06T19:45:00Z",
+      "title": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "subtitle": "",
+      "description": "Next Game: Leeds United - Manchester City on 2027-01-06 at 02:45PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "d8c43e0417b298343f05b9b2",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-06T16:15:00Z",
+      "endUtc": "2027-01-06T17:15:00Z",
+      "title": "Enzo Ferrari",
+      "subtitle": "",
+      "description": "L'Uomo, la Rossa, il Mito. Giorgio Porra' racconta Enzo Ferrari: trionfi in pista, dolori privati e la storia di un visionario che ha reso Ferrari sinonimo di velocita' ed eccellenza.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "5c44766d1619df0714b272a4",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T17:00:00Z",
+      "endUtc": "2027-01-06T17:15:00Z",
+      "title": "Betis - Como",
+      "subtitle": "",
+      "description": "Entrambe a quota 12 e con una sola sconfitta: Betis contro il Dortmund e Como contro il Feyenoord. I lariani hanno vinto 3-2 in un'amichevole del 2025. TC: Gentile-Minotti.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "ab926b04ec9d62ffea40cf92",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T17:00:00Z",
+      "endUtc": "2027-01-06T19:00:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "93172bb6ba9bcd84c2ec9ac1",
+      "channelId": "SkySportTennis.it",
+      "source": "it",
+      "startUtc": "2027-01-06T17:00:00Z",
+      "endUtc": "2027-01-06T18:00:00Z",
+      "title": "",
+      "subtitle": "L'uomo della Domenica: Roger Federer",
+      "description": "Giorgio Porra' racconta Roger Federer, il piu' grande tennista di sempre. Con le voci di Sandro Veronesi, Panatta, Bertolucci, Zugarelli e Ljubicic.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "773524ed6887f868ca56eaf8",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2027-01-06T17:00:00Z",
+      "endUtc": "2027-01-06T23:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "62231d9ddf21ffffdc44f0b1",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T17:15:00Z",
+      "endUtc": "2027-01-06T19:00:00Z",
+      "title": "Frosinone - Bologna",
+      "subtitle": "",
+      "description": "Dallo Stadio Benito Stirpe di Frosinone, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "6847527f36375919d6573b12",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-06T17:15:00Z",
+      "endUtc": "2027-01-06T19:00:00Z",
+      "title": "Quarti di finale di ritorno: Barcellona - Arsenal 06/04/10",
+      "subtitle": "",
+      "description": "... Barcellona - Arsenal 06/04/10 UEFA Champions League Story. - Riviviamo le partite che hanno segnato la storia della UEFA Champions League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "0ef4583cddd26b1a7a57096a",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-06T17:30:00Z",
+      "endUtc": "2027-01-06T19:00:00Z",
+      "title": "Next Game: Fulham - Tottenham on 2027-01-06 at 02:00PM EST",
+      "subtitle": "",
+      "description": "Next Game: Fulham - Tottenham on 2027-01-06 at 02:00PM EST",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "02676f59cc9aa9e5178c6ab9",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2027-01-06T18:00:00Z",
+      "endUtc": "2027-01-06T20:00:00Z",
+      "title": "Zagabria - Verona",
+      "subtitle": "",
+      "description": "... Champions League Maschile. - Il nuovo anno di Verona si apre con la trasferta di Zagabria contro il Mladost. Tc Cristano-Sangiuliano.",
+      "categories": [
+        "Sports",
+        "Volley"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "614fd5c45a7e496b3fe20624",
+      "channelId": "SkySport251.it",
+      "source": "it",
+      "startUtc": "2027-01-06T19:00:00Z",
+      "endUtc": "2027-01-06T23:00:00Z",
+      "title": "Fulham - Tottenham",
+      "subtitle": "",
+      "description": "Calcio Premier League 20a giornata. Calcio d'inizio ore 20:30.",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "cf0f3e330db619b83cc96f3b",
+      "channelId": "SkySport252.it",
+      "source": "it",
+      "startUtc": "2027-01-06T19:00:00Z",
+      "endUtc": "2027-01-06T23:00:00Z",
+      "title": "Ipswich - Coventry",
+      "subtitle": "Ipswich Town - Coventry City",
+      "description": "Calcio Premier League 20a giornata. Calcio d'inizio ore 20:30.",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4dbadeaf7e6769b85e76ee50",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T19:00:00Z",
+      "endUtc": "2027-01-06T19:30:00Z",
+      "title": "Sheva il Re dell'est",
+      "subtitle": "",
+      "description": "90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "df7cfb12a04a5eb3706b503b",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T19:30:00Z",
+      "endUtc": "2027-01-06T21:30:00Z",
+      "title": "Crystal Palace - Chelsea",
+      "subtitle": "",
+      "description": "... Premier League. - Dal Selhurst Park di Londra, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "4724d585d84041ef84e78f09",
+      "channelId": "SkySport253.it",
+      "source": "it",
+      "startUtc": "2027-01-06T19:45:00Z",
+      "endUtc": "2027-01-06T23:30:00Z",
+      "title": "Leeds United - Manchester City",
+      "subtitle": "",
+      "description": "Calcio Premier League 20a giornata. Calcio d'inizio ore 21:15.",
+      "categories": [
+        "Sport",
+        "Calcio",
+        "Sports"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "3a20d598474b79d00af61eec",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T20:00:00Z",
+      "endUtc": "2027-01-06T20:15:00Z",
+      "title": "Hapoel Beer Sheva - Juventus",
+      "subtitle": "",
+      "description": "... Europa League. - Nessun precedente. Hapoel Beer Sheva con un solo punto, 0-0 con la Dinamo Zagabria. Juventus seconda a quota 13 ancora imbattuta con 4 vittorie e un pareggio. TC: Borghi-Serena.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8cb57db64bc61f42b0c81f3a",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T20:15:00Z",
+      "endUtc": "2027-01-06T22:15:00Z",
+      "title": "Leeds United - Manchester City",
+      "subtitle": "",
+      "description": "... City Premier League. - Dall'Elland Road di Leeds, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "b3fe5e812152adc86770e2ee",
+      "channelId": "SkySportArena.it",
+      "source": "it",
+      "startUtc": "2027-01-06T20:15:00Z",
+      "endUtc": "2027-01-06T22:15:00Z",
+      "title": "Leeds United - Manchester City",
+      "subtitle": "",
+      "description": "... City Premier League. - Dall'Elland Road di Leeds, Inghilterra.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "fbc5bb5477bc78569e1e3d3d",
+      "channelId": "SkySportMix.it",
+      "source": "it",
+      "startUtc": "2027-01-06T21:00:00Z",
+      "endUtc": "2027-01-06T21:30:00Z",
+      "title": "Sheva il Re dell'est",
+      "subtitle": "",
+      "description": "90/10.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "23db291699124b1886196cbb",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T21:30:00Z",
+      "endUtc": "2027-01-06T21:45:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "062ca7c248e81b9d4912919f",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T21:45:00Z",
+      "endUtc": "2027-01-06T22:00:00Z",
+      "title": "Anteprima Calciomercato - L'originale",
+      "subtitle": "",
+      "description": "... L'originale. - Le anticipazioni sui possibili movimenti di mercato delle societa' di calcio.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "970e44af411f77bb996db1a8",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T22:00:00Z",
+      "endUtc": "2027-01-06T23:00:00Z",
+      "title": "Calciomercato - L'originale",
+      "subtitle": "",
+      "description": "Curiosita', commenti, notizie e anticipazioni sui possibili movimenti del calciomercato. Condotto dal trio Alessandro Bonan, Gianluca Di Marzio e Fayna.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "7ba12bed37eacbdf63cc81ce",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T22:15:00Z",
+      "endUtc": "2027-01-06T22:45:00Z",
+      "title": "Speciale UCL - Cammino Juventus",
+      "subtitle": "",
+      "description": "Bianconeri 14esimi a quota 11 punti con una sola sconfitta, 0-1 contro lo Stoccarda. Per il resto vittorie su PSV, Lipsia, Manchester City e pareggi con Lille e Aston Villa.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [
+        "champions-league"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1af0ced4a92c491a4295d567",
+      "channelId": "SkySportMix.it",
+      "source": "it",
+      "startUtc": "2027-01-06T22:30:00Z",
+      "endUtc": "2027-01-06T23:00:00Z",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "subtitle": "",
+      "description": "Aurora Galli, Giulia Dragoni, Elena Linari e Rita Guarino ci hanno raccontato la loro vita in Inghilterra e l'orgoglio di essere protagoniste nella Women's Super League.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a4619e41c76297fe027a3e79",
+      "channelId": "SkySport4K.it",
+      "source": "it",
+      "startUtc": "2027-01-06T22:45:00Z",
+      "endUtc": "2027-01-07T00:30:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "40efc62b4a674c683b09505e",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T23:00:00Z",
+      "endUtc": "2027-01-06T23:15:00Z",
+      "title": "Frosinone - Bologna",
+      "subtitle": "",
+      "description": "Dallo Stadio Benito Stirpe di Frosinone, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "473fb0e43dd2b64f314df77f",
+      "channelId": "SkySportLegend.it",
+      "source": "it",
+      "startUtc": "2027-01-06T23:00:00Z",
+      "endUtc": "2027-01-06T23:30:00Z",
+      "title": "Batistuta",
+      "subtitle": "",
+      "description": "Dal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "a68b2889b21ad1d482fd5a6a",
+      "channelId": "ZONADAZN2.it",
+      "source": "it",
+      "startUtc": "2027-01-06T23:00:00Z",
+      "endUtc": "2027-01-07T05:00:00Z",
+      "title": "Nessun evento in onda",
+      "subtitle": "",
+      "description": "DAZN 2 si attivera' in occasione di eventi di Serie A Enilive trasmessi in contemporanea.",
+      "categories": [
+        "Altri Programmi",
+        "Altri Canali"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "1323327136efdef5f78616a7",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T23:15:00Z",
+      "endUtc": "2027-01-06T23:45:00Z",
+      "title": "Venezia - Roma",
+      "subtitle": "",
+      "description": "Dallo Stadio Pier Luigi Penzo di Venezia, Italia.",
+      "categories": [
+        "Sports",
+        "Calcio"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "c2e14653a987eea950c11a0e",
+      "channelId": "SkySportCalcio.it",
+      "source": "it",
+      "startUtc": "2027-01-06T23:45:00Z",
+      "endUtc": "2027-01-07T00:15:00Z",
+      "title": "Milan - Fiorentina",
+      "subtitle": "",
+      "description": "Dallo Stadio Giuseppe Meazza di Milano, Italia.",
       "categories": [
         "Sports",
         "Calcio"

@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-31T18:49:44.380127Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2027-01-01T00:42:20.015137Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,115 +21,6 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 31/12 01:35 | 31/12 03:35 | IT - Sky Sport Calcio | Bayern M. - Inter 2010 | unknown | champions-league |
-| 31/12 01:45 | 31/12 03:30 | IT - Sky Sport Legend | Quarti di finale di ritorno: Barcellona - Arsenal 06/04/10 | unknown | champions-league |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 31/12 02:00 | 31/12 06:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 31/12 02:10 | 31/12 04:05 | IT - Sky Sport Max | Napoli - Bodo/Glimt UEFA Champions League | unknown | champions-league |
-| 31/12 03:35 | 31/12 04:05 | IT - Sky Sport Calcio | Paolo Maldini | unknown | champions-league |
-| 31/12 03:45 | 31/12 06:00 | IT - Sky Sport Arena | Virtus Bologna - Derthona Basket | unknown | serie-a |
-| 31/12 04:05 | 31/12 06:00 | IT - Sky Sport Calcio | Milan - Liverpool 2007 | unknown | champions-league |
-| 31/12 06:00 | 31/12 08:40 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 31/12 06:00 | 31/12 08:40 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 10:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 31/12 06:00 | 31/12 07:45 | IT - Sky Sport Calcio | Atalanta - Mjällby | unknown |  |
-| 31/12 06:00 | 31/12 07:45 | IT - Sky Sport Legend | Inter - Lazio 1998 | unknown |  |
-| 31/12 06:00 | 31/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 31/12 07:45 | 31/12 08:15 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Napoli 23/12/2026 | unknown | champions-league |
-| 31/12 07:45 | 31/12 08:00 | IT - Sky Sport Legend | La dinastia di Sir Alex | unknown |  |
-| 31/12 08:00 | 31/12 09:51 | IT - ZONA DAZN | Atalanta - Napoli | unknown | serie-a |
-| 31/12 08:15 | 31/12 08:45 | IT - Sky Sport Calcio |  | unknown |  |
-| 31/12 08:45 | 31/12 09:15 | IT - Sky Sport Calcio | Regine D'inghilterra Le Italiane In Wsl | unknown |  |
-| 31/12 09:15 | 31/12 09:45 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
-| 31/12 09:30 | 31/12 11:30 | IT - Sky Sport Max | Tottenham - Brighton Premier League | unknown |  |
-| 31/12 09:45 | 31/12 10:35 | IT - Sky Sport Calcio | Tokyo | unknown |  |
-| 31/12 09:45 | 31/12 10:15 | IT - Sky Sport Legend | Milito | unknown |  |
-| 31/12 09:51 | 31/12 10:15 | IT - ZONA DAZN | Bordocam Inter - Napoli 2026/27 | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 31/12 10:00 | 31/12 14:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 31/12 10:30 | 31/12 11:00 | IT - Sky Sport NBA | Ep.14 Basket Room Serie A | unknown | serie-a |
-| 31/12 10:35 | 31/12 12:20 | IT - Sky Sport Calcio | Napoli - Club Bruges | unknown |  |
-| 31/12 10:45 | 31/12 12:34 | IT - ZONA DAZN | Torino - Cagliari | unknown | serie-a |
-| 31/12 12:00 | 31/12 12:30 | IT - Sky Sport Legend | Batistuta | unknown |  |
-| 31/12 12:00 | 31/12 14:35 | IT - Sky Sport Max | Civitanova - Trentino CEV Champions League Maschile | unknown | champions-league |
-| 31/12 12:00 | 31/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 31/12 12:15 | 31/12 12:30 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 31/12 12:20 | 31/12 14:15 | IT - Sky Sport Calcio | Aston Villa - Liverpool | unknown |  |
-| 31/12 12:30 | 31/12 14:20 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 31/12 12:34 | 31/12 12:52 | IT - ZONA DAZN | La visione di Spalletti | unknown |  |
-| 31/12 12:52 | 31/12 13:10 | IT - ZONA DAZN | Bordocam Juventus - Napoli 2026/27 | unknown |  |
-| 31/12 13:00 | 31/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 31/12 13:05 | 31/12 13:30 | IT - Sky Sport Arena | Regine D'inghilterra Le Italiane In Wsl | unknown |  |
-| 31/12 13:10 | 31/12 13:26 | IT - ZONA DAZN | Bordocam Inter - Como  2026/27 | unknown | champions-league |
-| 31/12 13:26 | 31/12 15:11 | IT - ZONA DAZN | Venezia - Monza | unknown | serie-a |
-| 31/12 13:30 | 31/12 14:00 | IT - Sky Sport24 | Il calcio e' servito calciomercato | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 31/12 14:00 | 31/12 18:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 31/12 14:15 | 31/12 16:15 | IT - Sky Sport Calcio | Fulham - Arsenal | unknown |  |
-| 31/12 14:20 | 31/12 16:05 | IT - Sky Sport 4K | Frosinone - Lazio | unknown |  |
-| 31/12 15:29 | 31/12 15:48 | IT - ZONA DAZN | Bordocam Atalanta - Inter 2026/27 | unknown |  |
-| 31/12 15:45 | 31/12 17:45 | IT - Sky Sport Legend | Inter - Real Madrid 25/11/98 | unknown | champions-league |
-| 31/12 15:48 | 31/12 16:08 | IT - ZONA DAZN | Jean Butez | unknown | serie-a |
-| 31/12 16:05 | 31/12 17:55 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
-| 31/12 16:08 | 31/12 17:52 | IT - ZONA DAZN | Igor - L'eroe romantico del calcio | unknown |  |
-| 31/12 17:10 | 31/12 17:45 | IT - Sky Sport Calcio | Speciale Uecl: Cammino Atalanta 23/12/2026 | unknown |  |
-| 31/12 17:45 | 31/12 18:30 | IT - Sky Sport Calcio | Forti come un leone | unknown |  |
-| 31/12 17:45 | 31/12 18:45 | IT - Sky Sport Legend | Ep. 2 | unknown |  |
-| 31/12 17:52 | 31/12 18:07 | IT - ZONA DAZN | Bordocam Como - Juventus 2026/27 | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 31/12 18:00 | 31/12 22:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 31/12 18:00 | 01/01 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 31/12 18:07 | 31/12 18:40 | IT - ZONA DAZN | Inedito: Mario Gila | unknown |  |
-| 31/12 18:15 | 31/12 18:45 | IT - Sky Sport NBA | Ep.14 Basket Room Serie A | unknown | serie-a |
-| 31/12 18:30 | 31/12 19:15 | IT - Sky Sport Calcio | Ep.2 | unknown |  |
-| 31/12 18:40 | 31/12 18:57 | IT - ZONA DAZN | Bordocam Milan - Parma 2026/27 | unknown |  |
-| 31/12 18:45 | 31/12 20:15 | IT - Sky Sport Legend | Aldair: Cuore giallorosso | unknown |  |
-| 31/12 18:57 | 31/12 20:45 | IT - ZONA DAZN | Sassuolo - Parma | unknown | serie-a |
-| 31/12 19:15 | 31/12 20:00 | IT - Sky Sport Calcio | Ep.3 | unknown |  |
-| 31/12 19:25 | 31/12 21:15 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
-| 31/12 20:00 | 31/12 20:30 | IT - Sky Sport Calcio | Hall of Fame: Cesc Fàbregas | unknown |  |
-| 31/12 20:15 | 31/12 20:45 | IT - Sky Sport Legend | Milito | unknown |  |
-| 31/12 20:30 | 31/12 21:00 | IT - Sky Sport Calcio | Regine D'inghilterra Le Italiane In Wsl | unknown |  |
-| 31/12 20:45 | 31/12 21:30 | IT - Sky Sport Legend | Tokyo | unknown |  |
-| 31/12 20:45 | 31/12 21:22 | IT - ZONA DAZN | Ep. 4 | unknown |  |
-| 31/12 21:00 | 31/12 22:45 | IT - Sky Sport Calcio | Globe Soccer Awards... (Diretta) | live |  |
-| 31/12 21:15 | 31/12 23:05 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
 | 31/12 21:22 | 01/01 00:30 | IT - ZONA DAZN | Fiorentina - Bologna | unknown | serie-a |
 | 31/12 22:00 | 01/01 02:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 31/12 22:00 | 01/01 02:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
@@ -140,9 +31,6 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 31/12 22:00 | 01/01 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
 | 31/12 22:00 | 01/01 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
 | 31/12 22:00 | 01/01 02:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 31/12 22:45 | 31/12 23:20 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Napoli 23/12/2026 | unknown | champions-league |
-| 31/12 23:20 | 31/12 23:50 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Inter 23/12/2026 | unknown | champions-league |
-| 31/12 23:20 | 31/12 23:35 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
 | 31/12 23:50 | 01/01 00:20 | IT - Sky Sport Calcio | Speciale Uel: Cammino Juventus | unknown |  |
 | 01/01 00:00 | 01/01 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 01/01 00:05 | 01/01 01:35 | IT - Sky Sport Legend | Il Processo del 6 Dicembre 1993 | unknown |  |

@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2027-01-01T17:29:03.574860Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2027-01-01T23:43:47.088882Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,112 +21,6 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 01/01 01:20 | 01/01 01:40 | IT - Sky Sport Calcio | Tutti i gol di Del Piero in Champions | unknown | champions-league |
-| 01/01 01:35 | 01/01 02:35 | IT - Sky Sport Legend | Ep. 2 | unknown |  |
-| 01/01 01:40 | 01/01 03:30 | IT - Sky Sport Calcio | Milan - Juventus 2003 | unknown | champions-league |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 06:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 01/01 02:00 | 01/01 03:55 | IT - Sky Sport Max | Como - Manchester United UEFA Champions League | unknown | champions-league |
-| 01/01 02:35 | 01/01 04:15 | IT - Sky Sport Legend | Quarti di finale di ritorno: Barcellona - Arsenal 06/04/10 | unknown | champions-league |
-| 01/01 03:30 | 01/01 04:10 | IT - Sky Sport Calcio | Champions League: Messi tutti i gol | unknown | champions-league |
-| 01/01 04:10 | 01/01 06:00 | IT - Sky Sport Calcio | Roma - Barcellona 10/04/18 | unknown | champions-league |
-| 01/01 04:25 | 01/01 04:55 | IT - Sky Sport NBA | Ep.14 Basket Room Serie A | unknown | serie-a |
-| 01/01 05:15 | 01/01 05:30 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
-| 01/01 06:00 | 01/01 08:30 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 01/01 06:00 | 01/01 08:30 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 10:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 01/01 06:00 | 01/01 07:45 | IT - Sky Sport 4K | Milan - Inter | unknown |  |
-| 01/01 06:00 | 01/01 07:45 | IT - Sky Sport Calcio | Milan - Inter | unknown |  |
-| 01/01 06:00 | 01/01 08:45 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
-| 01/01 06:00 | 01/01 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 01/01 07:45 | 01/01 08:00 | IT - Sky Sport 4K | Betis - Como | unknown |  |
-| 01/01 07:45 | 01/01 08:15 | IT - Sky Sport Calcio | Speciale Uel: Cammino Juventus | unknown |  |
-| 01/01 08:00 | 01/01 08:25 | IT - Sky Sport NBA | Ep.14 Basket Room Serie A | unknown | serie-a |
-| 01/01 08:00 | 01/01 09:49 | IT - ZONA DAZN | Torino - Cagliari | unknown | serie-a |
-| 01/01 08:15 | 01/01 08:45 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Como 23/12/2026 | unknown | champions-league |
-| 01/01 08:45 | 01/01 09:45 | IT - Sky Sport Legend | Ep. 3 | unknown |  |
-| 01/01 09:30 | 01/01 11:15 | IT - Sky Sport Max | Aston Villa - Liverpool Premier League | unknown |  |
-| 01/01 09:45 | 01/01 10:15 | IT - Sky Sport Calcio | Regine D'inghilterra Le Italiane In Wsl | unknown |  |
-| 01/01 09:49 | 01/01 10:11 | IT - ZONA DAZN | Davide Frattesi | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 01/01 10:00 | 01/01 14:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 01/01 10:15 | 01/01 11:15 | IT - Sky Sport Calcio | Parte 1 | unknown |  |
-| 01/01 10:38 | 01/01 12:23 | IT - ZONA DAZN | Venezia - Monza | unknown | serie-a |
-| 01/01 11:15 | 01/01 12:15 | IT - Sky Sport Calcio | Parte 2 | unknown | champions-league |
-| 01/01 11:15 | 01/01 11:30 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
-| 01/01 12:00 | 01/01 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 01/01 12:15 | 01/01 14:15 | IT - Sky Sport Calcio | Bayern M. - Inter 2010 | unknown | champions-league |
-| 01/01 12:23 | 01/01 13:30 | IT - ZONA DAZN | 14a g | unknown | serie-a |
-| 01/01 12:45 | 01/01 14:40 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
-| 01/01 13:00 | 01/01 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 01/01 13:30 | 01/01 14:00 | IT - Sky Sport24 | Il calcio e' servito calciomercato | unknown |  |
-| 01/01 13:55 | 01/01 15:30 | IT - Sky Sport Max | Globe Soccer Awards | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 01/01 14:00 | 01/01 18:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 01/01 14:15 | 01/01 14:45 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Napoli 23/12/2026 | unknown | champions-league |
-| 01/01 14:40 | 01/01 15:10 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
-| 01/01 14:45 | 01/01 15:15 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Inter 23/12/2026 | unknown | champions-league |
-| 01/01 15:10 | 01/01 17:05 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
-| 01/01 15:15 | 01/01 15:45 | IT - Sky Sport Calcio | Speciale Uecl: Cammino Atalanta 23/12/2026 | unknown |  |
-| 01/01 15:45 | 01/01 16:15 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Como 23/12/2026 | unknown | champions-league |
-| 01/01 16:15 | 01/01 16:45 | IT - Sky Sport Calcio | Regine D'inghilterra Le Italiane In Wsl | unknown |  |
-| 01/01 16:45 | 01/01 17:15 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Roma 23/12/2026 | unknown | champions-league |
-| 01/01 17:03 | 01/01 17:22 | IT - ZONA DAZN | La visione di Spalletti | unknown |  |
-| 01/01 17:05 | 01/01 18:55 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 01/01 17:15 | 01/01 17:45 | IT - Sky Sport Calcio |  | unknown |  |
-| 01/01 17:15 | 01/01 17:30 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
-| 01/01 17:22 | 01/01 19:10 | IT - ZONA DAZN | Sassuolo - Parma | unknown | serie-a |
-| 01/01 17:30 | 01/01 17:45 | IT - Sky Sport Legend | Gli invincibili | unknown |  |
-| 01/01 17:45 | 01/01 18:15 | IT - Sky Sport Calcio | Speciale Uel: Cammino Juventus | unknown |  |
-| 01/01 17:45 | 01/01 19:30 | IT - Sky Sport Legend | Bayern M. - Inter 2010 | unknown | champions-league |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 01/01 18:00 | 01/01 22:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 01/01 18:00 | 02/01 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 01/01 18:15 | 01/01 19:50 | IT - Sky Sport Calcio | Globe Soccer Awards | unknown |  |
-| 01/01 19:10 | 01/01 19:25 | IT - ZONA DAZN | Bordocam Como - Roma 2026/27 | unknown |  |
-| 01/01 19:30 | 01/01 21:00 | IT - Sky Sport Legend | Il Processo del 10 Gennaio 1994 | unknown |  |
-| 01/01 19:42 | 01/01 20:00 | IT - ZONA DAZN | Bordocam Juventus - Milan 2026/27 | unknown |  |
-| 01/01 20:10 | 01/01 20:25 | IT - Sky Sport Calcio | Tutti i gol di Del Piero in Champions | unknown | champions-league |
-| 01/01 20:25 | 01/01 20:55 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
-| 01/01 20:25 | 01/01 20:55 | IT - Sky Sport Calcio | Sheva il Re dell'est | unknown |  |
-| 01/01 20:55 | 01/01 23:00 | IT - Sky Sport 4K | Leeds United - Everton | unknown |  |
-| 01/01 20:55 | 01/01 23:00 | IT - Sky Sport Calcio | Leeds United - Everton | unknown |  |
 | 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
 | 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
@@ -136,11 +30,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
 | 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
 | 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 01/01 23:00 | 01/01 23:30 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |
-| 01/01 23:00 | 01/01 23:30 | IT - Sky Sport Calcio | Sheva il Re dell'est | unknown |  |
-| 01/01 23:10 | 01/01 23:35 | IT - Sky Sport Arena | Liverpool, Football and Music | unknown |  |
 | 01/01 23:30 | 02/01 01:15 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 01/01 23:30 | 02/01 00:00 | IT - Sky Sport Calcio | Regine D'inghilterra Le Italiane In Wsl | unknown |  |
 | 01/01 23:35 | 02/01 01:20 | IT - Sky Sport Arena | Leeds United - Everton | unknown |  |
 | 01/01 23:36 | 02/01 00:30 | IT - ZONA DAZN | Bordocam Inter - Napoli 2026/27 | unknown |  |
 | 02/01 00:00 | 02/01 00:35 | IT - Sky Sport Calcio | Champions League: Messi tutti i gol | unknown | champions-league |

@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2027-01-02T06:29:32.324708Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2027-01-02T14:33:58.307995Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,20 +21,6 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 252 | No Game Today | unknown |  |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 01/01 22:00 | 02/01 02:00 | IT - Sky Sport 259 | No Game Today | unknown |  |
-| 01/01 23:30 | 02/01 01:15 | IT - Sky Sport 4K | Roma - Juventus | unknown |  |
-| 01/01 23:35 | 02/01 01:20 | IT - Sky Sport Arena | Leeds United - Everton | unknown |  |
-| 01/01 23:36 | 02/01 00:30 | IT - ZONA DAZN | Bordocam Inter - Napoli 2026/27 | unknown |  |
-| 02/01 00:00 | 02/01 00:35 | IT - Sky Sport Calcio | Champions League: Messi tutti i gol | unknown | champions-league |
-| 02/01 00:00 | 02/01 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 02/01 01:00 | 02/01 03:45 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
 | 02/01 01:15 | 02/01 03:00 | IT - Sky Sport 4K | Calcio Campionato Italiano Serie A - Ep. 48 - Calcio Serie A 16ga Genoa/ Udinese 20/12/2026 | unknown | serie-a |
 | 02/01 01:30 | 02/01 01:45 | IT - Sky Sport Calcio | Milan - Steaua Bucarest 1989 | unknown | champions-league |
@@ -356,6 +342,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 04/01 06:00 | 04/01 08:45 | IT - Sky Sport Legend | Volley Femminile Cev Champions League 2020/2021 - Stag. -3 - Conegliano - Istanbul. Finale | unknown | champions-league |
 | 04/01 06:00 | 04/01 07:45 | IT - Sky Sport Mix | Parma - Napoli | unknown |  |
 | 04/01 06:00 | 04/01 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 04/01 07:00 | 04/01 08:40 | IT - Sky Sport Max | Rzeszow - Conegliano CEV Champions League F | unknown | champions-league |
 | 04/01 07:45 | 04/01 09:30 | IT - Sky Sport 4K | Parma - Napoli | unknown |  |
 | 04/01 07:55 | 04/01 08:25 | IT - Sky Sport Calcio | Monza - Milan | unknown |  |
 | 04/01 08:00 | 04/01 09:53 | IT - ZONA DAZN | Cagliari - Genoa | unknown | serie-a |
@@ -366,14 +353,20 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 04/01 09:00 | 04/01 13:00 | IT - Sky Sport 253 | Next Game: Ostiamare - Perugia on 2027-01-04 at 02:00PM EST | unknown |  |
 | 04/01 09:00 | 04/01 13:00 | IT - Sky Sport 254 | Next Game: Barletta - Casertana on 2027-01-04 at 02:00PM EST | unknown |  |
 | 04/01 09:00 | 04/01 13:00 | IT - Sky Sport 255 | Next Game: Scafatese - Giugliano on 2027-01-04 at 02:00PM EST | unknown |  |
+| 04/01 09:05 | 04/01 11:10 | IT - Sky Sport NBA | Napoli Basket - Virtus Bologna Serie Basket Serie A | unknown | serie-a |
 | 04/01 09:30 | 04/01 11:15 | IT - Sky Sport 4K | Monza - Milan | unknown |  |
+| 04/01 09:35 | 04/01 11:20 | IT - Sky Sport Max | Parma - Napoli Serie A | unknown | serie-a |
 | 04/01 10:23 | 04/01 12:15 | IT - ZONA DAZN | Fiorentina - Lazio | unknown | serie-a |
 | 04/01 10:50 | 04/01 11:25 | IT - Sky Sport Calcio | Speciale Uel: Cammino Juventus | unknown |  |
 | 04/01 11:15 | 04/01 13:15 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
+| 04/01 11:35 | 04/01 13:30 | IT - Sky Sport NBA | Reggio Emilia - Roma Basketball Basket Serie A | unknown | serie-a |
 | 04/01 11:45 | 04/01 12:00 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
 | 04/01 12:00 | 04/01 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 04/01 12:30 | 04/01 14:50 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
+| 04/01 12:30 | 04/01 14:50 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 04/01 12:30 | 04/01 13:00 | IT - Sky Sport Calcio | Sheva il Re dell'est | unknown |  |
 | 04/01 12:54 | 04/01 14:46 | IT - ZONA DAZN | Roma - Frosinone | unknown | serie-a |
+| 04/01 13:00 | 04/01 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
 | 04/01 13:00 | 04/01 17:00 | IT - Sky Sport 251 | Next Game: Casarano - Potenza on 2027-01-04 at 02:00PM EST | unknown |  |
 | 04/01 13:00 | 04/01 17:00 | IT - Sky Sport 252 | Next Game: Vis Pesaro - Pescara on 2027-01-04 at 02:00PM EST | unknown |  |
 | 04/01 13:00 | 04/01 17:00 | IT - Sky Sport 253 | Next Game: Ostiamare - Perugia on 2027-01-04 at 02:00PM EST | unknown |  |
@@ -381,11 +374,15 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 04/01 13:00 | 04/01 17:00 | IT - Sky Sport 255 | Next Game: Scafatese - Giugliano on 2027-01-04 at 02:00PM EST | unknown |  |
 | 04/01 13:00 | 04/01 13:55 | IT - Sky Sport Calcio | Ep-20 | unknown | serie-a |
 | 04/01 13:15 | 04/01 15:15 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
+| 04/01 13:30 | 04/01 14:00 | IT - Sky Sport24 | Il calcio e' servito calciomercato | unknown |  |
 | 04/01 13:55 | 04/01 15:45 | IT - Sky Sport Calcio | Parma - Napoli | unknown |  |
+| 04/01 14:05 | 04/01 15:55 | IT - Sky Sport Max | Napoli Basket - Virtus Bologna Serie Basket Serie A | unknown | serie-a |
 | 04/01 15:15 | 04/01 17:00 | IT - Sky Sport 4K | Torino - Venezia | unknown |  |
 | 04/01 15:26 | 04/01 17:18 | IT - ZONA DAZN | Inter - Sassuolo | unknown | serie-a |
 | 04/01 15:45 | 04/01 16:20 | IT - Sky Sport Calcio | Champions League: Messi tutti i gol | unknown | champions-league |
+| 04/01 16:25 | 04/01 18:25 | IT - Sky Sport Max | Monza - Milan Serie A | unknown | serie-a |
 | 04/01 16:40 | 04/01 18:45 | IT - Sky Sport Calcio | Meta Catania - Napoli Futsal - Semifinale 1 | unknown |  |
+| 04/01 16:40 | 04/01 18:35 | IT - Sky Sport NBA | Napoli Basket - Virtus Bologna Serie Basket Serie A | unknown | serie-a |
 | 04/01 17:00 | 04/01 20:00 | IT - Sky Sport 251 | Next Game: Casarano - Potenza on 2027-01-04 at 02:00PM EST | unknown |  |
 | 04/01 17:00 | 04/01 20:00 | IT - Sky Sport 252 | Next Game: Vis Pesaro - Pescara on 2027-01-04 at 02:00PM EST | unknown |  |
 | 04/01 17:00 | 04/01 20:00 | IT - Sky Sport 253 | Next Game: Ostiamare - Perugia on 2027-01-04 at 02:00PM EST | unknown |  |
@@ -410,16 +407,21 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 04/01 20:00 | 05/01 00:00 | IT - Sky Sport 255 | Scafatese - Giugliano | unknown |  |
 | 04/01 20:10 | 04/01 22:30 | IT - Sky Sport Calcio | L84 Torino- Feldi Eboli - Semifinale 2 | unknown |  |
 | 04/01 20:20 | 04/01 22:25 | IT - Sky Sport Arena | Vis Pesaro - Pescara | unknown |  |
+| 04/01 20:20 | 04/01 22:25 | IT - Sky Sport Max | Ostiamare - Perugia Serie C (Diretta) | live |  |
 | 04/01 20:20 | 04/01 22:30 | IT - Sky Sport Mix | Barletta - Casertana | unknown |  |
 | 04/01 20:27 | 04/01 20:45 | IT - ZONA DAZN | Remember the name 2026 Gustavo Varela | unknown |  |
 | 04/01 20:30 | 04/01 22:30 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
 | 04/01 20:45 | 04/01 23:00 | IT - ZONA DAZN | Real Betis - Alaves | unknown |  |
 | 04/01 20:55 | 04/01 21:25 | IT - Sky Sport Legend | Lo sbarco del fenomeno: Ronnie e l'Inter | unknown |  |
+| 04/01 22:00 | 04/01 23:00 | IT - RAI Sport | Serie B | unknown | serie-b |
+| 04/01 22:00 | 04/01 23:00 | IT - Rai Sport 1 | Serie B | unknown | serie-b |
+| 04/01 22:00 | 04/01 23:55 | IT - Sky Sport NBA | Reggio Emilia - Roma Basketball Basket Serie A | unknown | serie-a |
 | 04/01 22:25 | 04/01 23:15 | IT - Sky Sport Legend | Parte 1 | unknown |  |
 | 04/01 22:30 | 05/01 00:30 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
 | 04/01 22:30 | 04/01 23:00 | IT - Sky Sport Calcio | Sheva il Re dell'est | unknown |  |
 | 04/01 23:00 | 05/01 00:00 | IT - Sky Sport Calcio | Calciomercato - L'originale | unknown |  |
 | 04/01 23:00 | 04/01 23:20 | IT - ZONA DAZN | Jean Butez | unknown | serie-a |
+| 04/01 23:05 | 05/01 00:00 | IT - Rai 3 | Lasciateci perdere | unknown |  |
 | 04/01 23:15 | 05/01 00:00 | IT - Sky Sport Legend | Tokyo | unknown |  |
 | 04/01 23:20 | 04/01 23:43 | IT - ZONA DAZN | Bordocam Atalanta - Inter 2026/27 | unknown |  |
 | 04/01 23:43 | 05/01 00:01 | IT - ZONA DAZN | Bordocam Juventus - Napoli 2026/27 | unknown |  |
@@ -437,6 +439,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 05/01 01:25 | 05/01 01:45 | IT - Sky Sport Calcio | Milan - Steaua Bucarest 1989 | unknown | champions-league |
 | 05/01 01:45 | 05/01 02:20 | IT - Sky Sport Calcio | Parma - Napoli | unknown |  |
 | 05/01 02:00 | 05/01 04:00 | IT - Sky Sport Mix | Umana Reyer Venezia - Armani Olimpia Milano | unknown | serie-a |
+| 05/01 02:10 | 05/01 03:50 | IT - Sky Sport Max | Monza - Milan Serie A | unknown | serie-a |
 | 05/01 02:20 | 05/01 04:00 | IT - Sky Sport Calcio | Torino - Venezia | unknown |  |
 | 05/01 03:15 | 05/01 04:15 | IT - Sky Sport Legend | Gilles Villeneuve "Il canadese volante | unknown |  |
 | 05/01 04:00 | 05/01 08:00 | IT - Sky Sport 251 | Signing Off | unknown |  |
@@ -650,7 +653,7 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 07/01 12:16 | 07/01 13:13 | IT - ZONA DAZN | 14a g | unknown | serie-a |
 | 07/01 12:30 | 07/01 14:30 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
 | 07/01 12:30 | 07/01 14:15 | IT - Sky Sport Calcio | Arsenal - Brentford | unknown |  |
-| 07/01 13:00 | 07/01 14:00 | IT - Sky Sport Tennis |  | unknown |  |
+| 07/01 13:00 | 07/01 14:00 | IT - Sky Sport Tennis | L'uomo della Domenica: Roger Federer | unknown |  |
 | 07/01 13:13 | 07/01 15:05 | IT - ZONA DAZN | Fiorentina - Lazio | unknown | serie-a |
 | 07/01 14:15 | 07/01 16:15 | IT - Sky Sport Calcio | Frosinone - Bologna | unknown |  |
 | 07/01 14:30 | 07/01 16:30 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
@@ -683,3 +686,78 @@ Nessuna associazione disponibile. La programmazione EPG è elencata sotto.
 | 08/01 00:15 | 08/01 00:45 | IT - Sky Sport Arena | Sheva il Re dell'est | unknown |  |
 | 08/01 00:30 | 08/01 01:00 | IT - Sky Sport Calcio | Ep.32 | unknown |  |
 | 08/01 00:45 | 08/01 01:00 | IT - Sky Sport Arena | Milan - Fiorentina | unknown |  |
+| 08/01 01:00 | 08/01 02:00 | IT - Sky Sport Arena | Calciomercato - L'originale | unknown |  |
+| 08/01 01:00 | 08/01 01:30 | IT - Sky Sport Calcio | Venezia - Roma | unknown |  |
+| 08/01 01:15 | 08/01 03:00 | IT - Sky Sport 4K | Venezia - Roma | unknown |  |
+| 08/01 01:30 | 08/01 03:15 | IT - Sky Sport Calcio | Manchester United - Newcastle | unknown |  |
+| 08/01 03:00 | 08/01 04:00 | IT - Sky Sport F1 | Enzo Ferrari | unknown |  |
+| 08/01 03:00 | 08/01 04:45 | IT - Sky Sport Legend | Bayern M. - Inter 2010 | unknown | champions-league |
+| 08/01 03:15 | 08/01 03:30 | IT - Sky Sport Calcio | Tutti i gol di Del Piero in Champions | unknown | champions-league |
+| 08/01 03:30 | 08/01 04:00 | IT - Sky Sport Calcio | Bundesliga Weekly | unknown |  |
+| 08/01 04:00 | 08/01 04:15 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |
+| 08/01 04:00 | 08/01 06:00 | IT - Sky Sport Arena | Reggio Emilia - Roma Basketball | unknown | serie-a |
+| 08/01 04:00 | 08/01 06:00 | IT - Sky Sport Calcio | Napoli - Club Bruges | unknown |  |
+| 08/01 04:15 | 08/01 06:00 | IT - Sky Sport 4K | Milan - Fiorentina | unknown |  |
+| 08/01 04:45 | 08/01 05:15 | IT - Sky Sport Legend | Roberto Baggio: Pallone d'oro 1993 | unknown |  |
+| 08/01 06:00 | 08/01 07:45 | IT - Sky Sport 4K | Milan - Fiorentina | unknown |  |
+| 08/01 06:00 | 08/01 08:00 | IT - Sky Sport Calcio | Manchester United - Newcastle | unknown |  |
+| 08/01 06:00 | 08/01 07:30 | IT - Sky Sport Legend | Aldair: Cuore giallorosso | unknown |  |
+| 08/01 06:00 | 08/01 07:45 | IT - Sky Sport Mix | Venezia - Roma | unknown |  |
+| 08/01 06:00 | 08/01 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 08/01 07:45 | 08/01 09:45 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
+| 08/01 07:45 | 08/01 08:15 | IT - Sky Sport Mix | Sheva il Re dell'est | unknown |  |
+| 08/01 08:00 | 08/01 09:00 | IT - Sky Sport Calcio | Calciomercato - L'originale | unknown |  |
+| 08/01 08:00 | 08/01 09:54 | IT - ZONA DAZN | Roma - Frosinone | unknown | serie-a |
+| 08/01 09:00 | 08/01 10:45 | IT - Sky Sport Calcio | Frosinone - Bologna | unknown |  |
+| 08/01 09:00 | 08/01 10:00 | IT - Sky Sport F1 | Enzo Ferrari | unknown |  |
+| 08/01 09:15 | 08/01 09:45 | IT - Sky Sport Legend | Noir Marsigliese | unknown |  |
+| 08/01 09:45 | 08/01 11:45 | IT - Sky Sport 4K | Atalanta - Mjällby | unknown |  |
+| 08/01 10:00 | 08/01 11:00 | IT - Sky Sport Arena | Calciomercato - L'originale | unknown |  |
+| 08/01 10:21 | 08/01 12:13 | IT - ZONA DAZN | Inter - Sassuolo | unknown | serie-a |
+| 08/01 10:45 | 08/01 11:00 | IT - Sky Sport Calcio | Tutti i gol di Del Piero in Champions | unknown | champions-league |
+| 08/01 11:00 | 08/01 11:30 | IT - Sky Sport Arena | Regine D'inghilterra Le Italiane In Wsl | unknown |  |
+| 08/01 11:00 | 08/01 11:30 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Roma 23/12/2026 | unknown | champions-league |
+| 08/01 11:30 | 08/01 12:00 | IT - Sky Sport Arena | Sheva il Re dell'est | unknown |  |
+| 08/01 11:30 | 08/01 12:30 | IT - Sky Sport Calcio | Calciomercato - L'originale | unknown |  |
+| 08/01 12:00 | 08/01 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 08/01 12:13 | 08/01 13:05 | IT - ZONA DAZN | 15a g | unknown | serie-a |
+| 08/01 12:30 | 08/01 14:15 | IT - Sky Sport Calcio | Venezia - Roma | unknown |  |
+| 08/01 13:05 | 08/01 14:50 | IT - ZONA DAZN | Igor - L'eroe romantico del calcio | unknown |  |
+| 08/01 13:15 | 08/01 13:30 | IT - Sky Sport Legend | Gli invincibili | unknown |  |
+| 08/01 14:15 | 08/01 16:15 | IT - Sky Sport Calcio | Manchester United - Newcastle | unknown |  |
+| 08/01 14:50 | 08/01 15:26 | IT - ZONA DAZN | Ep. 4 | unknown |  |
+| 08/01 15:00 | 08/01 16:00 | IT - Sky Sport F1 | Enzo Ferrari | unknown |  |
+| 08/01 15:26 | 08/01 17:18 | IT - ZONA DAZN | Fiorentina - Lazio | unknown | serie-a |
+| 08/01 16:00 | 08/01 18:00 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
+| 08/01 17:15 | 08/01 19:00 | IT - Sky Sport Calcio | Arsenal - Brentford | unknown |  |
+| 08/01 17:18 | 08/01 17:40 | IT - ZONA DAZN | Davide Frattesi | unknown |  |
+| 08/01 17:30 | 08/01 18:15 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
+| 08/01 17:40 | 08/01 17:55 | IT - ZONA DAZN | Bordocam Lazio - Milan 2026/27 | unknown |  |
+| 08/01 17:55 | 08/01 19:48 | IT - ZONA DAZN | Cagliari - Genoa | unknown | serie-a |
+| 08/01 18:00 | 08/01 18:30 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
+| 08/01 18:00 | 09/01 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 08/01 18:15 | 08/01 19:00 | IT - Sky Sport Legend | Ep.2 | unknown |  |
+| 08/01 18:30 | 08/01 20:30 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
+| 08/01 18:30 | 08/01 20:30 | IT - Sky Sport Mix | Milan - Fiorentina | unknown |  |
+| 08/01 19:00 | 08/01 19:45 | IT - Sky Sport Legend | Ep.3 | unknown |  |
+| 08/01 19:45 | 08/01 20:15 | IT - Sky Sport Legend | Milito | unknown |  |
+| 08/01 19:48 | 08/01 20:15 | IT - ZONA DAZN | Franco Mastantuono | unknown |  |
+| 08/01 20:15 | 08/01 20:31 | IT - ZONA DAZN | Bordocam Genoa - Juventus  2026/27 | unknown |  |
+| 08/01 20:30 | 08/01 21:00 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
+| 08/01 20:30 | 08/01 22:30 | IT - Sky Sport Arena | Sandro Abate - Defender Giovinazzo | unknown | serie-a |
+| 08/01 20:30 | 08/01 22:30 | IT - Sky Sport Calcio | Borussia D. - Mainz | unknown |  |
+| 08/01 20:31 | 08/01 22:24 | IT - ZONA DAZN | Como - Lecce | unknown | serie-a |
+| 08/01 21:00 | 08/01 22:45 | IT - Sky Sport 4K | Milan - Fiorentina | unknown |  |
+| 08/01 22:24 | 08/01 22:45 | IT - ZONA DAZN | Bordocam Napoli - Roma  2026/27 | unknown |  |
+| 08/01 22:30 | 08/01 23:00 | IT - Sky Sport Arena | Sheva il Re dell'est | unknown |  |
+| 08/01 22:45 | 09/01 00:30 | IT - Sky Sport 4K | Venezia - Roma | unknown |  |
+| 08/01 22:45 | 08/01 23:00 | IT - Sky Sport Calcio | Tutti i gol di Del Piero in Champions | unknown | champions-league |
+| 08/01 22:45 | 08/01 23:00 | IT - Sky Sport Mix | Tutti i gol di Del Piero in Champions | unknown | champions-league |
+| 08/01 22:45 | 08/01 23:05 | IT - ZONA DAZN | Bordocam Milan - Inter 2026/27 | unknown |  |
+| 08/01 23:00 | 09/01 00:00 | IT - Sky Sport Calcio | Calciomercato - L'originale | unknown |  |
+| 08/01 23:00 | 08/01 23:30 | IT - Sky Sport Mix | Sheva il Re dell'est | unknown |  |
+| 08/01 23:05 | 08/01 23:23 | IT - ZONA DAZN | Bordocam Juventus - Napoli 2026/27 | unknown |  |
+| 08/01 23:23 | 09/01 00:30 | IT - ZONA DAZN | Bordocam Inter - Como  2026/27 | unknown | champions-league |
+| 09/01 00:00 | 09/01 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 09/01 00:30 | 09/01 02:15 | IT - Sky Sport 4K | Frosinone - Bologna | unknown |  |
+| 09/01 00:30 | 09/01 00:45 | IT - Sky Sport Legend | Kakà: tutti i gol in Champions League | unknown | champions-league |
